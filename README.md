@@ -43,17 +43,46 @@ diego_meijide:
 
 ### Con qué trabajo
 
-<p>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce">
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white" alt="Elementor">
-  <img src="https://img.shields.io/badge/Oxygen-111827?style=flat-square" alt="Oxygen">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
-  <img src="https://img.shields.io/badge/Chrome_Extensions_(MV3)-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Extensiones de Chrome con Manifest V3">
+<p><sub><b>WORDPRESS</b></sub><br>
+  <img src="https://agenciarse.com/badges/wordpress.svg" height="32" alt="WordPress">
+  <img src="https://agenciarse.com/badges/woocommerce.svg" height="32" alt="WooCommerce">
+  <img src="https://agenciarse.com/badges/elementor.svg" height="32" alt="Elementor">
+  <img src="https://agenciarse.com/badges/oxygen.svg" height="32" alt="Oxygen">
+  <img src="https://agenciarse.com/badges/php.svg" height="32" alt="PHP">
+  <img src="https://agenciarse.com/badges/mariadb.svg" height="32" alt="MariaDB">
+</p>
+
+<p><sub><b>WEB Y APPS</b></sub><br>
+  <img src="https://agenciarse.com/badges/typescript.svg" height="32" alt="TypeScript">
+  <img src="https://agenciarse.com/badges/javascript.svg" height="32" alt="JavaScript">
+  <img src="https://agenciarse.com/badges/astro.svg" height="32" alt="Astro">
+  <img src="https://agenciarse.com/badges/react.svg" height="32" alt="React">
+  <img src="https://agenciarse.com/badges/solid.svg" height="32" alt="Solid">
+  <img src="https://agenciarse.com/badges/tailwindcss.svg" height="32" alt="Tailwind CSS">
+  <img src="https://agenciarse.com/badges/nodejs.svg" height="32" alt="Node.js">
+  <img src="https://agenciarse.com/badges/python.svg" height="32" alt="Python">
+  <img src="https://agenciarse.com/badges/expo.svg" height="32" alt="Expo">
+  <img src="https://agenciarse.com/badges/tauri.svg" height="32" alt="Tauri">
+  <img src="https://agenciarse.com/badges/chrome-extensions.svg" height="32" alt="Extensiones de Chrome con Manifest V3">
+</p>
+
+<p><sub><b>INFRAESTRUCTURA</b></sub><br>
+  <img src="https://agenciarse.com/badges/cloudflare-workers.svg" height="32" alt="Cloudflare Workers">
+  <img src="https://agenciarse.com/badges/plesk.svg" height="32" alt="Plesk">
+  <img src="https://agenciarse.com/badges/docker.svg" height="32" alt="Docker">
+  <img src="https://agenciarse.com/badges/caddy.svg" height="32" alt="Caddy">
+  <img src="https://agenciarse.com/badges/github.svg" height="32" alt="GitHub">
+</p>
+
+<p><sub><b>IA Y DÍA A DÍA</b></sub><br>
+  <img src="https://agenciarse.com/badges/claude.svg" height="32" alt="Claude">
+  <img src="https://agenciarse.com/badges/claude-code.svg" height="32" alt="Claude Code">
+  <img src="https://agenciarse.com/badges/anthropic.svg" height="32" alt="Anthropic">
+  <img src="https://agenciarse.com/badges/mcp.svg" height="32" alt="Model Context Protocol (MCP)">
+  <img src="https://agenciarse.com/badges/warp.svg" height="32" alt="Warp">
+  <img src="https://agenciarse.com/badges/n8n.svg" height="32" alt="n8n">
+  <img src="https://agenciarse.com/badges/elevenlabs.svg" height="32" alt="ElevenLabs">
+  <img src="https://agenciarse.com/badges/search-console.svg" height="32" alt="Google Search Console">
 </p>
 
 ### Proyectos principales
