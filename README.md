@@ -14,13 +14,14 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
 
 ### Qué hago
 
-| | Servicio | |
-|:-:|---|---|
-| 🛡️ | **Mantenimiento y seguridad WordPress**: actualizaciones con copia previa, limpieza de malware, migraciones y velocidad | [Ver](https://agenciarse.com/mantenimiento-wordpress/) |
-| 🎨 | **Diseño web WordPress**: webs nuevas y rediseños, con el constructor que encaje | [Ver](https://agenciarse.com/diseno-web-wordpress/) |
-| 🛒 | **WooCommerce**: tiendas, integraciones con proveedores y ERP, y Verifactu | [Ver](https://agenciarse.com/integraciones-woocommerce/) |
-| 🤖 | **IA en WordPress**: asistentes y conexión de Claude o ChatGPT a tu web | [Ver](https://agenciarse.com/ia-wordpress/) |
-| 🧩 | **Software a medida y extensiones de navegador** (Manifest V3) | [Ver](https://agenciarse.com/extensiones-navegador/) |
+<p>
+  <a href="https://agenciarse.com/mantenimiento-wordpress/"><img src="https://agenciarse.com/badges/service-mantenimiento.svg?v=1" width="49%" alt="Mantenimiento y seguridad WordPress: actualizaciones con copia previa, limpieza de malware, migraciones y velocidad"></a>
+  <a href="https://agenciarse.com/diseno-web-wordpress/"><img src="https://agenciarse.com/badges/service-diseno.svg?v=1" width="49%" alt="Diseño web WordPress: webs nuevas y rediseños, con el constructor que encaje"></a>
+  <a href="https://agenciarse.com/integraciones-woocommerce/"><img src="https://agenciarse.com/badges/service-woocommerce.svg?v=1" width="49%" alt="WooCommerce: tiendas, integraciones con proveedores y ERP, y Verifactu"></a>
+  <a href="https://agenciarse.com/ia-wordpress/"><img src="https://agenciarse.com/badges/service-ia.svg?v=1" width="49%" alt="IA en WordPress: asistentes y conexión de Claude o ChatGPT a tu web"></a>
+  <a href="https://agenciarse.com/software-a-medida/"><img src="https://agenciarse.com/badges/service-software.svg?v=1" width="49%" alt="Software a medida y extensiones de navegador (Manifest V3)"></a>
+  <a href="https://agenciarse.com/#contacto"><img src="https://agenciarse.com/badges/service-contacto.svg?v=1" width="49%" alt="¿Hablamos? Presupuesto cerrado y por escrito, antes de empezar"></a>
+</p>
 
 ### Con qué trabajo
 
