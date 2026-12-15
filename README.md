@@ -56,6 +56,13 @@ diego_meijide:
   <img src="https://img.shields.io/badge/Chrome_Extensions_(MV3)-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Extensiones de Chrome con Manifest V3">
 </p>
 
+### Proyectos principales
+
+- **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
+- **[OpenVault](https://openvault.pro/)**: plugins de WordPress con IA (textos alternativos y traducción con WPML, con OpenAI, Anthropic o Gemini; sin créditos, pagas directamente al proveedor) y complementos para Elementor V4. Las actualizaciones y licencias salen de su propia plataforma, sin pasar por wordpress.org.
+- **[The Commons](https://commons.now/)**: agregador de noticias y red social sin algoritmo. La portada la decide la comunidad, con un voto por persona, y compartir tiene recompensa.
+- **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
+
 ### Código abierto
 
 **Herramientas**
@@ -111,6 +118,13 @@ I'm Diego Meijide, founder of **[AGENCIA RSE](https://agenciarse.com/en/studio/)
 - **WooCommerce**: shops, supplier and ERP integrations, and Verifactu. [More](https://agenciarse.com/en/woocommerce-integrations/)
 - **AI for WordPress**: assistants and connecting Claude or ChatGPT to your site, with limited permissions and a way to undo. [More](https://agenciarse.com/en/wordpress-ai/)
 - **Custom software and browser extensions** (Manifest V3). [More](https://agenciarse.com/en/browser-extensions/)
+
+Main projects:
+
+- **[AGENCIA RSE](https://agenciarse.com/en/)**: the studio's website. Custom WordPress development, AI for WordPress (MCP servers, assistants) and maintenance.
+- **[OpenVault](https://openvault.pro/)**: AI plugins for WordPress (alt text and WPML translation with OpenAI, Anthropic or Gemini; no credits, you pay the AI provider directly) and Elementor V4 add-ons. Updates and licences come from its own platform, not wordpress.org.
+- **[The Commons](https://commons.now/)**: a news aggregator and social network with no algorithm. The community decides the front page, one person one vote, and sharing is rewarded.
+- **[Where to live now](https://wheretolive.now/)**: compare 198 countries to decide where to move: prices, safety, weather and visas, worked out from the country you live in now. Interactive maps, free, public sources. In English and Spanish.
 
 Open source:
 
