@@ -144,13 +144,21 @@ function tower(c) {
 
 // Haz: polígono desde la lámpara, con forma muestreada para cada ángulo (SMIL), y visible delante o detrás
 const LAMP = P(TOWER.u, TOWER.v, 184);
-// Dos haces opuestos e iguales: mismo largo, mismo ancho y misma caída hacia el mar. Cada uno es un cono ancho y
-// suave (halo) con un núcleo más brillante, que nace de toda la linterna y acaba en un arco.
-const N = 72, LEN = 900, ZEND = -60, OUTER = 0.21, CORE = 0.07, ARC = 6;
+// Dos haces opuestos. Cada uno es un cono ancho y suave (halo) con un núcleo más brillante, que nace de toda la
+// linterna y cae sobre el mar, sin salir de la escena: así barre el calendario.
+const N = 72, OUTER = 0.21, CORE = 0.07, ARC = 6;
+function reach(th) {
+  const c = Math.cos(th), si = Math.sin(th), lim = [];
+  if (si > 1e-6) lim.push((112 - TOWER.v) / si);
+  if (si < -1e-6) lim.push((-170 - TOWER.v) / si);
+  if (c > 1e-6) lim.push((1100 - TOWER.u) / c);
+  if (c < -1e-6) lim.push((-260 - TOWER.u) / c);
+  return Math.min(...lim);
+}
+const at = (a, L, z) => P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, z);
 function cone(th, spread) {
-  const at = (a, L, z) => P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, z);
   const p0 = at(th - Math.PI / 2, 7, 184), p1 = at(th + Math.PI / 2, 7, 184); // ancho de la linterna
-  const arc = Array.from({ length: ARC + 1 }, (_, i) => at(th - spread + (2 * spread * i) / ARC, LEN, ZEND));
+  const arc = Array.from({ length: ARC + 1 }, (_, i) => { const a = th - spread + (2 * spread * i) / ARC; return at(a, reach(a), 0); });
   return `M${f(p0[0])} ${f(p0[1])}` + arc.map(([x, y]) => `L${f(x)} ${f(y)}`).join("") + `L${f(p1[0])} ${f(p1[1])}Z`;
 }
 function beamFrames(offset) {
@@ -164,6 +172,29 @@ function beamFrames(offset) {
     glare.push(Math.max(0, -Math.sin(th)) ** 6);
   }
   return { outer: outer.join(";"), core: core.join(";"), front, glare };
+}
+
+// Sincronía: cada columna se enciende cuando el eje del haz, tal como se ve en pantalla, pasa por encima de su techo.
+// (El haz va por el aire y cae al mar, así que el ángulo en el suelo no sirve: hay que medirlo en la proyección.)
+{
+  const S = 1440, axes = [];
+  for (let k = 0; k < S; k++) {
+    const th = (k / S) * 2 * Math.PI;
+    const [x, y] = at(th, reach(th), 0);
+    axes.push({ a: Math.atan2(y - LAMP[1], x - LAMP[0]), len: Math.hypot(x - LAMP[0], y - LAMP[1]) });
+  }
+  for (const k of cells) {
+    const [cx, cy] = P(k.u + CELL / 2, k.v + CELL * 0.41, k.h);
+    const a = Math.atan2(cy - LAMP[1], cx - LAMP[0]), d = Math.hypot(cx - LAMP[0], cy - LAMP[1]);
+    let best = 0, diff = Infinity;
+    axes.forEach((ax, i) => {
+      if (ax.len < d) return;
+      const df = Math.abs(Math.atan2(Math.sin(ax.a - a), Math.cos(ax.a - a)));
+      if (df < diff) { diff = df; best = i; }
+    });
+    const t = ((best / S) * ROT) % HALF;
+    k.delay = (t - HALF).toFixed(3);
+  }
 }
 
 function svg(th) {

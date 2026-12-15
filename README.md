@@ -1,9 +1,4 @@
-<a href="https://agenciarse.com/estudio/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Diego Meijide, fundador y desarrollador WordPress de AGENCIA RSE. Estudio de A Coruña, desde 2018.">
-  </picture>
-</a>
+<a href="https://agenciarse.com/estudio/"><img src="https://agenciarse.com/badges/hero.svg?v=1" width="100%" alt="Diego Meijide, fundador y desarrollador WordPress de AGENCIA RSE. Estudio de A Coruña, desde 2018."></a>
 
 <p align="center">
   <a href="https://agenciarse.com/estudio/"><img src="https://img.shields.io/badge/agenciarse.com-estudio-4f46e5?style=for-the-badge&logoColor=white" alt="agenciarse.com/estudio"></a>
@@ -15,21 +10,7 @@
 
 Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**, un estudio pequeño de diseño y desarrollo WordPress de A Coruña. También trabajo en Barcelona con la agencia SEO [Orbitalia](https://www.orbitalia.com/). Llevo cada proyecto de principio a fin: quien habla contigo es quien toca tu web.
 
-```yaml
-diego_meijide:
-  estudio: AGENCIA RSE            # A Coruña · también en Barcelona
-  desde: 2018-02
-  hago:
-    - mantenimiento y seguridad WordPress
-    - diseño web WordPress
-    - WooCommerce
-    - IA en WordPress             # permisos limitados y opción de deshacer
-    - software a medida y extensiones de navegador
-  reglas:
-    - presupuesto cerrado y por escrito
-    - copia antes de tocar nada
-    - todo es tuyo: accesos, código y contenido
-```
+<img src="https://agenciarse.com/badges/about.svg?v=1" width="100%" alt="diego_meijide.yaml. Estudio: AGENCIA RSE, de A Coruña y también en Barcelona, desde febrero de 2018. Hago mantenimiento y seguridad WordPress, diseño web WordPress, WooCommerce, IA en WordPress (con permisos limitados y opción de deshacer) y software a medida y extensiones de navegador. Reglas: presupuesto cerrado y por escrito, copia antes de tocar nada, y todo es tuyo: accesos, código y contenido.">
 
 ### Qué hago
 
