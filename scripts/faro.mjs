@@ -144,31 +144,26 @@ function tower(c) {
 
 // Haz: polígono desde la lámpara, con forma muestreada para cada ángulo (SMIL), y visible delante o detrás
 const LAMP = P(TOWER.u, TOWER.v, 184);
-const N = 72, SPREAD = 0.075;
-// Distancia hasta donde el haz toca el mar, sin salir de la escena
-function reach(th) {
-  const c = Math.cos(th), si = Math.sin(th), lim = [];
-  if (si > 1e-6) lim.push((112 - TOWER.v) / si);
-  if (si < -1e-6) lim.push((-170 - TOWER.v) / si);
-  if (c > 1e-6) lim.push((1100 - TOWER.u) / c);
-  if (c < -1e-6) lim.push((-260 - TOWER.u) / c);
-  return Math.min(...lim);
+// Dos haces opuestos e iguales: mismo largo, mismo ancho y misma caída hacia el mar. Cada uno es un cono ancho y
+// suave (halo) con un núcleo más brillante, que nace de toda la linterna y acaba en un arco.
+const N = 72, LEN = 900, ZEND = -60, OUTER = 0.21, CORE = 0.07, ARC = 6;
+function cone(th, spread) {
+  const at = (a, L, z) => P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, z);
+  const p0 = at(th - Math.PI / 2, 7, 184), p1 = at(th + Math.PI / 2, 7, 184); // ancho de la linterna
+  const arc = Array.from({ length: ARC + 1 }, (_, i) => at(th - spread + (2 * spread * i) / ARC, LEN, ZEND));
+  return `M${f(p0[0])} ${f(p0[1])}` + arc.map(([x, y]) => `L${f(x)} ${f(y)}`).join("") + `L${f(p1[0])} ${f(p1[1])}Z`;
 }
 function beamFrames(offset) {
-  const ds = [], front = [], glare = [];
+  const outer = [], core = [], front = [], glare = [];
   for (let k = 0; k <= N; k++) {
     const th = (k / N) * 2 * Math.PI + offset;
-    const e = (a) => {
-      const L = reach(a);
-      return P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, 0);
-    };
-    const a = e(th - SPREAD), b = e(th + SPREAD);
-    ds.push(`M${f(LAMP[0])} ${f(LAMP[1])}L${f(a[0])} ${f(a[1])}L${f(b[0])} ${f(b[1])}Z`);
+    outer.push(cone(th, OUTER));
+    core.push(cone(th, CORE));
     // Detrás de la torre solo cuando apunta al fondo; si no, por delante de todo
     front.push(Math.sin(th) > 0.55 ? 0 : 1);
     glare.push(Math.max(0, -Math.sin(th)) ** 6);
   }
-  return { ds: ds.join(";"), front, glare };
+  return { outer: outer.join(";"), core: core.join(";"), front, glare };
 }
 
 function svg(th) {
@@ -177,8 +172,9 @@ function svg(th) {
   const anim = (vals) => `values="${vals.join(";")}" dur="${ROT}s" repeatCount="indefinite"`;
   const beam = (b, layer) => {
     const op = b.front.map((x) => (layer === "front" ? x : 1 - x));
-    return `<path fill="url(#beam)" filter="url(#soft)"><animate attributeName="d" values="${b.ds}" dur="${ROT}s" repeatCount="indefinite"/>` +
-      `<animate attributeName="opacity" ${anim(op)} calcMode="discrete"/></path>`;
+    const vis = `<animate attributeName="opacity" ${anim(op)} calcMode="discrete"/>`;
+    return `<g>${vis}<path fill="url(#beam)" filter="url(#wide)"><animate attributeName="d" values="${b.outer}" dur="${ROT}s" repeatCount="indefinite"/></path>` +
+      `<path fill="url(#core)" filter="url(#soft)"><animate attributeName="d" values="${b.core}" dur="${ROT}s" repeatCount="indefinite"/></path></g>`;
   };
   const glare = beams[0].glare.map((g, k) => Math.max(g, beams[1].glare[k]).toFixed(2));
   const groundTL = P(-40, 140), groundTR = P(W + 40, 140), groundBR = P(W + 40, -80), groundBL = P(-40, -80);
@@ -203,9 +199,14 @@ function svg(th) {
     <stop offset="0" stop-color="${c.sky[0]}"/><stop offset=".6" stop-color="${c.sky[1]}"/><stop offset="1" stop-color="${c.sky[2]}"/>
   </linearGradient>
   <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.sea[0]}"/><stop offset="1" stop-color="${c.sea[1]}"/></linearGradient>
-  <radialGradient id="beam" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="760" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="${c.beam}" stop-opacity="${c.beamOp + 0.3}"/>
-    <stop offset=".35" stop-color="${c.beam}" stop-opacity="${c.beamOp / 2}"/>
+  <radialGradient id="beam" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="720" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="${c.beam}" stop-opacity="${c.beamOp}"/>
+    <stop offset=".4" stop-color="${c.beam}" stop-opacity="${c.beamOp / 2.5}"/>
+    <stop offset="1" stop-color="${c.beam}" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="core" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="640" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="${c.beam}" stop-opacity="${Math.min(1, c.beamOp + 0.45)}"/>
+    <stop offset=".3" stop-color="${c.beam}" stop-opacity="${c.beamOp / 1.6}"/>
     <stop offset="1" stop-color="${c.beam}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="halo"><stop offset="0" stop-color="${c.beam}" stop-opacity="1"/><stop offset=".3" stop-color="${c.beam}" stop-opacity=".5"/><stop offset="1" stop-color="${c.beam}" stop-opacity="0"/></radialGradient>
@@ -213,6 +214,7 @@ function svg(th) {
   <linearGradient id="stoneR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.stone[1]}"/><stop offset="1" stop-color="${c.stone[2]}"/></linearGradient>
   <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.rock[0]}"/><stop offset="1" stop-color="${c.rock[1]}"/></linearGradient>
   <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
+  <filter id="wide" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
   <clipPath id="frame"><rect width="${W}" height="${H}" rx="18"/></clipPath>
 </defs>
 <style>
