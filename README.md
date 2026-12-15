@@ -25,7 +25,7 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
 
 ### Con qué trabajo
 
-<p><img src="https://agenciarse.com/badges/group-wordpress.svg?v=2" height="38" alt="WordPress"><br>
+<p><img src="https://agenciarse.com/badges/group-wordpress.svg?v=3" height="38" alt="WordPress"><br>
   <img src="https://agenciarse.com/badges/wordpress.svg?v=2" height="32" alt="WordPress">
   <img src="https://agenciarse.com/badges/woocommerce.svg?v=2" height="32" alt="WooCommerce">
   <img src="https://agenciarse.com/badges/elementor.svg?v=2" height="32" alt="Elementor">
@@ -34,7 +34,7 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
   <img src="https://agenciarse.com/badges/mariadb.svg?v=2" height="32" alt="MariaDB">
 </p>
 
-<p><img src="https://agenciarse.com/badges/group-web.svg?v=2" height="38" alt="Web y apps"><br>
+<p><img src="https://agenciarse.com/badges/group-web.svg?v=3" height="38" alt="Web y apps"><br>
   <img src="https://agenciarse.com/badges/typescript.svg?v=2" height="32" alt="TypeScript">
   <img src="https://agenciarse.com/badges/javascript.svg?v=2" height="32" alt="JavaScript">
   <img src="https://agenciarse.com/badges/astro.svg?v=2" height="32" alt="Astro">
@@ -48,7 +48,7 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
   <img src="https://agenciarse.com/badges/chrome-extensions.svg?v=2" height="32" alt="Extensiones de Chrome con Manifest V3">
 </p>
 
-<p><img src="https://agenciarse.com/badges/group-infra.svg?v=2" height="38" alt="Infraestructura"><br>
+<p><img src="https://agenciarse.com/badges/group-infra.svg?v=3" height="38" alt="Infraestructura"><br>
   <img src="https://agenciarse.com/badges/cloudflare-workers.svg?v=2" height="32" alt="Cloudflare Workers">
   <img src="https://agenciarse.com/badges/plesk.svg?v=2" height="32" alt="Plesk">
   <img src="https://agenciarse.com/badges/docker.svg?v=2" height="32" alt="Docker">
@@ -56,7 +56,7 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
   <img src="https://agenciarse.com/badges/github.svg?v=2" height="32" alt="GitHub">
 </p>
 
-<p><img src="https://agenciarse.com/badges/group-ia.svg?v=2" height="38" alt="IA y día a día"><br>
+<p><img src="https://agenciarse.com/badges/group-ia.svg?v=3" height="38" alt="IA y día a día"><br>
   <img src="https://agenciarse.com/badges/claude.svg?v=2" height="32" alt="Claude">
   <img src="https://agenciarse.com/badges/claude-code.svg?v=2" height="32" alt="Claude Code">
   <img src="https://agenciarse.com/badges/anthropic.svg?v=2" height="32" alt="Anthropic">
