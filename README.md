@@ -89,19 +89,19 @@ diego_meijide:
 
 <p>
   <a href="https://agenciarse.com/"><img src="https://agenciarse.com/badges/project-agenciarse.svg?v=2" width="49%" alt="AGENCIA RSE: estudio WordPress e IA en A Coruña"></a>
+  <a href="https://wheretolive.now/"><img src="https://agenciarse.com/badges/project-wheretolive.svg?v=2" width="49%" alt="Where to live now: compara 198 países para irte a vivir"></a>
+  <a href="https://zenmark.one/"><img src="https://agenciarse.com/badges/project-zenmark.svg?v=2" width="49%" alt="ZenMark: marcadores cifrados en cualquier navegador"></a>
   <a href="https://openvault.pro/"><img src="https://agenciarse.com/badges/project-openvault.svg?v=2" width="49%" alt="OpenVault: plugins de WordPress con IA y para Elementor V4"></a>
   <a href="https://commons.now/"><img src="https://agenciarse.com/badges/project-commons.svg?v=2" width="49%" alt="The Commons: noticias y red social sin algoritmo"></a>
-  <a href="https://wheretolive.now/"><img src="https://agenciarse.com/badges/project-wheretolive.svg?v=2" width="49%" alt="Where to live now: compara 198 países para irte a vivir"></a>
   <a href="https://www.chronomap.top"><img src="https://agenciarse.com/badges/project-chronomap.svg?v=2" width="49%" alt="ChronoMap: reloj mundial con mapa y globo 3D"></a>
-  <a href="https://zenmark.one/"><img src="https://agenciarse.com/badges/project-zenmark.svg?v=2" width="49%" alt="ZenMark: marcadores cifrados en cualquier navegador"></a>
 </p>
 
 - **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
+- **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
+- **[ZenMark](https://zenmark.one/)**: tus marcadores en cualquier navegador y en el móvil, cifrados de extremo a extremo. Los importas una vez desde Chrome, Brave, Edge o Firefox con la extensión y los abres donde quieras, también en un móvil sin extensiones. La frase de acceso nunca sale de tu dispositivo. Gratis y sin rastreo. [Código](https://github.com/agenciaRSE/zenmark).
 - **[OpenVault](https://openvault.pro/)**: plugins de WordPress con IA (textos alternativos y traducción con WPML, con OpenAI, Anthropic o Gemini; sin créditos, pagas directamente al proveedor) y complementos para Elementor V4. Las actualizaciones y licencias salen de su propia plataforma, sin pasar por wordpress.org.
 - **[The Commons](https://commons.now/)**: agregador de noticias y red social sin algoritmo. La portada la decide la comunidad, con un voto por persona, y compartir tiene recompensa.
-- **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
 - **[ChronoMap](https://www.chronomap.top)**: reloj mundial con mapa y globo 3D, planificador de reuniones y generador de timestamps de Discord. Sin cuenta ni anuncios. App gratis para [Android en Google Play](https://play.google.com/store/apps/details?id=top.chronomap.app) y [Windows en Microsoft Store](https://apps.microsoft.com/detail/9pbr7jfs1mx0). [Código](https://github.com/agenciaRSE/chronomap).
-- **[ZenMark](https://zenmark.one/)**: tus marcadores en cualquier navegador y en el móvil, cifrados de extremo a extremo. Los importas una vez desde Chrome, Brave, Edge o Firefox con la extensión y los abres donde quieras, también en un móvil sin extensiones. La frase de acceso nunca sale de tu dispositivo. Gratis y sin rastreo. [Código](https://github.com/agenciaRSE/zenmark).
 
 ### Código abierto
 
@@ -162,11 +162,11 @@ I'm Diego Meijide, founder of **[AGENCIA RSE](https://agenciarse.com/en/studio/)
 Main projects:
 
 - **[AGENCIA RSE](https://agenciarse.com/en/)**: the studio's website. Custom WordPress development, AI for WordPress (MCP servers, assistants) and maintenance.
+- **[Where to live now](https://wheretolive.now/)**: compare 198 countries to decide where to move: prices, safety, weather and visas, worked out from the country you live in now. Interactive maps, free, public sources. In English and Spanish.
+- **[ZenMark](https://zenmark.one/)**: your bookmarks on every browser and phone, end-to-end encrypted. Import them once from Chrome, Brave, Edge or Firefox with the extension and open them anywhere, even on a phone with no extensions. Your passphrase never leaves your device. Free, no tracking. [Code](https://github.com/agenciaRSE/zenmark).
 - **[OpenVault](https://openvault.pro/)**: AI plugins for WordPress (alt text and WPML translation with OpenAI, Anthropic or Gemini; no credits, you pay the AI provider directly) and Elementor V4 add-ons. Updates and licences come from its own platform, not wordpress.org.
 - **[The Commons](https://commons.now/)**: a news aggregator and social network with no algorithm. The community decides the front page, one person one vote, and sharing is rewarded.
-- **[Where to live now](https://wheretolive.now/)**: compare 198 countries to decide where to move: prices, safety, weather and visas, worked out from the country you live in now. Interactive maps, free, public sources. In English and Spanish.
 - **[ChronoMap](https://www.chronomap.top)**: world clock with a map and 3D globe, meeting planner and Discord timestamp generator. No account, no ads. Free apps for [Android on Google Play](https://play.google.com/store/apps/details?id=top.chronomap.app) and [Windows on the Microsoft Store](https://apps.microsoft.com/detail/9pbr7jfs1mx0). [Code](https://github.com/agenciaRSE/chronomap).
-- **[ZenMark](https://zenmark.one/)**: your bookmarks on every browser and phone, end-to-end encrypted. Import them once from Chrome, Brave, Edge or Firefox with the extension and open them anywhere, even on a phone with no extensions. Your passphrase never leaves your device. Free, no tracking. [Code](https://github.com/agenciaRSE/zenmark).
 
 Open source:
 
