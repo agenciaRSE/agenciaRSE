@@ -1,6 +1,11 @@
-// Genera dist/faro.svg y dist/faro-dark.svg: la Torre de Hércules barre con su haz
-// el calendario de contribuciones, que hace de mar. Sin dependencias (Node 20+).
+// Genera dist/faro.svg y dist/faro-dark.svg: la Torre de Hércules, en 3D, barre con su haz el calendario de
+// contribuciones, convertido en un mar de columnas (más altas cuanto más trabajo hubo). Sin dependencias (Node 20+).
 // Uso: GITHUB_TOKEN=... node scripts/faro.mjs <usuario> [carpeta-salida]
+//
+// Proyección oblicua: el eje u (semanas) va a la derecha, el v (días) se aleja hacia arriba a la derecha y z sube.
+// El haz gira sobre el eje vertical de la torre: cuando apunta al fondo pasa por detrás de la torre, cuando apunta
+// hacia quien mira pasa por delante y deslumbra. Cada columna se ilumina en el instante en que el haz la cruza.
+// Animaciones: el haz con SMIL (cambia de forma) y el resto con CSS; con prefers-reduced-motion se para lo de CSS.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const [user = "agenciaRSE", out = "dist"] = process.argv.slice(2);
@@ -21,106 +26,225 @@ const cal = json.data.user.contributionsCollection.contributionCalendar;
 const LEVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
 const MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 
-// Lienzo y geometría
+// Lienzo y proyección
 const W = 1000, H = 300;
-const LAMP = { x: 104, y: 92 };
-const CELL = 11, GAP = 3, GX = 232, GY = 168;
-const ROT = 16; // segundos por vuelta; dos haces opuestos -> cada casilla se ilumina cada ROT/2
-const P = ROT / 2;
+const OY = 268, KX = 0.36, KY = 0.5; // suelo: y de la línea delantera; desplazamiento por unidad de profundidad
+const P = (u, v, z = 0) => [u + v * KX, OY - v * KY - z];
+const f = (n) => +n.toFixed(1);
+const pts = (a) => a.map(([x, y]) => `${f(x)},${f(y)}`).join(" ");
+
+// Calendario: columnas en el plano (u, v)
+const STEP_U = 13.4, STEP_V = 13, CELL = 10.4, GU = 196;
+const ROT = 16; // segundos por vuelta; dos haces opuestos: cada casilla se ilumina cada ROT/2
+const HALF = ROT / 2;
+const TOWER = { u: 128, v: -58 }; // eje de la torre en el suelo: delante a la izquierda, para que el haz barra el calendario
+const maxN = Math.max(1, ...cal.weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount)));
 
 const cells = [];
 const monthLabels = [];
 cal.weeks.forEach((w, col) => {
   w.contributionDays.forEach((d) => {
     const date = new Date(d.date + "T00:00:00Z");
-    const row = date.getUTCDay();
-    const x = GX + col * (CELL + GAP), y = GY + row * (CELL + GAP);
-    // Instante en que el haz (gira en sentido horario desde las 3 en punto) pasa por la casilla
-    const ang = (Math.atan2(y + CELL / 2 - LAMP.y, x + CELL / 2 - LAMP.x) * 180) / Math.PI;
-    const t = (((ang / 360) * ROT) % P + P) % P;
-    cells.push({ x, y, lvl: LEVEL[d.contributionLevel] ?? 0, n: d.contributionCount, date: d.date, delay: (t - P).toFixed(3) });
-    if (date.getUTCDate() === 1 && col < cal.weeks.length - 1) monthLabels.push({ x, m: MONTHS[date.getUTCMonth()] });
+    const row = date.getUTCDay(); // 0 = domingo, al fondo, como en GitHub arriba
+    const u = GU + col * STEP_U, v = (6 - row) * STEP_V;
+    const lvl = LEVEL[d.contributionLevel] ?? 0;
+    const h = d.contributionCount ? 4 + 34 * Math.sqrt(d.contributionCount / maxN) : 1.5;
+    // Instante en que el haz (ángulo 0 = hacia +u, girando hacia +v) pasa por la columna
+    const ang = Math.atan2(v + CELL / 2 - TOWER.v, u + CELL / 2 - TOWER.u);
+    const t = ((((ang / (2 * Math.PI)) * ROT) % HALF) + HALF) % HALF;
+    cells.push({ u, v, h, lvl, n: d.contributionCount, date: d.date, row, col, delay: (t - HALF).toFixed(3) });
+    if (date.getUTCDate() === 1 && col < cal.weeks.length - 1) monthLabels.push({ u, m: MONTHS[date.getUTCMonth()] });
   });
 });
+// Pintar de atrás hacia delante y de izquierda a derecha
+cells.sort((a, b) => b.v - a.v || a.u - b.u);
 
 // Estrellas con semilla fija: el cielo no cambia de un día a otro
 let seed = 7;
 const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-const stars = Array.from({ length: 70 }, () => ({
-  x: (rnd() * W).toFixed(1), y: (rnd() * 140).toFixed(1), r: (0.4 + rnd() * 1.1).toFixed(2),
+const stars = Array.from({ length: 80 }, () => ({
+  x: (rnd() * W).toFixed(1), y: (rnd() * 150).toFixed(1), r: (0.4 + rnd() * 1.1).toFixed(2),
   d: (rnd() * 6).toFixed(2), s: (3 + rnd() * 4).toFixed(2),
 }));
 
 const THEMES = {
   dark: {
-    sky: ["#070a1f", "#141a46", "#2a1f5c"], star: "#ffffff", text: "#e0e7ff", sub: "#a5b4fc",
-    levels: ["#151a3d", "#2e2a6b", "#4f46e5", "#7c3aed", "#a855f7"],
-    lit: "#fde68a", beam: "#fef3c7", beamOp: 0.32, rock: "#0b0d24", tower: "#2a2f5a", towerHi: "#3b4178", ramp: "#1c2048", glass: "#fde68a",
+    sky: ["#04061a", "#101645", "#2a1f5c"], star: "#ffffff", text: "#e0e7ff", sub: "#a5b4fc",
+    sea: ["#0d1033", "#070920"], wave: "#6366f1",
+    // Color de la cara superior de cada nivel; las caras laterales salen más oscuras
+    levels: ["#1b2050", "#3730a3", "#5b4ce6", "#8b5cf6", "#c084fc"],
+    lit: "#fde68a", beam: "#fff3c4", beamOp: 0.5,
+    rock: ["#1a1c3d", "#0a0b1e"], stone: ["#7c83b8", "#4b5189", "#2f3466"], ramp: "#b9bfe6", glass: "#fde68a",
   },
   light: {
-    sky: ["#c7d2fe", "#e0e7ff", "#f5f3ff"], star: "#ffffff", text: "#1e1b4b", sub: "#4f46e5",
-    levels: ["#dfe3fb", "#c4b5fd", "#8b5cf6", "#6d28d9", "#4c1d95"],
-    lit: "#f59e0b", beam: "#fbbf24", beamOp: 0.28, rock: "#5b5f8a", tower: "#9ca3c9", towerHi: "#b9bfe0", ramp: "#7c82b0", glass: "#fbbf24",
+    sky: ["#a5b4fc", "#dbe1fe", "#f5f3ff"], star: "#ffffff", text: "#1e1b4b", sub: "#4f46e5",
+    sea: ["#c7cdfa", "#a9b1f0"], wave: "#ffffff",
+    levels: ["#d6dbfa", "#b4a7fb", "#8b5cf6", "#6d28d9", "#4c1d95"],
+    lit: "#f59e0b", beam: "#fbbf24", beamOp: 0.42,
+    rock: ["#6b6fa0", "#454878"], stone: ["#eef0ff", "#c3c8ea", "#9ba1cf"], ramp: "#ffffff", glass: "#fbbf24",
   },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const fmt = new Intl.NumberFormat("es-ES");
 
+// Mezcla un color #rrggbb con negro (k < 1) o con blanco (k > 1)
+function shade(hex, k) {
+  const n = parseInt(hex.slice(1), 16);
+  const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((c) => Math.round(k <= 1 ? c * k : c + (255 - c) * (k - 1)));
+  return "#" + ch.map((c) => c.toString(16).padStart(2, "0")).join("");
+}
+
+// Caja en la proyección: devuelve las tres caras visibles (frente, derecha, techo)
+function box(u, v, z, w, d, h) {
+  return {
+    front: [P(u, v, z), P(u + w, v, z), P(u + w, v, z + h), P(u, v, z + h)],
+    right: [P(u + w, v, z), P(u + w, v + d, z), P(u + w, v + d, z + h), P(u + w, v, z + h)],
+    top: [P(u, v, z + h), P(u + w, v, z + h), P(u + w, v + d, z + h), P(u, v + d, z + h)],
+  };
+}
+
+function tower(c) {
+  const T = TOWER, s = [];
+  const B = 46; // lado del cuerpo principal
+  const u0 = T.u - B / 2, v0 = T.v - B / 2;
+  const body = box(u0, v0, 0, B, B, 150);
+  s.push(`<polygon points="${pts(body.right)}" fill="url(#stoneR)"/>`);
+  s.push(`<polygon points="${pts(body.front)}" fill="url(#stoneF)"/>`);
+  // Rampa exterior en espiral: en las caras visibles (frente: u crece; derecha: v crece)
+  const LAP = 4 * B, RISE = 34;
+  for (let z0 = 4; z0 < 140; z0 += RISE) {
+    const fz = (sPos) => z0 + (sPos / LAP) * RISE;
+    const a = P(u0, v0, fz(0)), b = P(u0 + B, v0, fz(B));
+    const cpt = P(u0 + B, v0 + B, fz(2 * B));
+    s.push(`<path d="M${pts([a])} L${pts([b])}" stroke="${c.ramp}" stroke-opacity=".55" stroke-width="3.2" stroke-linecap="round"/>`);
+    s.push(`<path d="M${pts([b])} L${pts([cpt])}" stroke="${c.ramp}" stroke-opacity=".3" stroke-width="3.2" stroke-linecap="round"/>`);
+  }
+  // Ventanas
+  for (const [du, z] of [[14, 40], [30, 76], [14, 112], [30, 128], [22, 20]]) {
+    const q = box(u0 + du, v0, z, 4, 0, 8).front;
+    s.push(`<polygon points="${pts(q)}" fill="${c.rock[1]}" fill-opacity=".85"/>`);
+  }
+  // Parapeto y segundo cuerpo
+  const par = box(u0 - 2, v0 - 2, 150, B + 4, B + 4, 5);
+  s.push(`<polygon points="${pts(par.right)}" fill="${c.stone[2]}"/><polygon points="${pts(par.front)}" fill="${c.stone[1]}"/><polygon points="${pts(par.top)}" fill="${c.stone[0]}"/>`);
+  const b2 = 30, u2 = T.u - b2 / 2, v2 = T.v - b2 / 2;
+  const sec = box(u2, v2, 155, b2, b2, 22);
+  s.push(`<polygon points="${pts(sec.right)}" fill="${c.stone[2]}"/><polygon points="${pts(sec.front)}" fill="${c.stone[1]}"/><polygon points="${pts(sec.top)}" fill="${c.stone[0]}"/>`);
+  // Linterna de cristal
+  const b3 = 16, u3 = T.u - b3 / 2, v3 = T.v - b3 / 2;
+  const lan = box(u3, v3, 177, b3, b3, 15);
+  s.push(`<polygon points="${pts(lan.right)}" fill="${shade(c.glass, 0.8)}"/><polygon points="${pts(lan.front)}" fill="${c.glass}"/>`);
+  // Cúpula
+  const [dx, dy] = P(T.u, T.v, 192);
+  s.push(`<path d="M${f(dx - 13)} ${f(dy)} Q${f(dx)} ${f(dy - 16)} ${f(dx + 13)} ${f(dy)} Z" fill="${c.stone[1]}"/>`);
+  s.push(`<line x1="${f(dx)}" y1="${f(dy - 8)}" x2="${f(dx)}" y2="${f(dy - 16)}" stroke="${c.stone[1]}" stroke-width="2"/>`);
+  return s.join("");
+}
+
+// Haz: polígono desde la lámpara, con forma muestreada para cada ángulo (SMIL), y visible delante o detrás
+const LAMP = P(TOWER.u, TOWER.v, 184);
+const N = 72, SPREAD = 0.075;
+// Distancia hasta donde el haz toca el mar, sin salir de la escena
+function reach(th) {
+  const c = Math.cos(th), si = Math.sin(th), lim = [];
+  if (si > 1e-6) lim.push((112 - TOWER.v) / si);
+  if (si < -1e-6) lim.push((-170 - TOWER.v) / si);
+  if (c > 1e-6) lim.push((1100 - TOWER.u) / c);
+  if (c < -1e-6) lim.push((-260 - TOWER.u) / c);
+  return Math.min(...lim);
+}
+function beamFrames(offset) {
+  const ds = [], front = [], glare = [];
+  for (let k = 0; k <= N; k++) {
+    const th = (k / N) * 2 * Math.PI + offset;
+    const e = (a) => {
+      const L = reach(a);
+      return P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, 0);
+    };
+    const a = e(th - SPREAD), b = e(th + SPREAD);
+    ds.push(`M${f(LAMP[0])} ${f(LAMP[1])}L${f(a[0])} ${f(a[1])}L${f(b[0])} ${f(b[1])}Z`);
+    // Detrás de la torre solo cuando apunta al fondo; si no, por delante de todo
+    front.push(Math.sin(th) > 0.55 ? 0 : 1);
+    glare.push(Math.max(0, -Math.sin(th)) ** 6);
+  }
+  return { ds: ds.join(";"), front, glare };
+}
+
 function svg(th) {
   const c = THEMES[th];
-  const beam = (rot) => `<path d="M${LAMP.x} ${LAMP.y} L${LAMP.x + 1150} ${LAMP.y - 60} L${LAMP.x + 1150} ${LAMP.y + 60} Z" fill="url(#beam)" transform="rotate(${rot} ${LAMP.x} ${LAMP.y})"/>`;
+  const beams = [0, Math.PI].map(beamFrames);
+  const anim = (vals) => `values="${vals.join(";")}" dur="${ROT}s" repeatCount="indefinite"`;
+  const beam = (b, layer) => {
+    const op = b.front.map((x) => (layer === "front" ? x : 1 - x));
+    return `<path fill="url(#beam)" filter="url(#soft)"><animate attributeName="d" values="${b.ds}" dur="${ROT}s" repeatCount="indefinite"/>` +
+      `<animate attributeName="opacity" ${anim(op)} calcMode="discrete"/></path>`;
+  };
+  const glare = beams[0].glare.map((g, k) => Math.max(g, beams[1].glare[k]).toFixed(2));
+  const groundTL = P(-40, 140), groundTR = P(W + 40, 140), groundBR = P(W + 40, -80), groundBL = P(-40, -80);
+  const labelY = OY + 18;
+
+  const cellSvg = cells.map((k) => {
+    const q = box(k.u, k.v, 0, CELL, CELL * 0.82, k.h);
+    const top = c.levels[k.lvl];
+    return `<g><title>${k.date}: ${k.n} contribuciones</title>` +
+      `<polygon points="${pts(q.right)}" fill="${shade(top, th === "dark" ? 0.55 : 0.78)}"/>` +
+      `<polygon points="${pts(q.front)}" fill="${shade(top, th === "dark" ? 0.72 : 0.88)}"/>` +
+      `<polygon points="${pts(q.top)}" fill="${top}"/>` +
+      `<polygon class="lit" points="${pts(q.top)}" fill="${c.lit}" fill-opacity="${(0.45 + 0.13 * k.lvl).toFixed(2)}" style="animation-delay:${k.delay}s"/>` +
+      `<polygon class="lit" points="${pts(q.front)}" fill="${c.lit}" fill-opacity="${(0.2 + 0.08 * k.lvl).toFixed(2)}" style="animation-delay:${k.delay}s"/></g>`;
+  }).join("\n");
+
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
 <title id="t">El faro de mis contribuciones</title>
-<desc id="d">La Torre de Hércules de A Coruña, de noche, barre con su haz el calendario de contribuciones de GitHub de ${esc(user)}: ${fmt.format(cal.totalContributions)} contribuciones en el último año. Cada día se ilumina al pasar la luz, más cuanto más trabajo hubo.</desc>
+<desc id="d">La Torre de Hércules de A Coruña, de noche y en 3D, barre con su haz el calendario de contribuciones de GitHub de ${esc(user)}: ${fmt.format(cal.totalContributions)} contribuciones en el último año. Cada día es una columna, más alta cuanto más trabajo hubo, y se ilumina al pasar la luz.</desc>
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="${c.sky[0]}"/><stop offset=".55" stop-color="${c.sky[1]}"/><stop offset="1" stop-color="${c.sky[2]}"/>
+    <stop offset="0" stop-color="${c.sky[0]}"/><stop offset=".6" stop-color="${c.sky[1]}"/><stop offset="1" stop-color="${c.sky[2]}"/>
   </linearGradient>
-  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="${c.beam}" stop-opacity="${c.beamOp + 0.25}"/>
-    <stop offset=".45" stop-color="${c.beam}" stop-opacity="${c.beamOp / 2}"/>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.sea[0]}"/><stop offset="1" stop-color="${c.sea[1]}"/></linearGradient>
+  <radialGradient id="beam" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="760" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="${c.beam}" stop-opacity="${c.beamOp + 0.3}"/>
+    <stop offset=".35" stop-color="${c.beam}" stop-opacity="${c.beamOp / 2}"/>
     <stop offset="1" stop-color="${c.beam}" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="halo"><stop offset="0" stop-color="${c.beam}" stop-opacity=".9"/><stop offset="1" stop-color="${c.beam}" stop-opacity="0"/></radialGradient>
+  </radialGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="${c.beam}" stop-opacity="1"/><stop offset=".3" stop-color="${c.beam}" stop-opacity=".5"/><stop offset="1" stop-color="${c.beam}" stop-opacity="0"/></radialGradient>
+  <linearGradient id="stoneF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.stone[0]}"/><stop offset="1" stop-color="${c.stone[1]}"/></linearGradient>
+  <linearGradient id="stoneR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.stone[1]}"/><stop offset="1" stop-color="${c.stone[2]}"/></linearGradient>
+  <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.rock[0]}"/><stop offset="1" stop-color="${c.rock[1]}"/></linearGradient>
+  <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
   <clipPath id="frame"><rect width="${W}" height="${H}" rx="18"/></clipPath>
 </defs>
 <style>
   .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
   .mono{font-family:"Cascadia Code","SFMono-Regular",Consolas,Menlo,monospace}
-  .rot{animation:spin ${ROT}s linear infinite;transform-origin:${LAMP.x}px ${LAMP.y}px}
-  .lit{opacity:0;animation:flash ${P}s linear infinite}
+  .lit{opacity:0;animation:flash ${HALF}s linear infinite}
   .st{animation:tw ease-in-out infinite alternate}
-  .halo{animation:pulse ${P}s ease-in-out infinite;transform-origin:${LAMP.x}px ${LAMP.y}px}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  @keyframes flash{0%{opacity:1}11%{opacity:0}98.5%{opacity:0}100%{opacity:1}}
+  .wv{animation:wv 7s linear infinite}
+  .halo{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes flash{0%{opacity:1}12%{opacity:0}98.5%{opacity:0}100%{opacity:1}}
   @keyframes tw{from{opacity:.15}to{opacity:.9}}
-  @keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.25);opacity:.55}}
-  @media (prefers-reduced-motion:reduce){.rot,.lit,.st,.halo{animation:none}.lit{opacity:0}}
+  @keyframes wv{to{stroke-dashoffset:-60}}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+  @media (prefers-reduced-motion:reduce){.lit,.st,.wv,.halo{animation:none}.lit{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
 <rect width="${W}" height="${H}" fill="url(#sky)"/>
 ${stars.map((s) => `<circle class="st" cx="${s.x}" cy="${s.y}" r="${s.r}" fill="${c.star}" style="animation-duration:${s.s}s;animation-delay:-${s.d}s"/>`).join("")}
-<g class="rot">${beam(0)}${beam(180)}</g>
+<polygon points="${pts([groundTL, groundTR, groundBR, groundBL])}" fill="url(#sea)"/>
+${[20, 50, 80, 110].map((v, i) => `<path class="wv" d="M${pts([P(-40, v)])} L${pts([P(W + 40, v)])}" stroke="${c.wave}" stroke-opacity="${0.1 + i * 0.02}" stroke-dasharray="18 42" style="animation-duration:${6 + i}s"/>`).join("")}
+${beams.map((b) => beam(b, "back")).join("")}
+<!-- Roca y Torre de Hércules -->
+<path d="M0 ${H} L0 ${OY - 34} Q30 ${OY - 52} 62 ${OY - 46} Q92 ${OY - 60} 128 ${OY - 44} Q160 ${OY - 40} 178 ${OY - 18} Q190 ${OY - 4} 196 ${H} Z" fill="url(#rock)"/>
+${tower(c)}
+<path d="M0 ${H} L0 ${OY - 10} Q40 ${OY - 22} 80 ${OY - 12} Q120 ${OY - 4} 150 ${OY + 6} L160 ${H} Z" fill="${c.rock[1]}"/>
 <g>
-${cells.map((k) => `<rect x="${k.x}" y="${k.y}" width="${CELL}" height="${CELL}" rx="2.5" fill="${c.levels[k.lvl]}"><title>${k.date}: ${k.n} contribuciones</title></rect>`).join("\n")}
+${cellSvg}
 </g>
-<g>
-${cells.map((k) => `<rect class="lit" x="${k.x}" y="${k.y}" width="${CELL}" height="${CELL}" rx="2.5" fill="${c.lit}" fill-opacity="${(0.32 + 0.16 * k.lvl).toFixed(2)}" style="animation-delay:${k.delay}s"/>`).join("")}
-</g>
-${monthLabels.map((m) => `<text class="mono" x="${m.x}" y="${GY + 7 * (CELL + GAP) + 12}" font-size="10" fill="${c.sub}">${m.m}</text>`).join("")}
-<!-- Torre de Hércules: base cuadrada con la rampa en diagonal, cuerpo alto, linterna y cúpula -->
-<path d="M0 300 L0 252 Q40 236 70 240 Q110 232 150 246 Q185 252 205 300 Z" fill="${c.rock}"/>
-<path d="M80 244 L84 128 L124 128 L128 244 Z" fill="${c.tower}"/>
-<path d="M104 128 L124 128 L128 244 L108 244 Z" fill="${c.towerHi}"/>
-<g stroke="${c.ramp}" stroke-width="3" stroke-linecap="round">
-  <path d="M82 232 L126 214"/><path d="M83 204 L125 186"/><path d="M83 176 L124 158"/><path d="M84 148 L124 132"/>
-</g>
-<rect x="90" y="108" width="28" height="20" fill="${c.tower}"/>
-<rect x="88" y="104" width="32" height="4" fill="${c.towerHi}"/>
-<rect x="95" y="86" width="18" height="18" rx="1" fill="${c.glass}"/>
-<path d="M92 86 Q104 70 116 86 Z" fill="${c.towerHi}"/>
-<circle class="halo" cx="${LAMP.x}" cy="${LAMP.y + 3}" r="26" fill="url(#halo)"/>
+${monthLabels.map((m) => { const [x] = P(m.u, 0); return `<text class="mono" x="${f(x)}" y="${labelY}" font-size="10" fill="${c.sub}">${m.m}</text>`; }).join("")}
+${beams.map((b) => beam(b, "front")).join("")}
+<circle class="halo" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="30" fill="url(#halo)"/>
+<circle cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="90" fill="url(#halo)" opacity="0"><animate attributeName="opacity" ${anim(glare)}/></circle>
 <text class="sans" x="${W - 24}" y="44" text-anchor="end" font-size="22" font-weight="700" fill="${c.text}">${fmt.format(cal.totalContributions)} contribuciones</text>
 <text class="mono" x="${W - 24}" y="66" text-anchor="end" font-size="12" fill="${c.sub}">último año · faro de Hércules · A Coruña</text>
 </g>
