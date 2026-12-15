@@ -94,6 +94,8 @@ diego_meijide:
 ### Proyectos solidarios
 
 - **[Fund One](https://fund-one.org/)**: plataforma gratuita que concentra las donaciones en una sola familia verificada hasta cubrir su objetivo, y después pasa a la siguiente. Ahora ayuda a la familia de Islam Abuhamada, en Gaza. Desarrollé la plataforma; no cobro comisión y las donaciones van directas por Chuffed.
+- **[Unsettled](https://unsettledvoices.com/)**: testimonios en primera persona de israelíes que dejaron Israel, rompieron con el sionismo o ambas cosas. Verificados, protegidos y contados con sus palabras, en inglés, hebreo y español.
+- **[Settler Violence](https://settlerviolence.com/)**: los ataques de colonos en Cisjordania ocupada, documentados, en un mapa y con el seguimiento de cómo acaba cada caso.
 
 ### Cómo uso la IA
 
@@ -152,6 +154,8 @@ Browser extensions:
 Charity projects:
 
 - **[Fund One](https://fund-one.org/)**: a free platform that focuses donations on one verified family until their goal is met, then moves on to the next. It currently supports Islam Abuhamada's family in Gaza. I built the platform; I take no cut, and donations go directly through Chuffed.
+- **[Unsettled](https://unsettledvoices.com/)**: first-person testimonies from Israelis who left Israel, broke with Zionism, or both. Verified, protected and told in their own words, in English, Hebrew and Spanish.
+- **[Settler Violence](https://settlerviolence.com/)**: settler attacks in the occupied West Bank, documented, mapped and followed to their outcome.
 
 AI assists me; it doesn't direct me. A person makes the decisions and every change is reviewed before it goes live.
 
