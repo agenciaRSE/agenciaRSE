@@ -43,49 +43,56 @@ diego_meijide:
 
 ### Con qué trabajo
 
-<p><sub><b>WORDPRESS</b></sub><br>
-  <img src="https://agenciarse.com/badges/wordpress.svg" height="32" alt="WordPress">
-  <img src="https://agenciarse.com/badges/woocommerce.svg" height="32" alt="WooCommerce">
-  <img src="https://agenciarse.com/badges/elementor.svg" height="32" alt="Elementor">
-  <img src="https://agenciarse.com/badges/oxygen.svg" height="32" alt="Oxygen">
-  <img src="https://agenciarse.com/badges/php.svg" height="32" alt="PHP">
-  <img src="https://agenciarse.com/badges/mariadb.svg" height="32" alt="MariaDB">
+<p><img src="https://agenciarse.com/badges/group-wordpress.svg?v=2" height="38" alt="WordPress"><br>
+  <img src="https://agenciarse.com/badges/wordpress.svg?v=2" height="32" alt="WordPress">
+  <img src="https://agenciarse.com/badges/woocommerce.svg?v=2" height="32" alt="WooCommerce">
+  <img src="https://agenciarse.com/badges/elementor.svg?v=2" height="32" alt="Elementor">
+  <img src="https://agenciarse.com/badges/oxygen.svg?v=2" height="32" alt="Oxygen">
+  <img src="https://agenciarse.com/badges/php.svg?v=2" height="32" alt="PHP">
+  <img src="https://agenciarse.com/badges/mariadb.svg?v=2" height="32" alt="MariaDB">
 </p>
 
-<p><sub><b>WEB Y APPS</b></sub><br>
-  <img src="https://agenciarse.com/badges/typescript.svg" height="32" alt="TypeScript">
-  <img src="https://agenciarse.com/badges/javascript.svg" height="32" alt="JavaScript">
-  <img src="https://agenciarse.com/badges/astro.svg" height="32" alt="Astro">
-  <img src="https://agenciarse.com/badges/react.svg" height="32" alt="React">
-  <img src="https://agenciarse.com/badges/solid.svg" height="32" alt="Solid">
-  <img src="https://agenciarse.com/badges/tailwindcss.svg" height="32" alt="Tailwind CSS">
-  <img src="https://agenciarse.com/badges/nodejs.svg" height="32" alt="Node.js">
-  <img src="https://agenciarse.com/badges/python.svg" height="32" alt="Python">
-  <img src="https://agenciarse.com/badges/expo.svg" height="32" alt="Expo">
-  <img src="https://agenciarse.com/badges/tauri.svg" height="32" alt="Tauri">
-  <img src="https://agenciarse.com/badges/chrome-extensions.svg" height="32" alt="Extensiones de Chrome con Manifest V3">
+<p><img src="https://agenciarse.com/badges/group-web.svg?v=2" height="38" alt="Web y apps"><br>
+  <img src="https://agenciarse.com/badges/typescript.svg?v=2" height="32" alt="TypeScript">
+  <img src="https://agenciarse.com/badges/javascript.svg?v=2" height="32" alt="JavaScript">
+  <img src="https://agenciarse.com/badges/astro.svg?v=2" height="32" alt="Astro">
+  <img src="https://agenciarse.com/badges/react.svg?v=2" height="32" alt="React">
+  <img src="https://agenciarse.com/badges/solid.svg?v=2" height="32" alt="Solid">
+  <img src="https://agenciarse.com/badges/tailwindcss.svg?v=2" height="32" alt="Tailwind CSS">
+  <img src="https://agenciarse.com/badges/nodejs.svg?v=2" height="32" alt="Node.js">
+  <img src="https://agenciarse.com/badges/python.svg?v=2" height="32" alt="Python">
+  <img src="https://agenciarse.com/badges/expo.svg?v=2" height="32" alt="Expo">
+  <img src="https://agenciarse.com/badges/tauri.svg?v=2" height="32" alt="Tauri">
+  <img src="https://agenciarse.com/badges/chrome-extensions.svg?v=2" height="32" alt="Extensiones de Chrome con Manifest V3">
 </p>
 
-<p><sub><b>INFRAESTRUCTURA</b></sub><br>
-  <img src="https://agenciarse.com/badges/cloudflare-workers.svg" height="32" alt="Cloudflare Workers">
-  <img src="https://agenciarse.com/badges/plesk.svg" height="32" alt="Plesk">
-  <img src="https://agenciarse.com/badges/docker.svg" height="32" alt="Docker">
-  <img src="https://agenciarse.com/badges/caddy.svg" height="32" alt="Caddy">
-  <img src="https://agenciarse.com/badges/github.svg" height="32" alt="GitHub">
+<p><img src="https://agenciarse.com/badges/group-infra.svg?v=2" height="38" alt="Infraestructura"><br>
+  <img src="https://agenciarse.com/badges/cloudflare-workers.svg?v=2" height="32" alt="Cloudflare Workers">
+  <img src="https://agenciarse.com/badges/plesk.svg?v=2" height="32" alt="Plesk">
+  <img src="https://agenciarse.com/badges/docker.svg?v=2" height="32" alt="Docker">
+  <img src="https://agenciarse.com/badges/caddy.svg?v=2" height="32" alt="Caddy">
+  <img src="https://agenciarse.com/badges/github.svg?v=2" height="32" alt="GitHub">
 </p>
 
-<p><sub><b>IA Y DÍA A DÍA</b></sub><br>
-  <img src="https://agenciarse.com/badges/claude.svg" height="32" alt="Claude">
-  <img src="https://agenciarse.com/badges/claude-code.svg" height="32" alt="Claude Code">
-  <img src="https://agenciarse.com/badges/anthropic.svg" height="32" alt="Anthropic">
-  <img src="https://agenciarse.com/badges/mcp.svg" height="32" alt="Model Context Protocol (MCP)">
-  <img src="https://agenciarse.com/badges/warp.svg" height="32" alt="Warp">
-  <img src="https://agenciarse.com/badges/n8n.svg" height="32" alt="n8n">
-  <img src="https://agenciarse.com/badges/elevenlabs.svg" height="32" alt="ElevenLabs">
-  <img src="https://agenciarse.com/badges/search-console.svg" height="32" alt="Google Search Console">
+<p><img src="https://agenciarse.com/badges/group-ia.svg?v=2" height="38" alt="IA y día a día"><br>
+  <img src="https://agenciarse.com/badges/claude.svg?v=2" height="32" alt="Claude">
+  <img src="https://agenciarse.com/badges/claude-code.svg?v=2" height="32" alt="Claude Code">
+  <img src="https://agenciarse.com/badges/anthropic.svg?v=2" height="32" alt="Anthropic">
+  <img src="https://agenciarse.com/badges/mcp.svg?v=2" height="32" alt="Model Context Protocol (MCP)">
+  <img src="https://agenciarse.com/badges/warp.svg?v=2" height="32" alt="Warp">
+  <img src="https://agenciarse.com/badges/n8n.svg?v=2" height="32" alt="n8n">
+  <img src="https://agenciarse.com/badges/elevenlabs.svg?v=2" height="32" alt="ElevenLabs">
+  <img src="https://agenciarse.com/badges/search-console.svg?v=2" height="32" alt="Google Search Console">
 </p>
 
 ### Proyectos principales
+
+<p>
+  <a href="https://agenciarse.com/"><img src="https://agenciarse.com/badges/project-agenciarse.svg?v=2" width="49%" alt="AGENCIA RSE: estudio WordPress e IA en A Coruña"></a>
+  <a href="https://openvault.pro/"><img src="https://agenciarse.com/badges/project-openvault.svg?v=2" width="49%" alt="OpenVault: plugins de WordPress con IA y para Elementor V4"></a>
+  <a href="https://commons.now/"><img src="https://agenciarse.com/badges/project-commons.svg?v=2" width="49%" alt="The Commons: noticias y red social sin algoritmo"></a>
+  <a href="https://wheretolive.now/"><img src="https://agenciarse.com/badges/project-wheretolive.svg?v=2" width="49%" alt="Where to live now: compara 198 países para irte a vivir"></a>
+</p>
 
 - **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
 - **[OpenVault](https://openvault.pro/)**: plugins de WordPress con IA (textos alternativos y traducción con WPML, con OpenAI, Anthropic o Gemini; sin créditos, pagas directamente al proveedor) y complementos para Elementor V4. Las actualizaciones y licencias salen de su propia plataforma, sin pasar por wordpress.org.
