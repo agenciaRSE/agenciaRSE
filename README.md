@@ -10,7 +10,7 @@
 
 Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**, un estudio pequeño de diseño y desarrollo WordPress de A Coruña. También trabajo en Barcelona con la agencia SEO [Orbitalia](https://www.orbitalia.com/). Llevo cada proyecto de principio a fin: quien habla contigo es quien toca tu web.
 
-<img src="https://agenciarse.com/badges/about.svg?v=1" width="100%" alt="diego_meijide.yaml. Estudio: AGENCIA RSE, de A Coruña y también en Barcelona, desde febrero de 2018. Hago mantenimiento y seguridad WordPress, diseño web WordPress, WooCommerce, IA en WordPress (con permisos limitados y opción de deshacer) y software a medida y extensiones de navegador. Reglas: presupuesto cerrado y por escrito, copia antes de tocar nada, y todo es tuyo: accesos, código y contenido.">
+<img src="https://agenciarse.com/badges/about.svg?v=2" width="100%" alt="diego_meijide.yaml. Estudio: AGENCIA RSE, de A Coruña y también en Barcelona, desde febrero de 2018. Hago mantenimiento y seguridad WordPress, diseño web WordPress, WooCommerce, IA en WordPress (con permisos limitados y opción de deshacer) y software a medida y extensiones de navegador. Reglas: presupuesto cerrado y por escrito, copia antes de tocar nada, y todo es tuyo: accesos, código y contenido.">
 
 ### Qué hago
 
