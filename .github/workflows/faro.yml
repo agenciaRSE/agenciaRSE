@@ -2,10 +2,16 @@ name: Faro de contribuciones
 
 on:
   schedule:
-    - cron: "0 4 * * *"
+    # UTC, desde antes del alba hasta después del ocaso en ambos solsticios.
+    - cron: "7,22,37,52 3-9,15-22 * * *"
+    - cron: "7 0,12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
+
+concurrency:
+  group: faro-output
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -21,12 +27,25 @@ jobs:
         with:
           node-version: 22
 
+      - name: Comprobar el ciclo solar
+        run: node --test scripts/solar.test.mjs
+
       - name: Dibujar el faro
         run: node scripts/faro.mjs ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Comprobar si han cambiado la escena o las contribuciones
+        id: compare
+        run: |
+          git fetch --depth=1 origin output
+          if git show FETCH_HEAD:faro.svg | cmp -s - dist/faro.svg &&
+             git show FETCH_HEAD:faro-dark.svg | cmp -s - dist/faro-dark.svg; then
+            echo "unchanged=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: crazy-max/ghaction-github-pages@v4
+        if: steps.compare.outputs.unchanged != 'true'
         with:
           target_branch: output
           build_dir: dist
