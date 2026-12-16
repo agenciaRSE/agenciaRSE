@@ -125,7 +125,7 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/output/faro-dark.svg">
-  <img src="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/output/faro.svg" width="100%" alt="La Torre de Hércules de A Coruña, de noche, barre con su haz el calendario de contribuciones de GitHub de Diego Meijide; cada día se ilumina al pasar la luz">
+  <img src="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/output/faro.svg" width="100%" alt="La Torre de Hércules al amanecer, de día, al atardecer o de noche según la hora solar de A Coruña. Cada columna representa un día de actividad de Diego Meijide en GitHub.">
 </picture>
 
 <details>
