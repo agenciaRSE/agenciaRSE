@@ -1,82 +1,14 @@
-<a href="https://agenciarse.com/estudio/"><img src="https://agenciarse.com/badges/hero.svg?v=1" width="100%" alt="Diego Meijide, fundador y desarrollador WordPress de AGENCIA RSE. Estudio de A Coruña, desde 2018."></a>
+<a href="https://agenciarse.com/estudio/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/main/assets/compacta.svg"><img src="assets/cabecera.svg" width="100%" alt="Diego Meijide · Desarrollo WordPress y software a medida · A Coruña y Barcelona"></picture></a>
 
-<p align="center">
-  <a href="https://agenciarse.com/estudio/"><img src="https://img.shields.io/badge/agenciarse.com-estudio-4f46e5?style=for-the-badge&logoColor=white" alt="agenciarse.com/estudio"></a>
-  <a href="https://www.linkedin.com/in/meijide/"><img src="https://img.shields.io/badge/LinkedIn-Diego_Meijide-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Diego Meijide"></a>
-  <a href="https://profiles.wordpress.org/dmeijide/"><img src="https://img.shields.io/badge/WordPress.org-dmeijide-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Perfil de WordPress.org"></a>
-</p>
+<p align="center"><a href="https://agenciarse.com/estudio/"><img src="assets/red-0.svg" width="84" alt="Estudio"></a> <a href="https://www.linkedin.com/in/meijide/"><img src="assets/red-1.svg" width="95" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/dmeijide/"><img src="assets/red-2.svg" width="130" alt="WordPress.org"></a></p>
 
-### Hola, soy Diego 👋
+Fundé **[AGENCIA RSE](https://agenciarse.com/estudio/)** en 2018. Desarrollo plugins, tiendas y herramientas para automatizar el trabajo diario. También colaboro con [Orbitalia](https://www.orbitalia.com/) en Barcelona.
 
-Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**, un estudio pequeño de diseño y desarrollo WordPress de A Coruña. También trabajo en Barcelona con la agencia SEO [Orbitalia](https://www.orbitalia.com/). Llevo cada proyecto de principio a fin: quien habla contigo es quien toca tu web.
+## Proyectos
 
-<img src="https://agenciarse.com/badges/about.svg?v=2" width="100%" alt="diego_meijide.yaml. Estudio: AGENCIA RSE, de A Coruña y también en Barcelona, desde febrero de 2018. Hago mantenimiento y seguridad WordPress, diseño web WordPress, WooCommerce, IA en WordPress (con permisos limitados y opción de deshacer) y software a medida y extensiones de navegador. Reglas: presupuesto cerrado y por escrito, copia antes de tocar nada, y todo es tuyo: accesos, código y contenido.">
+<p align="center"><a href="https://www.chronomap.top"><img src="assets/proyecto-chronomap.svg" width="404" alt="ChronoMap · Reloj mundial y planificación de reuniones entre husos."></a> <a href="https://zenmark.one/"><img src="assets/proyecto-zenmark.svg" width="404" alt="ZenMark · Marcadores sincronizados con cifrado de extremo a extremo."></a> <a href="https://openvault.pro/"><img src="assets/proyecto-openvault.svg" width="404" alt="OpenVault · Plugins de IA para WordPress y extensiones de Elementor."></a> <a href="https://wheretolive.now/"><img src="assets/proyecto-wheretolive.svg" width="404" alt="Where to live now · Compara precios, seguridad y visados en 198 países."></a> <a href="https://commons.now/"><img src="assets/proyecto-commons.svg" width="404" alt="The Commons · Noticias sin algoritmo. La comunidad elige la portada."></a> <a href="https://agenciarse.com/"><img src="assets/proyecto-agenciarse.svg" width="404" alt="AGENCIA RSE · El estudio donde desarrollo y mantengo webs WordPress."></a></p>
 
-### Qué hago
-
-<p>
-  <a href="https://agenciarse.com/mantenimiento-wordpress/"><img src="https://agenciarse.com/badges/service-mantenimiento.svg?v=1" width="49%" alt="Mantenimiento y seguridad WordPress: actualizaciones con copia previa, limpieza de malware, migraciones y velocidad"></a>
-  <a href="https://agenciarse.com/diseno-web-wordpress/"><img src="https://agenciarse.com/badges/service-diseno.svg?v=1" width="49%" alt="Diseño web WordPress: webs nuevas y rediseños, con el constructor que encaje"></a>
-  <a href="https://agenciarse.com/integraciones-woocommerce/"><img src="https://agenciarse.com/badges/service-woocommerce.svg?v=1" width="49%" alt="WooCommerce: tiendas, integraciones con proveedores y ERP, y Verifactu"></a>
-  <a href="https://agenciarse.com/ia-wordpress/"><img src="https://agenciarse.com/badges/service-ia.svg?v=1" width="49%" alt="IA en WordPress: asistentes y conexión de Claude o ChatGPT a tu web"></a>
-  <a href="https://agenciarse.com/software-a-medida/"><img src="https://agenciarse.com/badges/service-software.svg?v=1" width="49%" alt="Software a medida y extensiones de navegador (Manifest V3)"></a>
-  <a href="https://agenciarse.com/#contacto"><img src="https://agenciarse.com/badges/service-contacto.svg?v=1" width="49%" alt="¿Hablamos? Presupuesto cerrado y por escrito, antes de empezar"></a>
-</p>
-
-### Con qué trabajo
-
-<p><img src="https://agenciarse.com/badges/group-wordpress.svg?v=3" height="38" alt="WordPress"><br>
-  <img src="https://agenciarse.com/badges/wordpress.svg?v=2" height="32" alt="WordPress">
-  <img src="https://agenciarse.com/badges/woocommerce.svg?v=2" height="32" alt="WooCommerce">
-  <img src="https://agenciarse.com/badges/elementor.svg?v=2" height="32" alt="Elementor">
-  <img src="https://agenciarse.com/badges/oxygen.svg?v=2" height="32" alt="Oxygen">
-  <img src="https://agenciarse.com/badges/php.svg?v=2" height="32" alt="PHP">
-  <img src="https://agenciarse.com/badges/mariadb.svg?v=2" height="32" alt="MariaDB">
-</p>
-
-<p><img src="https://agenciarse.com/badges/group-web.svg?v=3" height="38" alt="Web y apps"><br>
-  <img src="https://agenciarse.com/badges/typescript.svg?v=2" height="32" alt="TypeScript">
-  <img src="https://agenciarse.com/badges/javascript.svg?v=2" height="32" alt="JavaScript">
-  <img src="https://agenciarse.com/badges/astro.svg?v=2" height="32" alt="Astro">
-  <img src="https://agenciarse.com/badges/react.svg?v=2" height="32" alt="React">
-  <img src="https://agenciarse.com/badges/solid.svg?v=2" height="32" alt="Solid">
-  <img src="https://agenciarse.com/badges/tailwindcss.svg?v=2" height="32" alt="Tailwind CSS">
-  <img src="https://agenciarse.com/badges/nodejs.svg?v=2" height="32" alt="Node.js">
-  <img src="https://agenciarse.com/badges/python.svg?v=2" height="32" alt="Python">
-  <img src="https://agenciarse.com/badges/expo.svg?v=2" height="32" alt="Expo">
-  <img src="https://agenciarse.com/badges/tauri.svg?v=2" height="32" alt="Tauri">
-  <img src="https://agenciarse.com/badges/chrome-extensions.svg?v=2" height="32" alt="Extensiones de Chrome con Manifest V3">
-</p>
-
-<p><img src="https://agenciarse.com/badges/group-infra.svg?v=3" height="38" alt="Infraestructura"><br>
-  <img src="https://agenciarse.com/badges/cloudflare-workers.svg?v=2" height="32" alt="Cloudflare Workers">
-  <img src="https://agenciarse.com/badges/plesk.svg?v=2" height="32" alt="Plesk">
-  <img src="https://agenciarse.com/badges/docker.svg?v=2" height="32" alt="Docker">
-  <img src="https://agenciarse.com/badges/caddy.svg?v=2" height="32" alt="Caddy">
-  <img src="https://agenciarse.com/badges/github.svg?v=2" height="32" alt="GitHub">
-</p>
-
-<p><img src="https://agenciarse.com/badges/group-ia.svg?v=3" height="38" alt="IA y día a día"><br>
-  <img src="https://agenciarse.com/badges/claude.svg?v=2" height="32" alt="Claude">
-  <img src="https://agenciarse.com/badges/claude-code.svg?v=2" height="32" alt="Claude Code">
-  <img src="https://agenciarse.com/badges/anthropic.svg?v=2" height="32" alt="Anthropic">
-  <img src="https://agenciarse.com/badges/mcp.svg?v=2" height="32" alt="Model Context Protocol (MCP)">
-  <img src="https://agenciarse.com/badges/warp.svg?v=2" height="32" alt="Warp">
-  <img src="https://agenciarse.com/badges/n8n.svg?v=2" height="32" alt="n8n">
-  <img src="https://agenciarse.com/badges/elevenlabs.svg?v=2" height="32" alt="ElevenLabs">
-  <img src="https://agenciarse.com/badges/search-console.svg?v=2" height="32" alt="Google Search Console">
-</p>
-
-### Proyectos principales
-
-<p>
-  <a href="https://agenciarse.com/"><img src="https://agenciarse.com/badges/project-agenciarse.svg?v=2" width="49%" alt="AGENCIA RSE: estudio WordPress e IA en A Coruña"></a>
-  <a href="https://wheretolive.now/"><img src="https://agenciarse.com/badges/project-wheretolive.svg?v=2" width="49%" alt="Where to live now: compara 198 países para irte a vivir"></a>
-  <a href="https://zenmark.one/"><img src="https://agenciarse.com/badges/project-zenmark.svg?v=2" width="49%" alt="ZenMark: marcadores cifrados en cualquier navegador"></a>
-  <a href="https://openvault.pro/"><img src="https://agenciarse.com/badges/project-openvault.svg?v=2" width="49%" alt="OpenVault: plugins de WordPress con IA y para Elementor V4"></a>
-  <a href="https://commons.now/"><img src="https://agenciarse.com/badges/project-commons.svg?v=2" width="49%" alt="The Commons: noticias y red social sin algoritmo"></a>
-  <a href="https://www.chronomap.top"><img src="https://agenciarse.com/badges/project-chronomap.svg?v=2" width="49%" alt="ChronoMap: reloj mundial con mapa y globo 3D"></a>
-</p>
+<details><summary>Detalles, descargas y repositorios de los seis proyectos</summary>
 
 - **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
 - **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
@@ -85,7 +17,16 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
 - **[The Commons](https://commons.now/)**: agregador de noticias y red social sin algoritmo. La portada la decide la comunidad, con un voto por persona, y compartir tiene recompensa.
 - **[ChronoMap](https://www.chronomap.top)**: reloj mundial con mapa y globo 3D, planificador de reuniones y generador de timestamps de Discord. Sin cuenta ni anuncios. App gratis para [Android en Google Play](https://play.google.com/store/apps/details?id=top.chronomap.app) y [Windows en Microsoft Store](https://apps.microsoft.com/detail/9pbr7jfs1mx0). [Código](https://github.com/agenciaRSE/chronomap).
 
-### Código abierto
+</details>
+
+## Código abierto
+
+- **[chronomap](https://github.com/agenciaRSE/chronomap)** · Reloj mundial con globo 3D y horarios para Discord.
+- **[zenmark](https://github.com/agenciaRSE/zenmark)** · Extensión para compartir marcadores entre navegadores.
+- **[imap-email-mcp](https://github.com/agenciaRSE/imap-email-mcp)** · Servidor de correo IMAP y SMTP en un archivo Python.
+- **[deskwidgets](https://github.com/agenciaRSE/deskwidgets)** · Widgets nativos de Windows para red, rendimiento y uso de Claude Code.
+
+<details><summary>Herramientas, plugins y extensiones</summary>
 
 **Herramientas**
 
@@ -105,23 +46,59 @@ Desde febrero de 2018 dirijo **[AGENCIA RSE](https://agenciarse.com/estudio/)**,
 - **[Staging Guard](https://agenciarse.com/software-a-medida/plugins-wordpress/staging-guard/)**: tu copia de pruebas de WordPress fuera de Google y de tus estadísticas. Pone noindex en toda la web, corta GA4, GTM, Google Ads y el píxel de Meta, pausa los webhooks de WooCommerce y, si quieres, para o redirige el correo. No cambia ningún ajuste guardado y no hace nada en la web real. [Código](https://github.com/agenciaRSE/agencia-rse-staging-guard).
 - **[Simple Favorites → My Favorites](https://github.com/agenciaRSE/sf-to-mf-migrator)**: migra los favoritos de los usuarios entre plugins y reemplaza los shortcodes. Archivado como referencia.
 
-### Extensiones publicadas
+**Extensiones publicadas**
 
 - **[KVM Console Paste](https://agenciarse.com/extensiones-navegador/kvm-console-paste/)**: pega texto en consolas KVM web (noVNC) simulando pulsaciones. Gratis en Chrome Web Store.
 - **[CleanTabs AI](https://agenciarse.com/extensiones-navegador/cleantabs-ai/)**: cierra las pestañas que ya no necesitas con la IA del propio navegador y aprende de tus correcciones. Todo en local. Gratis en Chrome Web Store.
 - **[Tab Audio Recorder](https://agenciarse.com/extensiones-navegador/tab-audio-recorder/)**: graba el audio de una pestaña de Chrome en WebM o MP3, todo en local.
 
-### Proyectos solidarios
+</details>
+
+## Con qué trabajo
+
+**WordPress**
+
+<p><img src="assets/tech-wordpress.svg" width="116" alt="WordPress"> <img src="assets/tech-woocommerce.svg" width="144" alt="WooCommerce"> <img src="assets/tech-elementor.svg" width="110" alt="Elementor"> <img src="assets/tech-oxygen.svg" width="86" alt="Oxygen"> <img src="assets/tech-php.svg" width="73" alt="PHP"> <img src="assets/tech-mariadb.svg" width="100" alt="MariaDB"></p>
+
+**Web y apps**
+
+<p><img src="assets/tech-typescript.svg" width="115" alt="TypeScript"> <img src="assets/tech-javascript.svg" width="113" alt="JavaScript"> <img src="assets/tech-astro.svg" width="81" alt="Astro"> <img src="assets/tech-react.svg" width="82" alt="React"> <img src="assets/tech-solid.svg" width="78" alt="Solid"> <img src="assets/tech-tailwindcss.svg" width="129" alt="Tailwind CSS"> <img src="assets/tech-nodejs.svg" width="95" alt="Node.js"> <img src="assets/tech-python.svg" width="91" alt="Python"> <img src="assets/tech-expo.svg" width="78" alt="Expo"> <img src="assets/tech-tauri.svg" width="79" alt="Tauri"> <img src="assets/tech-chrome-extensions.svg" width="129" alt="Extensiones de Chrome con Manifest V3"></p>
+
+<details><summary>Infraestructura, IA y automatización</summary>
+
+**Infraestructura**
+
+<p><img src="assets/tech-cloudflare-workers.svg" width="168" alt="Cloudflare Workers"> <img src="assets/tech-plesk.svg" width="81" alt="Plesk"> <img src="assets/tech-docker.svg" width="92" alt="Docker"> <img src="assets/tech-caddy.svg" width="87" alt="Caddy"> <img src="assets/tech-github.svg" width="90" alt="GitHub"></p>
+
+**IA y automatización**
+
+<p><img src="assets/tech-claude.svg" width="91" alt="Claude"> <img src="assets/tech-claude-code.svg" width="127" alt="Claude Code"> <img src="assets/tech-anthropic.svg" width="108" alt="Anthropic"> <img src="assets/tech-mcp.svg" width="77" alt="Model Context Protocol (MCP)"> <img src="assets/tech-warp.svg" width="80" alt="Warp"> <img src="assets/tech-n8n.svg" width="71" alt="n8n"> <img src="assets/tech-elevenlabs.svg" width="118" alt="ElevenLabs"> <img src="assets/tech-search-console.svg" width="145" alt="Google Search Console"></p>
+
+
+
+</details>
+
+## Trabajo con clientes
+
+Hablo contigo y me encargo del desarrollo de principio a fin. Acordamos el presupuesto por escrito, hago una copia antes de cada cambio y te entrego el código, los accesos y el contenido.
+
+<p align="center"><a href="https://agenciarse.com/mantenimiento-wordpress/"><img src="assets/servicio-mantenimiento.svg" width="404" alt="Mantenimiento y seguridad · Copias, migraciones y rendimiento"></a> <a href="https://agenciarse.com/diseno-web-wordpress/"><img src="assets/servicio-diseno.svg" width="404" alt="Diseño web WordPress · Diseño y desarrollo a medida"></a> <a href="https://agenciarse.com/integraciones-woocommerce/"><img src="assets/servicio-woocommerce.svg" width="404" alt="WooCommerce · Tiendas, proveedores y ERP"></a> <a href="https://agenciarse.com/ia-wordpress/"><img src="assets/servicio-ia.svg" width="404" alt="IA en WordPress · Asistentes y servidores MCP"></a> <a href="https://agenciarse.com/software-a-medida/"><img src="assets/servicio-software.svg" width="404" alt="Software a medida · Aplicaciones y extensiones"></a> <a href="https://agenciarse.com/#contacto"><img src="assets/servicio-contacto.svg" width="404" alt="¿Hablamos? · Cuéntame tu proyecto"></a></p>
+
+<details><summary>Cómo uso la IA</summary>
+
+> La IA me asiste; no me dirige. La uso a diario para programar y revisar, pero las decisiones las toma una persona y cada cambio se revisa antes de llegar a tu web.
+
+</details>
+
+<details><summary>Proyectos solidarios</summary>
 
 - **[Fund One](https://fund-one.org/)**: plataforma gratuita que concentra las donaciones en una sola familia verificada hasta cubrir su objetivo, y después pasa a la siguiente. Ahora ayuda a la familia de Islam Abuhamada, en Gaza. Desarrollé la plataforma; no cobro comisión y las donaciones van directas por Chuffed.
 - **[Unsettled](https://unsettledvoices.com/)**: testimonios en primera persona de israelíes que dejaron Israel, rompieron con el sionismo o ambas cosas. Verificados, protegidos y contados con sus palabras, en inglés, hebreo y español.
 - **[Settler Violence](https://settlerviolence.com/)**: los ataques de colonos en Cisjordania ocupada, documentados, en un mapa y con el seguimiento de cómo acaba cada caso.
 
-### Cómo uso la IA
+</details>
 
-> La IA me asiste; no me dirige. La uso a diario para programar y revisar, pero las decisiones las toma una persona y cada cambio se revisa antes de llegar a tu web.
-
-### Mi actividad
+## Mi actividad
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/output/faro-dark.svg">
