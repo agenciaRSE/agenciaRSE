@@ -1,11 +1,3 @@
-// Genera dist/faro.svg y dist/faro-dark.svg: la Torre de Hércules, en 3D, barre con su haz el calendario de
-// contribuciones, convertido en un mar de columnas (más altas cuanto más trabajo hubo). Sin dependencias (Node 20+).
-// Uso: GITHUB_TOKEN=... node scripts/faro.mjs <usuario> [carpeta-salida]
-//
-// Proyección oblicua: el eje u (semanas) va a la derecha, el v (días) se aleja hacia arriba a la derecha y z sube.
-// El haz gira sobre el eje vertical de la torre: cuando apunta al fondo pasa por detrás de la torre, cuando apunta
-// hacia quien mira pasa por delante y deslumbra. Cada columna se ilumina en el instante en que el haz la cruza.
-// Animaciones: el haz con SMIL (cambia de forma) y el resto con CSS; con prefers-reduced-motion se para lo de CSS.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const [user = "agenciaRSE", out = "dist"] = process.argv.slice(2);
@@ -13,7 +5,7 @@ const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error("Falta GITHUB_TOKEN");
 
 const query = `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{
-  totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}`;
+  totalContributions weeks{contributionDays{date contributionCount}}}}}}`;
 const res = await fetch("https://api.github.com/graphql", {
   method: "POST",
   headers: { Authorization: `bearer ${token}`, "Content-Type": "application/json", "User-Agent": "faro-svg" },
@@ -23,268 +15,163 @@ const json = await res.json();
 if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors ?? json));
 const cal = json.data.user.contributionsCollection.contributionCalendar;
 
-const LEVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
-const MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 
-// Lienzo y proyección
-const W = 1000, H = 300;
-const OY = 268, KX = 0.36, KY = 0.5; // suelo: y de la línea delantera; desplazamiento por unidad de profundidad
-const P = (u, v, z = 0) => [u + v * KX, OY - v * KY - z];
-const f = (n) => +n.toFixed(1);
-const pts = (a) => a.map(([x, y]) => `${f(x)},${f(y)}`).join(" ");
+// Proyección oblicua del calendario. El domingo queda al fondo.
+const startOffset = 1.35; // Iniciar con el haz sobre el calendario.
+const months = "ene feb mar abr may jun jul ago sep oct nov dic".split(" ");
+const days = cal.weeks.flatMap(w => w.contributionDays);
+const peak = Math.max(1, ...days.map(d => d.contributionCount));
+const fmt = new Intl.NumberFormat("es-ES", {useGrouping:"always"});
+const repeat = (n, fn) => Array.from({length:n}, (_,i) => fn(i)).join("");
+const path = (d, color, opacity=1) => `<path fill="${color}" opacity="${opacity}" d="${d}"/>`;
+const dot = (x,y,r,color) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}"/>`;
+const gradient = (id, colors, horizontal=false) =>
+  `<linearGradient id="${id}" x2="${+horizontal}" y2="${+!horizontal}">` +
+  colors.map(([offset,color,alpha=1]) =>
+    `<stop offset="${offset}" stop-color="#${color}" stop-opacity="${alpha}"/>`).join("") + "</linearGradient>";
 
-// Calendario: columnas en el plano (u, v)
-const STEP_U = 13.4, STEP_V = 13, CELL = 10.4, GU = 196;
-const ROT = 16; // segundos por vuelta; dos haces opuestos: cada casilla se ilumina cada ROT/2
-const HALF = ROT / 2;
-const TOWER = { u: 128, v: -58 }; // eje de la torre en el suelo: delante a la izquierda, para que el haz barra el calendario
-const maxN = Math.max(1, ...cal.weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount)));
+function calendar() {
+  const pitch = 827 / cal.weeks.length;
+  const labels = [];
+  const rows = Array(7).fill("");
+  for (const [i, week] of cal.weeks.entries()) {
+    for (const {date, contributionCount:n} of week.contributionDays) {
+      const day = new Date(date);
+      const row = day.getUTCDay();
+      const u = Math.round(277 + i*pitch);
+      if (day.getUTCDate() === 1 && i < cal.weeks.length-1)
+        labels.push(`<text x="${u+8}" y="383">${months[day.getUTCMonth()]}</text>`);
+      const x = u + (6-row)*8;
+      const y = 349 - (6-row)*14;
+      const h = n ? 4 + Math.round(66*Math.sqrt(n/peak)) : 3;
+      const level = n ? Math.min(4,1+Math.floor(4*Math.sqrt(n/peak))) : 0;
+      // El haz recorre 60 grados en seis segundos. Iluminar la tapa al cruzar su centro.
+      const angle = Math.atan2(y-h-5-72,x+10-155)*180/Math.PI;
+      const delay = ((angle-6)/10-6-startOffset).toFixed(2);
+      rows[row] += `<g transform="translate(${x} ${y-h})"><title>${date} · ${n} ${n===1?"contribución":"contribuciones"}</title>
+<path fill="url(#wall${level})" d="M0 0h13v${h}H0Z"/><path fill="${sides[level]}" d="M13 0l6-11v${h}l-6 11Z"/>
+<use href="#cap" fill="${tops[level]}"/><use href="#cap" class="flash" style="animation-delay:${delay}s"/></g>\n`;
+    }
+  }
+  return rows.join("") + `<g fill="#c6d6f1" font-size="23" text-anchor="middle">${labels.join("")}</g>`;
+}
 
-const cells = [];
-const monthLabels = [];
-cal.weeks.forEach((w, col) => {
-  w.contributionDays.forEach((d) => {
-    const date = new Date(d.date + "T00:00:00Z");
-    const row = date.getUTCDay(); // 0 = domingo, al fondo, como en GitHub arriba
-    const u = GU + col * STEP_U, v = (6 - row) * STEP_V;
-    const lvl = LEVEL[d.contributionLevel] ?? 0;
-    const h = d.contributionCount ? 4 + 34 * Math.sqrt(d.contributionCount / maxN) : 1.5;
-    // Instante en que el haz (ángulo 0 = hacia +u, girando hacia +v) pasa por la columna
-    const ang = Math.atan2(v + CELL / 2 - TOWER.v, u + CELL / 2 - TOWER.u);
-    const t = ((((ang / (2 * Math.PI)) * ROT) % HALF) + HALF) % HALF;
-    cells.push({ u, v, h, lvl, n: d.contributionCount, date: d.date, row, col, delay: (t - HALF).toFixed(3) });
-    if (date.getUTCDate() === 1 && col < cal.weeks.length - 1) monthLabels.push({ u, m: MONTHS[date.getUTCMonth()] });
+const tops = ["#465584","#939bff","#64d5ff","#62ffeb","#fff5b4"];
+const sides = ["#172245","#363481","#2050a6","#107794","#dd764f"];
+const fronts = ["#303c69","#6858dc","#398ee7","#27c7d4","#ffbb65"];
+
+function coast() {
+  let seed = 193;
+  const random = n => Math.floor(n*(seed=seed*16807%2147483647)/2147483647);
+  const stars = repeat(105, i => {
+    const x=random(1200), y=random(152);
+    if(x>720 && y<125) return "";
+    return i%13 ? dot(x,y,0.5+random(10)/10,"#fff9") :
+      path(`M${x} ${y-5}l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z`,"#fff6d8");
   });
-});
-// Pintar de atrás hacia delante y de izquierda a derecha
-cells.sort((a, b) => b.v - a.v || a.u - b.u);
-
-// Estrellas con semilla fija: el cielo no cambia de un día a otro
-let seed = 7;
-const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-const stars = Array.from({ length: 80 }, () => ({
-  x: (rnd() * W).toFixed(1), y: (rnd() * 150).toFixed(1), r: (0.4 + rnd() * 1.1).toFixed(2),
-  d: (rnd() * 6).toFixed(2), s: (3 + rnd() * 4).toFixed(2),
-}));
-
-const THEMES = {
-  dark: {
-    sky: ["#04061a", "#101645", "#2a1f5c"], star: "#ffffff", text: "#e0e7ff", sub: "#a5b4fc",
-    sea: ["#0d1033", "#070920"], wave: "#6366f1",
-    // Color de la cara superior de cada nivel; las caras laterales salen más oscuras
-    levels: ["#1b2050", "#3730a3", "#5b4ce6", "#8b5cf6", "#c084fc"],
-    lit: "#fde68a", beam: "#fff3c4", beamOp: 0.5,
-    rock: ["#1a1c3d", "#0a0b1e"], stone: ["#7c83b8", "#4b5189", "#2f3466"], ramp: "#b9bfe6", glass: "#fde68a",
-  },
-  light: {
-    sky: ["#a5b4fc", "#dbe1fe", "#f5f3ff"], star: "#ffffff", text: "#1e1b4b", sub: "#4f46e5",
-    sea: ["#c7cdfa", "#a9b1f0"], wave: "#ffffff",
-    levels: ["#d6dbfa", "#b4a7fb", "#8b5cf6", "#6d28d9", "#4c1d95"],
-    lit: "#f59e0b", beam: "#fbbf24", beamOp: 0.42,
-    rock: ["#6b6fa0", "#454878"], stone: ["#eef0ff", "#c3c8ea", "#9ba1cf"], ramp: "#ffffff", glass: "#fbbf24",
-  },
-};
-
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
-const fmt = new Intl.NumberFormat("es-ES");
-
-// Mezcla un color #rrggbb con negro (k < 1) o con blanco (k > 1)
-function shade(hex, k) {
-  const n = parseInt(hex.slice(1), 16);
-  const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((c) => Math.round(k <= 1 ? c * k : c + (255 - c) * (k - 1)));
-  return "#" + ch.map((c) => c.toString(16).padStart(2, "0")).join("");
+  const lights = repeat(90, () => dot(random(1200),199+random(6),0.6+random(9)/10,"#ffda9d"));
+  const ripples = repeat(270, () => {
+    const y=207+random(146);
+    return path(`M${random(1200)} ${y}h${5+random(55)}l-8 1.6Z`,y<235?"#ffc4ac":"#839eef",0.15+random(30)/100);
+  });
+  return `<rect width="1200" height="210" fill="url(#sky)"/>${stars}
+  <path fill="#ffb5ad" opacity=".24" d="M0 131l92 7 147-1-135 7H0ZM383 168l124-12 44 2 50-5 149 15-199-5ZM865 137l225-18 110 3v16l-119-10Z"/>
+  <path fill="#51487b" d="M0 172l61 4 109 23 72-13 30 1 36-9 68 18 105 8 179-4 52-12 43 2 86-23 42 3 35-6 96 24 186-22v44H0Z"/>
+  <path fill="#262b57" d="M0 184l132 9 63-4 42 9 63-4 62 8 77 2 42-5 66 4 74-1 40-7 54 3 72-9 87 4 56-12 44 3 54-12 46 2 126-26v63H0Z"/>
+  ${lights}<path fill="url(#sea)" d="M0 206h1200v204H0Z"/>${ripples}
+  <g stroke="#262448" stroke-width="2.8" fill="none" stroke-linecap="round">
+    <path d="M382 119q10-2 17 7 3-10 15-12M428 100q6-1 11 5 4-8 12-8M459 130q7-2 13 4 3-7 11-8"/>
+  </g>`;
 }
 
-// Caja en la proyección: devuelve las tres caras visibles (frente, derecha, techo)
-function box(u, v, z, w, d, h) {
-  return {
-    front: [P(u, v, z), P(u + w, v, z), P(u + w, v, z + h), P(u, v, z + h)],
-    right: [P(u + w, v, z), P(u + w, v + d, z), P(u + w, v + d, z + h), P(u + w, v, z + h)],
-    top: [P(u, v, z + h), P(u + w, v, z + h), P(u + w, v + d, z + h), P(u, v + d, z + h)],
-  };
+// Las dos fachadas comparten la esquina y las bandas de la antigua rampa.
+function tower() {
+  const stones = repeat(23,i => {
+    const y = 133+i*6;
+    return path(`M120 ${y}l46 5 25-8v1l-25 8-46-5Z`,"#512e53",.19)
+      + path(`M${125+(i*17)%32} ${y+2}h7v4h-7Z`,"#fff8cd",.16);
+  });
+  const windows = repeat(3,i => `<g transform="translate(0 ${i*41})">
+    <path d="M139 149l9 1v15l-9-1Z" fill="#ffefb3"/>
+    <path d="M139 149l8 1v12l-8-1Z" fill="#432c49"/>
+    <path d="M142 152h5v10l-5-1Z" fill="${i===1?"#ffbb57":"#201f3a"}"/>
+    <path d="M175 149l6-2v13l-6 2Z" fill="#191d3e"/>
+    ${i<2 ? `<path d="M119 178l47-18 25-30v5l-25 30-47 18Z" fill="#623952" opacity=".8"/>
+    <path d="M119 183l47-18v2l-47 18Z" fill="#fff3ba"/>` : ""}
+  </g>`);
+  return `<path fill="#141b36" d="M0 257l61-13 65 6 54-3 40 14 12 23 22 17-11 20 24 30-30 11 25 48H0Z"/>
+  <path fill="#474171" d="M0 284l54-20 65 14-50 13-22 40-47 21ZM137 276l68-7-10 33-24 8-28 37-28-14ZM212 285l42 16-27 12 10 29-34-34Z"/>
+  <path fill="#28274e" d="M0 298l69-7-22 40 66-29-12 44-67 23L0 356ZM166 275l-29 45 10-48ZM171 310l24-8-7 54-55 54H93Z"/>
+  <path fill="#78608c" d="M0 287l54-23-15 17ZM119 278l47-3-52 17-45-1ZM204 269l16-8 12 23-22-9-15 27Z"/>
+  <path fill="#23736e" d="M0 248l64-10 82 1 74 22-38 15-70 2-38-10-74 13Z"/>
+  <path fill="#61aa83" d="M0 248l64-10 82 1 74 22-105 1-41-6-74 13Z"/>
+  <path fill="#f3bf83" d="M0 255l63-9 85 5-6 5-78-7-64 12Z"/>
+  <path fill="#443858" d="M102 242l67 9 36-12v15l-36 12-67-11Z"/>
+  <path fill="#e28c66" d="M102 242l67 9v15l-67-11Z"/>
+  <path fill="#ffda94" d="M102 242l38-10 65 7-36 12Z"/>
+  <path fill="url(#stone)" d="M120 129l46 5v115l-47-6Z"/>
+  <path fill="#77536c" d="M166 134l25-8 1 115-26 8Z"/>
+  ${stones}${windows}
+  <path fill="#fff1bc" d="M120 130h3l-1 112h-3ZM162 134h4v115l-4-1Z"/>
+  <path fill="#453251" d="M115 121l51 5 30-8v9l-30 10-51-6Z"/>
+  <path fill="#ffe1a3" d="M115 121l51 5v8l-51-6Z"/>
+  <path fill="#d78a65" d="M115 121l30-7 51 4-30 8Z"/>
+  <path fill="#684560" d="M130 94l30 2 20-5v28l-20 5-30-3Z"/>
+  <path fill="#ffc985" d="M130 94l30 2v28l-30-3Z"/>
+  <path fill="#382943" d="M141 117v-11a4 4 0 0 1 8 0v12ZM166 117v-12q3-9 6-2v12Z"/>
+  <path fill="#fead64" d="M143 116v-9q2-6 4 0v10Z"/>
+  <path fill="#241f3f" d="M126 86h58v7l-24 6-34-3Z"/>
+  <path fill="#ffd49c" d="M126 87l34 2v7l-34-3Z"/>
+  <path stroke="#302442" stroke-width="2" fill="none" d="M127 86v-7l32 2 24-4v9M136 80v7m23-6v8m15-10v9M155 51V30"/>
+  <path fill="#ffdf72" d="M142 60h26v26h-26Z"/>
+  <path fill="#2a223d" d="M138 60l5-5q2-8 12-10 10 2 12 10l5 5ZM142 60h3v25h-3ZM165 60h3v25h-3Z"/>
+  <path fill="#ef9869" d="M143 55q2-8 12-10-5 5-5 10Z"/>
+  ${dot(155,35,3,"#fbab68")}`;
 }
 
-function tower(c) {
-  const T = TOWER, s = [];
-  const B = 46; // lado del cuerpo principal
-  const u0 = T.u - B / 2, v0 = T.v - B / 2;
-  const body = box(u0, v0, 0, B, B, 150);
-  s.push(`<polygon points="${pts(body.right)}" fill="url(#stoneR)"/>`);
-  s.push(`<polygon points="${pts(body.front)}" fill="url(#stoneF)"/>`);
-  // Rampa exterior en espiral: en las caras visibles (frente: u crece; derecha: v crece)
-  const LAP = 4 * B, RISE = 34;
-  for (let z0 = 4; z0 < 140; z0 += RISE) {
-    const fz = (sPos) => z0 + (sPos / LAP) * RISE;
-    const a = P(u0, v0, fz(0)), b = P(u0 + B, v0, fz(B));
-    const cpt = P(u0 + B, v0 + B, fz(2 * B));
-    s.push(`<path d="M${pts([a])} L${pts([b])}" stroke="${c.ramp}" stroke-opacity=".55" stroke-width="3.2" stroke-linecap="round"/>`);
-    s.push(`<path d="M${pts([b])} L${pts([cpt])}" stroke="${c.ramp}" stroke-opacity=".3" stroke-width="3.2" stroke-linecap="round"/>`);
-  }
-  // Ventanas
-  for (const [du, z] of [[14, 40], [30, 76], [14, 112], [30, 128], [22, 20]]) {
-    const q = box(u0 + du, v0, z, 4, 0, 8).front;
-    s.push(`<polygon points="${pts(q)}" fill="${c.rock[1]}" fill-opacity=".85"/>`);
-  }
-  // Parapeto y segundo cuerpo
-  const par = box(u0 - 2, v0 - 2, 150, B + 4, B + 4, 5);
-  s.push(`<polygon points="${pts(par.right)}" fill="${c.stone[2]}"/><polygon points="${pts(par.front)}" fill="${c.stone[1]}"/><polygon points="${pts(par.top)}" fill="${c.stone[0]}"/>`);
-  const b2 = 30, u2 = T.u - b2 / 2, v2 = T.v - b2 / 2;
-  const sec = box(u2, v2, 155, b2, b2, 22);
-  s.push(`<polygon points="${pts(sec.right)}" fill="${c.stone[2]}"/><polygon points="${pts(sec.front)}" fill="${c.stone[1]}"/><polygon points="${pts(sec.top)}" fill="${c.stone[0]}"/>`);
-  // Linterna de cristal
-  const b3 = 16, u3 = T.u - b3 / 2, v3 = T.v - b3 / 2;
-  const lan = box(u3, v3, 177, b3, b3, 15);
-  s.push(`<polygon points="${pts(lan.right)}" fill="${shade(c.glass, 0.8)}"/><polygon points="${pts(lan.front)}" fill="${c.glass}"/>`);
-  // Cúpula
-  const [dx, dy] = P(T.u, T.v, 192);
-  s.push(`<path d="M${f(dx - 13)} ${f(dy)} Q${f(dx)} ${f(dy - 16)} ${f(dx + 13)} ${f(dy)} Z" fill="${c.stone[1]}"/>`);
-  s.push(`<line x1="${f(dx)}" y1="${f(dy - 8)}" x2="${f(dx)}" y2="${f(dy - 16)}" stroke="${c.stone[1]}" stroke-width="2"/>`);
-  return s.join("");
-}
-
-// Haz: polígono desde la lámpara, con forma muestreada para cada ángulo (SMIL), y visible delante o detrás
-const LAMP = P(TOWER.u, TOWER.v, 184);
-// Dos haces opuestos. Cada uno es un cono ancho y suave (halo) con un núcleo más brillante, que nace de toda la
-// linterna y cae sobre el mar, sin salir de la escena: así barre el calendario.
-const N = 72, OUTER = 0.21, CORE = 0.07, ARC = 6;
-function reach(th) {
-  const c = Math.cos(th), si = Math.sin(th), lim = [];
-  if (si > 1e-6) lim.push((112 - TOWER.v) / si);
-  if (si < -1e-6) lim.push((-170 - TOWER.v) / si);
-  if (c > 1e-6) lim.push((1100 - TOWER.u) / c);
-  if (c < -1e-6) lim.push((-260 - TOWER.u) / c);
-  return Math.min(...lim);
-}
-const at = (a, L, z) => P(TOWER.u + Math.cos(a) * L, TOWER.v + Math.sin(a) * L, z);
-function cone(th, spread) {
-  const p0 = at(th - Math.PI / 2, 7, 184), p1 = at(th + Math.PI / 2, 7, 184); // ancho de la linterna
-  const arc = Array.from({ length: ARC + 1 }, (_, i) => { const a = th - spread + (2 * spread * i) / ARC; return at(a, reach(a), 0); });
-  return `M${f(p0[0])} ${f(p0[1])}` + arc.map(([x, y]) => `L${f(x)} ${f(y)}`).join("") + `L${f(p1[0])} ${f(p1[1])}Z`;
-}
-function beamFrames(offset) {
-  const outer = [], core = [], front = [], glare = [];
-  for (let k = 0; k <= N; k++) {
-    const th = (k / N) * 2 * Math.PI + offset;
-    outer.push(cone(th, OUTER));
-    core.push(cone(th, CORE));
-    // Detrás de la torre solo cuando apunta al fondo; si no, por delante de todo
-    front.push(Math.sin(th) > 0.55 ? 0 : 1);
-    glare.push(Math.max(0, -Math.sin(th)) ** 6);
-  }
-  return { outer: outer.join(";"), core: core.join(";"), front, glare };
-}
-
-// Sincronía: cada columna se enciende cuando el eje del haz, tal como se ve en pantalla, pasa por encima de su techo.
-// (El haz va por el aire y cae al mar, así que el ángulo en el suelo no sirve: hay que medirlo en la proyección.)
-{
-  const S = 1440, axes = [];
-  for (let k = 0; k < S; k++) {
-    const th = (k / S) * 2 * Math.PI;
-    const [x, y] = at(th, reach(th), 0);
-    axes.push({ a: Math.atan2(y - LAMP[1], x - LAMP[0]), len: Math.hypot(x - LAMP[0], y - LAMP[1]) });
-  }
-  for (const k of cells) {
-    const [cx, cy] = P(k.u + CELL / 2, k.v + CELL * 0.41, k.h);
-    const a = Math.atan2(cy - LAMP[1], cx - LAMP[0]), d = Math.hypot(cx - LAMP[0], cy - LAMP[1]);
-    let best = 0, diff = Infinity;
-    axes.forEach((ax, i) => {
-      if (ax.len < d) return;
-      const df = Math.abs(Math.atan2(Math.sin(ax.a - a), Math.cos(ax.a - a)));
-      if (df < diff) { diff = df; best = i; }
-    });
-    const t = ((best / S) * ROT) % HALF;
-    k.delay = (t - HALF).toFixed(3);
-  }
-}
-
-function svg(th) {
-  const c = THEMES[th];
-  const beams = [0, Math.PI].map(beamFrames);
-  const anim = (vals) => `values="${vals.join(";")}" dur="${ROT}s" repeatCount="indefinite"`;
-  const beam = (b, layer) => {
-    const op = b.front.map((x) => (layer === "front" ? x : 1 - x));
-    const vis = `<animate attributeName="opacity" ${anim(op)} calcMode="discrete"/>`;
-    return `<g>${vis}<path fill="url(#beam)" filter="url(#wide)"><animate attributeName="d" values="${b.outer}" dur="${ROT}s" repeatCount="indefinite"/></path>` +
-      `<path fill="url(#core)" filter="url(#soft)"><animate attributeName="d" values="${b.core}" dur="${ROT}s" repeatCount="indefinite"/></path></g>`;
-  };
-  const glare = beams[0].glare.map((g, k) => Math.max(g, beams[1].glare[k]).toFixed(2));
-  const groundTL = P(-40, 140), groundTR = P(W + 40, 140), groundBR = P(W + 40, -80), groundBL = P(-40, -80);
-  const labelY = OY + 18;
-
-  const cellSvg = cells.map((k) => {
-    const q = box(k.u, k.v, 0, CELL, CELL * 0.82, k.h);
-    const top = c.levels[k.lvl];
-    return `<g><title>${k.date}: ${k.n} contribuciones</title>` +
-      `<polygon points="${pts(q.right)}" fill="${shade(top, th === "dark" ? 0.55 : 0.78)}"/>` +
-      `<polygon points="${pts(q.front)}" fill="${shade(top, th === "dark" ? 0.72 : 0.88)}"/>` +
-      `<polygon points="${pts(q.top)}" fill="${top}"/>` +
-      `<polygon class="lit" points="${pts(q.top)}" fill="${c.lit}" fill-opacity="${(0.45 + 0.13 * k.lvl).toFixed(2)}" style="animation-delay:${k.delay}s"/>` +
-      `<polygon class="lit" points="${pts(q.front)}" fill="${c.lit}" fill-opacity="${(0.2 + 0.08 * k.lvl).toFixed(2)}" style="animation-delay:${k.delay}s"/></g>`;
-  }).join("\n");
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
-<title id="t">El faro de mis contribuciones</title>
-<desc id="d">La Torre de Hércules de A Coruña, de noche y en 3D, barre con su haz el calendario de contribuciones de GitHub de ${esc(user)}: ${fmt.format(cal.totalContributions)} contribuciones en el último año. Cada día es una columna, más alta cuanto más trabajo hubo, y se ilumina al pasar la luz.</desc>
+function svg(dark) {
+  const sky = dark ? ["090f2e","282561","965495","ff9974"] : ["222059","5352a2","ee8594","ffcb88"];
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+<title id="title">Torre de Hércules · A Coruña</title>
+<desc id="desc">${cal.totalContributions} contribuciones de ${user} en GitHub del ${days[0].date} al ${days.at(-1).date}. Cada columna representa un día. Su altura refleja la actividad.</desc>
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="${c.sky[0]}"/><stop offset=".6" stop-color="${c.sky[1]}"/><stop offset="1" stop-color="${c.sky[2]}"/>
-  </linearGradient>
-  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.sea[0]}"/><stop offset="1" stop-color="${c.sea[1]}"/></linearGradient>
-  <radialGradient id="beam" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="720" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="${c.beam}" stop-opacity="${c.beamOp}"/>
-    <stop offset=".4" stop-color="${c.beam}" stop-opacity="${c.beamOp / 2.5}"/>
-    <stop offset="1" stop-color="${c.beam}" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="core" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="640" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="${c.beam}" stop-opacity="${Math.min(1, c.beamOp + 0.45)}"/>
-    <stop offset=".3" stop-color="${c.beam}" stop-opacity="${c.beamOp / 1.6}"/>
-    <stop offset="1" stop-color="${c.beam}" stop-opacity="0"/>
-  </radialGradient>
-  <radialGradient id="halo"><stop offset="0" stop-color="${c.beam}" stop-opacity="1"/><stop offset=".3" stop-color="${c.beam}" stop-opacity=".5"/><stop offset="1" stop-color="${c.beam}" stop-opacity="0"/></radialGradient>
-  <linearGradient id="stoneF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.stone[0]}"/><stop offset="1" stop-color="${c.stone[1]}"/></linearGradient>
-  <linearGradient id="stoneR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.stone[1]}"/><stop offset="1" stop-color="${c.stone[2]}"/></linearGradient>
-  <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.rock[0]}"/><stop offset="1" stop-color="${c.rock[1]}"/></linearGradient>
-  <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.5"/></filter>
-  <filter id="wide" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
-  <clipPath id="frame"><rect width="${W}" height="${H}" rx="18"/></clipPath>
+${gradient("sky",[[0,sky[0]],[.47,sky[1]],[.82,sky[2]],[1,sky[3]]])}
+${gradient("sea",[[0,"745686"],[.21,"283967"],[.68,"111d41"],[1,"090f28"]])}
+${gradient("stone",[[0,"ffc880"],[.7,"f4ac78"],[1,"ba7165"]],true)}
+${gradient("beam",[[0,"fffbd1",.97],[.35,"ffda83",.39],[1,"ffd991",0]],true)}
+<radialGradient id="halo"><stop stop-color="#fff"/><stop offset=".14" stop-color="#ffea93" stop-opacity=".85"/><stop offset="1" stop-color="#ff973c" stop-opacity="0"/></radialGradient>
+${fronts.map((color,i)=>gradient("wall"+i,[[0,color.slice(1)],[1,sides[i].slice(1)]])).join("")}
+<path id="cap" d="M0 0l6-11h13L13 0Z"/>
+${gradient("fade",[[0,"ffffff"],[.75,"ffffff"],[1,"ffffff",0]])}
+<mask id="water" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="355"><rect width="1200" height="355" fill="url(#fade)"/></mask>
+<clipPath id="frame"><rect width="1200" height="410" rx="22"/></clipPath>
 </defs>
 <style>
-  .sans{font-family:"Segoe UI",Inter,"Helvetica Neue",Arial,sans-serif}
-  .mono{font-family:"Cascadia Code","SFMono-Regular",Consolas,Menlo,monospace}
-  .lit{opacity:0;animation:flash ${HALF}s linear infinite}
-  .st{animation:tw ease-in-out infinite alternate}
-  .wv{animation:wv 7s linear infinite}
-  .halo{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
-  @keyframes flash{0%{opacity:1}12%{opacity:0}98.5%{opacity:0}100%{opacity:1}}
-  @keyframes tw{from{opacity:.15}to{opacity:.9}}
-  @keyframes wv{to{stroke-dashoffset:-60}}
-  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
-  @media (prefers-reduced-motion:reduce){.lit,.st,.wv,.halo{animation:none}.lit{opacity:0}}
+text{font-family:Arial,sans-serif}
+.flash{opacity:0;fill:#fff6bd}
+.light{transform-origin:155px 72px;transform:rotate(21deg)}
+@media(prefers-reduced-motion:no-preference){
+ .light{animation:sweep 6s linear -${startOffset}s infinite}
+ .flash{animation:lit 6s linear infinite}
+}
+@keyframes sweep{0%{transform:rotate(6deg);opacity:0}6%,92%{opacity:1}100%{transform:rotate(66deg);opacity:0}}
+@keyframes lit{0%{opacity:1}15%,97%{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
-<rect width="${W}" height="${H}" fill="url(#sky)"/>
-${stars.map((s) => `<circle class="st" cx="${s.x}" cy="${s.y}" r="${s.r}" fill="${c.star}" style="animation-duration:${s.s}s;animation-delay:-${s.d}s"/>`).join("")}
-<polygon points="${pts([groundTL, groundTR, groundBR, groundBL])}" fill="url(#sea)"/>
-${[20, 50, 80, 110].map((v, i) => `<path class="wv" d="M${pts([P(-40, v)])} L${pts([P(W + 40, v)])}" stroke="${c.wave}" stroke-opacity="${0.1 + i * 0.02}" stroke-dasharray="18 42" style="animation-duration:${6 + i}s"/>`).join("")}
-${beams.map((b) => beam(b, "back")).join("")}
-<!-- Roca y Torre de Hércules -->
-<path d="M0 ${H} L0 ${OY - 34} Q30 ${OY - 52} 62 ${OY - 46} Q92 ${OY - 60} 128 ${OY - 44} Q160 ${OY - 40} 178 ${OY - 18} Q190 ${OY - 4} 196 ${H} Z" fill="url(#rock)"/>
-${tower(c)}
-<path d="M0 ${H} L0 ${OY - 10} Q40 ${OY - 22} 80 ${OY - 12} Q120 ${OY - 4} 150 ${OY + 6} L160 ${H} Z" fill="${c.rock[1]}"/>
-<g>
-${cellSvg}
-</g>
-${monthLabels.map((m) => { const [x] = P(m.u, 0); return `<text class="mono" x="${f(x)}" y="${labelY}" font-size="10" fill="${c.sub}">${m.m}</text>`; }).join("")}
-${beams.map((b) => beam(b, "front")).join("")}
-<circle class="halo" cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="30" fill="url(#halo)"/>
-<circle cx="${f(LAMP[0])}" cy="${f(LAMP[1])}" r="90" fill="url(#halo)" opacity="0"><animate attributeName="opacity" ${anim(glare)}/></circle>
-<text class="sans" x="${W - 24}" y="44" text-anchor="end" font-size="22" font-weight="700" fill="${c.text}">${fmt.format(cal.totalContributions)} contribuciones</text>
-<text class="mono" x="${W - 24}" y="66" text-anchor="end" font-size="12" fill="${c.sub}">último año · faro de Hércules · A Coruña</text>
-</g>
-</svg>`;
+${coast()}
+${tower()}
+${calendar()}
+<g mask="url(#water)"><g class="light">
+<path fill="url(#beam)" d="M155 66L1280 -21V165L155 78Z"/>
+<path fill="url(#beam)" opacity=".28" d="M155 66L1280 -68V212L155 78Z"/>
+</g></g>
+${dot(155,72,60,"url(#halo)")}${dot(155,72,11,"#fffde4")}
+<g fill="#fff" text-anchor="end">
+<text x="1155" y="71" font-size="34" font-weight="600"><tspan font-size="62" font-weight="700">${fmt.format(cal.totalContributions)}</tspan> contribuciones</text>
+<text x="1155" y="104" font-size="22" letter-spacing="1">TORRE DE HÉRCULES · A CORUÑA</text>
+</g></g></svg>`;
 }
 
-mkdirSync(out, { recursive: true });
-writeFileSync(`${out}/faro.svg`, svg("light"));
-writeFileSync(`${out}/faro-dark.svg`, svg("dark"));
-console.log(`OK ${user}: ${cal.totalContributions} contribuciones, ${cells.length} días`);
+mkdirSync(out, {recursive:true});
+writeFileSync(`${out}/faro.svg`, svg(false));
+writeFileSync(`${out}/faro-dark.svg`, svg(true));
