@@ -1,6 +1,6 @@
 <a href="https://agenciarse.com/estudio/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/main/assets/compacta.svg"><img src="assets/cabecera.svg" width="100%" alt="Diego Meijide · Desarrollo WordPress y software a medida · A Coruña y Barcelona"></picture></a>
 
-<p align="center"><a href="https://agenciarse.com/estudio/"><img src="assets/red-0.svg" width="84" alt="Estudio"></a> <a href="https://www.linkedin.com/in/meijide/"><img src="assets/red-1.svg" width="95" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/dmeijide/"><img src="assets/red-2.svg" width="130" alt="WordPress.org"></a></p>
+<p align="center"><a href="https://agenciarse.com/estudio/"><img src="assets/red-0.svg" width="80" alt="Estudio"></a> <a href="https://www.linkedin.com/in/meijide/"><img src="assets/red-1.svg" width="90" alt="LinkedIn"></a> <a href="https://profiles.wordpress.org/dmeijide/"><img src="assets/red-2.svg" width="123" alt="WordPress.org"></a></p>
 
 Fundé **[AGENCIA RSE](https://agenciarse.com/estudio/)** en 2018. Desarrollo plugins, tiendas y herramientas para automatizar el trabajo diario. También colaboro con [Orbitalia](https://www.orbitalia.com/) en Barcelona.
 
