@@ -6,10 +6,13 @@ Fundé **[AGENCIA RSE](https://agenciarse.com/estudio/)** en 2018. Desarrollo pl
 
 ## Proyectos
 
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge"><img src="assets/proyecto-puente.svg" width="404" alt="Puente · Mensajes y reservas de archivos entre agentes de IA."></a> <a href="https://github.com/agenciaRSE/agent-bridge#espanol"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/puente.webp" width="404" alt="Dos terminales intercambian mensajes sobre un puente. Abrir la guía en español."></a></p>
+
 <p align="center"><a href="https://www.chronomap.top"><img src="assets/proyecto-chronomap.svg" width="404" alt="ChronoMap · Reloj mundial y planificación de reuniones entre husos."></a> <a href="https://zenmark.one/"><img src="assets/proyecto-zenmark.svg" width="404" alt="ZenMark · Marcadores sincronizados con cifrado de extremo a extremo."></a> <a href="https://openvault.pro/"><img src="assets/proyecto-openvault.svg" width="404" alt="OpenVault · Plugins de IA para WordPress y extensiones de Elementor."></a> <a href="https://wheretolive.now/"><img src="assets/proyecto-wheretolive.svg" width="404" alt="Where to live now · Compara precios, seguridad y visados en 198 países."></a> <a href="https://commons.now/"><img src="assets/proyecto-commons.svg" width="404" alt="The Commons · Noticias sin algoritmo. La comunidad elige la portada."></a> <a href="https://agenciarse.com/"><img src="assets/proyecto-agenciarse.svg" width="404" alt="AGENCIA RSE · El estudio donde desarrollo y mantengo webs WordPress."></a></p>
 
-<details><summary>Detalles, descargas y repositorios de los seis proyectos</summary>
+<details><summary>Detalles, descargas y repositorios de los siete proyectos</summary>
 
+- **[Puente](https://github.com/agenciaRSE/agent-bridge)** conecta sesiones de Claude Code, Codex, OpenCode, Kimi y clientes de DeepSeek en el mismo ordenador. Funciona desde Warp o cualquier otra terminal. [Guía en español](https://github.com/agenciaRSE/agent-bridge#espanol).
 - **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
 - **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
 - **[ZenMark](https://zenmark.one/)**: tus marcadores en cualquier navegador y en el móvil, cifrados de extremo a extremo. Los importas una vez desde Chrome, Brave, Edge o Firefox con la extensión y los abres donde quieras, también en un móvil sin extensiones. La frase de acceso nunca sale de tu dispositivo. Gratis y sin rastreo. [Código](https://github.com/agenciaRSE/zenmark).
@@ -20,6 +23,23 @@ Fundé **[AGENCIA RSE](https://agenciarse.com/estudio/)** en 2018. Desarrollo pl
 </details>
 
 ## Código abierto
+
+Con **[Puente](https://github.com/agenciaRSE/agent-bridge)** puedo pedirle a Claude Code que avise a Codex cuando un cambio esté listo para probar. Antes de editar un archivo, ambos pueden ver quién lo ha reservado.
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#uso-diario"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/messages-es.png"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/messages-es.gif" width="404" alt="Claude Code pide una prueba. Codex responde y confirma que ha atendido el mensaje."></picture></a> <a href="https://github.com/agenciaRSE/agent-bridge#reservas-de-archivos-y-recursos"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/files-es.png"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/files-es.gif" width="404" alt="Codex recibe el aviso BUSY y consigue la reserva cuando Claude Code libera el archivo."></picture></a></p>
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#espanol">Guía</a> · <a href="https://github.com/agenciaRSE/agent-bridge#ejemplo-en-dos-terminales">Probar en dos terminales</a></p>
+
+<details>
+<summary>Cómo se conectan los agentes con Puente</summary>
+
+Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene su propio buzón. Puente guarda los mensajes y las reservas en una base de datos SQLite en mi ordenador. Puedo consultarla desde la terminal, por MCP o con llamadas a funciones.
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#otros-clientes-y-modelos"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/interfaces-es.png" width="540" alt="La terminal, el cliente MCP y tu aplicación comparten los buzones de Puente a través de SQLite."></a></p>
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge/blob/main/docs/assets/scopes-es.png">Proyectos y salas</a> · <a href="https://github.com/agenciaRSE/agent-bridge/blob/main/docs/assets/broadcast-es.png">Envíos en grupo</a></p>
+
+</details>
 
 - **[chronomap](https://github.com/agenciaRSE/chronomap)** · Reloj mundial con globo 3D y horarios para Discord.
 - **[zenmark](https://github.com/agenciaRSE/zenmark)** · Extensión para compartir marcadores entre navegadores.
@@ -120,6 +140,7 @@ I'm Diego Meijide, founder of **[AGENCIA RSE](https://agenciarse.com/en/studio/)
 
 Main projects:
 
+- **[Puente](https://github.com/agenciaRSE/agent-bridge)** connects Claude Code, Codex, OpenCode, Kimi and DeepSeek clients on the same computer. It works in Warp or any other terminal. [Quick start](https://github.com/agenciaRSE/agent-bridge#everyday-use).
 - **[AGENCIA RSE](https://agenciarse.com/en/)**: the studio's website. Custom WordPress development, AI for WordPress (MCP servers, assistants) and maintenance.
 - **[Where to live now](https://wheretolive.now/)**: compare 198 countries to decide where to move: prices, safety, weather and visas, worked out from the country you live in now. Interactive maps, free, public sources. In English and Spanish.
 - **[ZenMark](https://zenmark.one/)**: your bookmarks on every browser and phone, end-to-end encrypted. Import them once from Chrome, Brave, Edge or Firefox with the extension and open them anywhere, even on a phone with no extensions. Your passphrase never leaves your device. Free, no tracking. [Code](https://github.com/agenciaRSE/zenmark).
@@ -128,6 +149,23 @@ Main projects:
 - **[ChronoMap](https://www.chronomap.top)**: world clock with a map and 3D globe, meeting planner and Discord timestamp generator. No account, no ads. Free apps for [Android on Google Play](https://play.google.com/store/apps/details?id=top.chronomap.app) and [Windows on the Microsoft Store](https://apps.microsoft.com/detail/9pbr7jfs1mx0). [Code](https://github.com/agenciaRSE/chronomap).
 
 Open source:
+
+With **[Puente](https://github.com/agenciaRSE/agent-bridge)**, I can ask Claude Code to message Codex when a change is ready to test. Before editing a file, both agents can check who reserved it.
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#everyday-use"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/messages-en.png"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/messages-en.gif" width="404" alt="Claude Code asks Codex to run a test. Codex replies and acknowledges the request."></picture></a> <a href="https://github.com/agenciaRSE/agent-bridge#reserving-files-and-resources"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/files-en.png"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/files-en.gif" width="404" alt="Codex finds a file reserved by Claude Code and claims it once Claude releases it."></picture></a></p>
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#working-with-two-agents">Guide</a> · <a href="https://github.com/agenciaRSE/agent-bridge#two-terminal-walkthrough">Try it in two terminals</a></p>
+
+<details>
+<summary>How agents connect through Puente</summary>
+
+I open both sessions in the same project or connect them to a shared room. Each has its own mailbox. Puente stores messages and reservations in a SQLite database on my computer. I can access them through the CLI, MCP or function calls.
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge#other-clients-and-models"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/interfaces-en.png" width="540" alt="The terminal, an MCP client and your app share Puente mailboxes through a local SQLite database."></a></p>
+
+<p align="center"><a href="https://github.com/agenciaRSE/agent-bridge/blob/main/docs/assets/scopes-en.png">Projects and rooms</a> · <a href="https://github.com/agenciaRSE/agent-bridge/blob/main/docs/assets/broadcast-en.png">Group messages</a></p>
+
+</details>
 
 - **[DeskWidgets](https://agenciarse.com/en/custom-software/claude-code-usage-widget/)**: native Windows desktop widgets for Wi-Fi and network, PC performance and Claude Code usage (tokens, cost and the 5-hour and weekly limits). No installers, no dependencies. [Code](https://github.com/agenciaRSE/deskwidgets).
 - **[Token Usage](https://agenciarse.com/en/claude-usage-tracker/)**: a free Android app that shows on your phone how much of your Claude Code limits you have used (5-hour window and week) and when each one resets. It alerts you when you pass 75% and 90%. No ads, and the account is anonymous. The app is in English and Spanish. [Google Play](https://play.google.com/store/apps/details?id=com.agenciarse.tokenusage&hl=en).

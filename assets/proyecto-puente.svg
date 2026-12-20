@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="135" viewBox="0 0 405 135" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title description">
+  <title id="title">Puente</title>
+  <desc id="description">Dos terminales se envían mensajes y coordinan las reservas de archivos.</desc>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#84dfc5" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#84dfc5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".65" fill="#84dfc5" opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="404" height="134" rx="12" fill="#101825" stroke="#29384e"/>
+  <g transform="translate(331 68)">
+    <circle r="67" fill="url(#glow)"/>
+    <rect x="-60" y="-60" width="120" height="120" fill="url(#grid)"/>
+    <g fill="none" stroke-width="1.7">
+      <path d="M-36 -14 Q-34 -31 -17 -31" stroke="#ffab5b" stroke-dasharray="2 5"/>
+      <path d="M17 -31 Q34 -31 36 -14" stroke="#84dfc5" stroke-dasharray="2 5"/>
+      <path d="M30 -17 36 -12 40 -19" stroke="#84dfc5"/>
+      <g stroke="#f2f7ff" fill="#101825">
+        <rect x="-12" y="-39" width="24" height="17" rx="3"/>
+        <path d="m-11 -37 11 8 11 -8" fill="none"/>
+      </g>
+      <g stroke="#ffab5b">
+        <rect x="-54" y="-6" width="36" height="27" rx="4" fill="#101825"/>
+        <path d="M-45 2 -39 7 -45 12 M-35 12 H-28 M-48 27 H-24"/>
+      </g>
+      <g stroke="#84dfc5">
+        <rect x="18" y="-6" width="36" height="27" rx="4" fill="#101825"/>
+        <path d="M27 2 33 7 27 12 M37 12 H44 M24 27 H48"/>
+      </g>
+      <path d="M-18 17 Q0 -2 18 17 M-18 24 Q0 5 18 24" stroke="#f2f7ff"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="20" y="37" fill="#f2f7ff" font-size="23" font-weight="700" letter-spacing="-.99">Puente</text>
+    <text x="20" y="65" fill="#aabbd2" font-size="16">Mensajes y reservas de</text>
+    <text x="20" y="86" fill="#aabbd2" font-size="16">archivos entre agentes de IA.</text>
+    <text x="20" y="118" fill="#84dfc5" font-family="Consolas, monospace" font-size="14">agent-bridge ↗</text>
+  </g>
+</svg>
