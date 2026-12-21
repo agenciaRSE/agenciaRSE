@@ -6,12 +6,15 @@ Fundé **[AGENCIA RSE](https://agenciarse.com/estudio/)** en 2018. Desarrollo pl
 
 ## Proyectos
 
+<p align="center"><a href="https://black-hole.one/es/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/agenciaRSE/agenciaRSE/refs/heads/main/assets/proyecto-blackhole.png"><img src="assets/proyecto-blackhole.webp" width="100%" alt="Black Hole · Fondos animados de agujeros negros para Windows. Un disco de luz anaranjada gira alrededor de un agujero negro."></picture></a></p>
+
 <p align="center"><a href="https://github.com/agenciaRSE/agent-bridge"><img src="assets/proyecto-puente.svg" width="404" alt="Puente · Mensajes y reservas de archivos entre agentes de IA."></a> <a href="https://github.com/agenciaRSE/agent-bridge#espanol"><img src="https://raw.githubusercontent.com/agenciaRSE/agent-bridge/16d212888ff1b837236f39693e19ad5433372c66/docs/assets/puente.webp" width="404" alt="Dos terminales intercambian mensajes sobre un puente. Abrir la guía en español."></a></p>
 
 <p align="center"><a href="https://www.chronomap.top"><img src="assets/proyecto-chronomap.svg" width="404" alt="ChronoMap · Reloj mundial y planificación de reuniones entre husos."></a> <a href="https://zenmark.one/"><img src="assets/proyecto-zenmark.svg" width="404" alt="ZenMark · Marcadores sincronizados con cifrado de extremo a extremo."></a> <a href="https://openvault.pro/"><img src="assets/proyecto-openvault.svg" width="404" alt="OpenVault · Plugins de IA para WordPress y extensiones de Elementor."></a> <a href="https://wheretolive.now/"><img src="assets/proyecto-wheretolive.svg" width="404" alt="Where to live now · Compara precios, seguridad y visados en 198 países."></a> <a href="https://commons.now/"><img src="assets/proyecto-commons.svg" width="404" alt="The Commons · Noticias sin algoritmo. La comunidad elige la portada."></a> <a href="https://agenciarse.com/"><img src="assets/proyecto-agenciarse.svg" width="404" alt="AGENCIA RSE · El estudio donde desarrollo y mantengo webs WordPress."></a></p>
 
-<details><summary>Detalles, descargas y repositorios de los siete proyectos</summary>
+<details><summary>Detalles, descargas y repositorios de los ocho proyectos</summary>
 
+- **[Black Hole](https://black-hole.one/es/)**: fondos animados de agujeros negros para el escritorio de Windows 10 y 11, calculados en la GPU detrás de tus iconos. Alba es gratis en una o varias pantallas; Pro desbloquea las diez escenas y tus propios vídeos y GIF por 3 €, un solo pago. En español, inglés y chino. Portable, sin Steam.
 - **[Puente](https://github.com/agenciaRSE/agent-bridge)** conecta sesiones de Claude Code, Codex, OpenCode, Kimi y clientes de DeepSeek en el mismo ordenador. Funciona desde Warp o cualquier otra terminal. [Guía en español](https://github.com/agenciaRSE/agent-bridge#espanol).
 - **[AGENCIA RSE](https://agenciarse.com/)**: la web del estudio. Desarrollo WordPress a medida, IA en WordPress (servidores MCP, asistentes) y mantenimiento.
 - **[Where to live now](https://wheretolive.now/)**: compara 198 países para decidir dónde irte a vivir: precios, seguridad, clima y visados, calculados desde el país donde vives. Mapas interactivos, gratis y con fuentes públicas. En inglés y español.
@@ -140,6 +143,7 @@ I'm Diego Meijide, founder of **[AGENCIA RSE](https://agenciarse.com/en/studio/)
 
 Main projects:
 
+- **[Black Hole](https://black-hole.one/)**: animated black hole wallpapers for Windows 10 and 11, rendered on the GPU behind your desktop icons. Alba is free on one or more displays; Pro unlocks all ten scenes plus your own videos and GIFs for a one-time €3. In English, Spanish and Chinese. Portable, no Steam.
 - **[Puente](https://github.com/agenciaRSE/agent-bridge)** connects Claude Code, Codex, OpenCode, Kimi and DeepSeek clients on the same computer. It works in Warp or any other terminal. [Quick start](https://github.com/agenciaRSE/agent-bridge#everyday-use).
 - **[AGENCIA RSE](https://agenciarse.com/en/)**: the studio's website. Custom WordPress development, AI for WordPress (MCP servers, assistants) and maintenance.
 - **[Where to live now](https://wheretolive.now/)**: compare 198 countries to decide where to move: prices, safety, weather and visas, worked out from the country you live in now. Interactive maps, free, public sources. In English and Spanish.
