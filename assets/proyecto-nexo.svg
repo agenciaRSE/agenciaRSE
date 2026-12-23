@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="135" viewBox="0 0 405 135" stroke-linejoin="round" stroke-linecap="round" role="img" aria-labelledby="title description">
+  <title id="title">Nexo Terminal</title>
+  <desc id="description">Una ventana de terminal con tres pestañas de agentes: una ha terminado, otra espera respuesta y otra sigue trabajando.</desc>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#97ecc3" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#97ecc3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r=".65" fill="#97ecc3" opacity=".34"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="404" height="134" rx="12" fill="#101825" stroke="#29384e"/>
+  <g transform="translate(331 68)">
+    <circle r="67" fill="url(#glow)"/>
+    <rect x="-60" y="-60" width="120" height="120" fill="url(#grid)"/>
+    <g fill="none" stroke-width="1.7">
+      <rect x="-50" y="-36" width="100" height="72" rx="7" fill="#101825" stroke="#97ecc3"/>
+      <path d="M-50 -18 H50 M-17 -36 V-18 M17 -36 V-18" stroke="#97ecc3" opacity=".55"/>
+      <path d="M-38 -5 -30 2 -38 9 M-24 9 H-10" stroke="#f2f7ff" stroke-width="2.4"/>
+      <path d="M-38 22 H8 M16 22 H30" stroke="#97ecc3" opacity=".55"/>
+    </g>
+    <circle cx="-33" cy="-27" r="3.4" fill="#97ecc3"/>
+    <circle cx="0" cy="-27" r="3.4" fill="#ffab5b"/>
+    <circle cx="33" cy="-27" r="2.6" fill="none" stroke="#aabbd2" stroke-width="1.4"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="20" y="37" fill="#f2f7ff" font-size="23" font-weight="700" letter-spacing="-.99">Nexo Terminal</text>
+    <text x="20" y="65" fill="#aabbd2" font-size="16">Terminal para Windows</text>
+    <text x="20" y="86" fill="#aabbd2" font-size="16">y agentes de IA.</text>
+    <text x="20" y="118" fill="#97ecc3" font-family="Consolas, monospace" font-size="14">nexo-terminal ↗</text>
+  </g>
+</svg>
