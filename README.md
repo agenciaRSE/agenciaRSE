@@ -52,6 +52,7 @@ Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene 
 - **[imap-email-mcp](https://github.com/agenciaRSE/imap-email-mcp)** · Servidor de correo IMAP y SMTP en un archivo Python.
 - **[nexo-terminal](https://github.com/agenciaRSE/nexo-terminal)** · Terminal para Windows con avisos, comparación de modelos y analíticas locales.
 - **[deskwidgets](https://github.com/agenciaRSE/deskwidgets)** · Widgets nativos de Windows para red, rendimiento y uso de Claude Code.
+- **[linkedin-video-downloader](https://github.com/agenciaRSE/linkedin-video-downloader)** · Extensión de Chrome para descargar vídeos de LinkedIn en MP4.
 
 <details><summary>Herramientas, plugins y extensiones</summary>
 
@@ -78,6 +79,7 @@ Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene 
 - **[KVM Console Paste](https://agenciarse.com/extensiones-navegador/kvm-console-paste/)**: pega texto en consolas KVM web (noVNC) simulando pulsaciones. Gratis en Chrome Web Store.
 - **[CleanTabs AI](https://agenciarse.com/extensiones-navegador/cleantabs-ai/)**: cierra las pestañas que ya no necesitas con la IA del propio navegador y aprende de tus correcciones. Todo en local. Gratis en Chrome Web Store.
 - **[Tab Audio Recorder](https://agenciarse.com/extensiones-navegador/tab-audio-recorder/)**: graba el audio de una pestaña de Chrome en WebM o MP3, todo en local.
+- **[Video Downloader for LinkedIn](https://agenciarse.com/extensiones-navegador/linkedin-video-downloader/)**: descarga el MP4 original de los vídeos de LinkedIn con un clic, con el audio sincronizado y sin límite diario. [Descargar](https://github.com/agenciaRSE/linkedin-video-downloader/releases/latest) · [Código](https://github.com/agenciaRSE/linkedin-video-downloader).
 
 </details>
 
@@ -194,6 +196,7 @@ Browser extensions:
 - **[KVM Console Paste](https://agenciarse.com/en/browser-extensions/kvm-console-paste/)**: paste text into web KVM consoles (noVNC) by simulating keystrokes. Free on the Chrome Web Store.
 - **[CleanTabs AI](https://agenciarse.com/en/browser-extensions/cleantabs-ai/)**: closes the tabs you no longer need using the browser's built-in AI and learns from your corrections. All local. Free on the Chrome Web Store.
 - **[Tab Audio Recorder](https://agenciarse.com/en/browser-extensions/tab-audio-recorder/)**: record the audio of a Chrome tab as WebM or MP3, all locally.
+- **[Video Downloader for LinkedIn](https://agenciarse.com/en/browser-extensions/linkedin-video-downloader/)**: save the original MP4 of LinkedIn videos in one click, with the audio in sync and no daily limit. [Download](https://github.com/agenciaRSE/linkedin-video-downloader/releases/latest) · [Code](https://github.com/agenciaRSE/linkedin-video-downloader).
 
 Charity projects:
 
