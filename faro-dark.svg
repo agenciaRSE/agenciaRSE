@@ -1,0 +1,1210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+<title id="title">Torre de Hércules · A Coruña · noche</title>
+<desc id="desc">3872 contribuciones de agenciaRSE en GitHub del 2025-12-21 al 2026-12-26. Cada columna representa un día. Su altura refleja la actividad.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#03081e" stop-opacity="1"/><stop offset="0.47" stop-color="#0d1b46" stop-opacity="1"/><stop offset="0.82" stop-color="#214187" stop-opacity="1"/><stop offset="1" stop-color="#4967a7" stop-opacity="1"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop offset="0" stop-color="#29487f" stop-opacity="1"/><stop offset="0.21" stop-color="#101e4c" stop-opacity="1"/><stop offset="0.68" stop-color="#080d27" stop-opacity="1"/><stop offset="1" stop-color="#090f28" stop-opacity="1"/></linearGradient>
+<linearGradient id="stone" x2="1" y2="0"><stop offset="0" stop-color="#bbbde1" stop-opacity="1"/><stop offset="0.7" stop-color="#8787b6" stop-opacity="1"/><stop offset="1" stop-color="#515282" stop-opacity="1"/></linearGradient>
+<linearGradient id="beam" x2="1" y2="0"><stop offset="0" stop-color="#fffbd1" stop-opacity="0.97"/><stop offset="0.35" stop-color="#ffda83" stop-opacity="0.39"/><stop offset="1" stop-color="#ffd991" stop-opacity="0"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#b1daff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#fff"/><stop offset=".14" stop-color="#ffea93" stop-opacity=".85"/><stop offset="1" stop-color="#ff973c" stop-opacity="0"/></radialGradient>
+<linearGradient id="wall0" x2="0" y2="1"><stop offset="0" stop-color="#303c69" stop-opacity="1"/><stop offset="1" stop-color="#172245" stop-opacity="1"/></linearGradient><linearGradient id="wall1" x2="0" y2="1"><stop offset="0" stop-color="#6858dc" stop-opacity="1"/><stop offset="1" stop-color="#363481" stop-opacity="1"/></linearGradient><linearGradient id="wall2" x2="0" y2="1"><stop offset="0" stop-color="#398ee7" stop-opacity="1"/><stop offset="1" stop-color="#2050a6" stop-opacity="1"/></linearGradient><linearGradient id="wall3" x2="0" y2="1"><stop offset="0" stop-color="#27c7d4" stop-opacity="1"/><stop offset="1" stop-color="#107794" stop-opacity="1"/></linearGradient><linearGradient id="wall4" x2="0" y2="1"><stop offset="0" stop-color="#ffbb65" stop-opacity="1"/><stop offset="1" stop-color="#dd764f" stop-opacity="1"/></linearGradient>
+<path id="cap" d="M0 0l6-11h13L13 0Z"/>
+<linearGradient id="fade" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<mask id="water" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="355"><rect width="1200" height="355" fill="url(#fade)"/></mask>
+<clipPath id="frame"><rect width="1200" height="410" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:Arial,sans-serif}
+.flash{opacity:0;fill:#fff6bd}
+.light{transform-origin:155px 72px;transform:rotate(21deg)}
+@media(prefers-reduced-motion:no-preference){
+ .light{animation:sweep 6s linear -1.35s infinite}
+ .flash{animation:lit 6s linear infinite}
+}
+@keyframes sweep{0%{transform:rotate(6deg);opacity:0}6%,92%{opacity:1}100%{transform:rotate(66deg);opacity:0}}
+@keyframes lit{0%{opacity:1}15%,97%{opacity:0}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="210" fill="url(#sky)"/><path fill="#fff6d8" opacity="1" d="M1 53l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="95" cy="3" r="0.6" fill="#fff9"/><circle cx="474" cy="2" r="0.7" fill="#fff9"/><circle cx="451" cy="102" r="0.8" fill="#fff9"/><circle cx="278" cy="80" r="0.9" fill="#fff9"/><circle cx="1199" cy="136" r="1" fill="#fff9"/><circle cx="656" cy="102" r="1" fill="#fff9"/><circle cx="372" cy="105" r="1.2" fill="#fff9"/><circle cx="247" cy="43" r="0.8" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M76 48l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="119" cy="150" r="0.7" fill="#fff9"/><circle cx="612" cy="103" r="1.1" fill="#fff9"/><circle cx="568" cy="60" r="1.2" fill="#fff9"/><circle cx="34" cy="137" r="1.2" fill="#fff9"/><circle cx="405" cy="20" r="1.3" fill="#fff9"/><circle cx="297" cy="72" r="1.1" fill="#fff9"/><circle cx="717" cy="56" r="1.1" fill="#fff9"/><circle cx="688" cy="64" r="0.8" fill="#fff9"/><circle cx="439" cy="77" r="1.4" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M280 91l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="167" cy="72" r="0.8" fill="#fff9"/><circle cx="289" cy="96" r="1.1" fill="#fff9"/><circle cx="799" cy="147" r="1.1" fill="#fff9"/><circle cx="74" cy="132" r="1" fill="#fff9"/><circle cx="602" cy="13" r="0.5" fill="#fff9"/><circle cx="7" cy="18" r="1.2" fill="#fff9"/><circle cx="74" cy="12" r="0.7" fill="#fff9"/><circle cx="637" cy="62" r="1.4" fill="#fff9"/><circle cx="205" cy="106" r="0.8" fill="#fff9"/><circle cx="518" cy="63" r="1.1" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M395 126l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="455" cy="22" r="0.7" fill="#fff9"/><circle cx="461" cy="63" r="0.5" fill="#fff9"/><circle cx="616" cy="126" r="0.5" fill="#fff9"/><circle cx="673" cy="151" r="1" fill="#fff9"/><circle cx="363" cy="138" r="0.7" fill="#fff9"/><circle cx="227" cy="128" r="0.5" fill="#fff9"/><circle cx="599" cy="70" r="1.3" fill="#fff9"/><circle cx="540" cy="72" r="0.8" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M235 130l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="472" cy="51" r="1" fill="#fff9"/><circle cx="933" cy="135" r="0.8" fill="#fff9"/><circle cx="30" cy="100" r="0.7" fill="#fff9"/><circle cx="669" cy="74" r="0.8" fill="#fff9"/><circle cx="663" cy="93" r="0.9" fill="#fff9"/><circle cx="546" cy="105" r="1.4" fill="#fff9"/><circle cx="1191" cy="126" r="1.4" fill="#fff9"/><circle cx="165" cy="34" r="0.9" fill="#fff9"/><circle cx="27" cy="47" r="0.9" fill="#fff9"/><circle cx="383" cy="141" r="1.2" fill="#fff9"/><circle cx="365" cy="108" r="1" fill="#fff9"/><circle cx="178" cy="132" r="0.9" fill="#fff9"/><circle cx="352" cy="19" r="1.3" fill="#fff9"/><circle cx="193" cy="64" r="0.7" fill="#fff9"/><circle cx="175" cy="144" r="1.1" fill="#fff9"/><circle cx="622" cy="30" r="0.7" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M343 141l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="212" cy="140" r="1.3" fill="#fff9"/><circle cx="646" cy="54" r="0.6" fill="#fff9"/><circle cx="387" cy="64" r="1" fill="#fff9"/><circle cx="616" cy="138" r="0.6" fill="#fff9"/><circle cx="928" cy="149" r="1.3" fill="#fff9"/><circle cx="1100" cy="143" r="1" fill="#fff9"/><circle cx="99" cy="142" r="0.8" fill="#fff9"/><path fill="#fff6d8" opacity="1" d="M156 126l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/><circle cx="280" cy="103" r="0.9" fill="#fff9"/><circle cx="987" cy="126" r="1.1" fill="#fff9"/><circle cx="821" cy="145" r="0.6" fill="#fff9"/><circle cx="203" cy="39" r="0.8" fill="#fff9"/><circle cx="986" cy="142" r="0.7" fill="#fff9"/><circle cx="608" cy="41" r="0.7" fill="#fff9"/><circle cx="920" cy="133" r="0.7" fill="#fff9"/><circle cx="593" cy="79" r="79" fill="url(#aura)"/>
+    <path fill="#fff9de" d="M602 49a31 31 0 1 0 19 44 31 31 0 0 1-19-44Z"/>
+  <path fill="#ffb5ad" opacity=".24" d="M0 131l92 7 147-1-135 7H0ZM383 168l124-12 44 2 50-5 149 15-199-5ZM865 137l225-18 110 3v16l-119-10Z"/>
+  <path fill="#172856" d="M0 172l61 4 109 23 72-13 30 1 36-9 68 18 105 8 179-4 52-12 43 2 86-23 42 3 35-6 96 24 186-22v44H0Z"/>
+  <path fill="#0d1534" d="M0 184l132 9 63-4 42 9 63-4 62 8 77 2 42-5 66 4 74-1 40-7 54 3 72-9 87 4 56-12 44 3 54-12 46 2 126-26v63H0Z"/>
+  <circle cx="982" cy="204" r="0.8" fill="#ffda9d"/><circle cx="641" cy="201" r="0.8999999999999999" fill="#ffda9d"/><circle cx="220" cy="199" r="1.2" fill="#ffda9d"/><circle cx="122" cy="200" r="0.8999999999999999" fill="#ffda9d"/><circle cx="1010" cy="204" r="0.7" fill="#ffda9d"/><circle cx="1046" cy="201" r="1.2" fill="#ffda9d"/><circle cx="760" cy="199" r="1.1" fill="#ffda9d"/><circle cx="415" cy="202" r="0.8" fill="#ffda9d"/><circle cx="468" cy="201" r="0.8" fill="#ffda9d"/><circle cx="260" cy="200" r="1.4" fill="#ffda9d"/><circle cx="546" cy="203" r="1" fill="#ffda9d"/><circle cx="81" cy="202" r="0.7" fill="#ffda9d"/><circle cx="650" cy="204" r="1" fill="#ffda9d"/><circle cx="750" cy="203" r="1.1" fill="#ffda9d"/><circle cx="246" cy="203" r="0.6" fill="#ffda9d"/><circle cx="1152" cy="201" r="1.1" fill="#ffda9d"/><circle cx="1187" cy="199" r="0.6" fill="#ffda9d"/><circle cx="1167" cy="202" r="1.4" fill="#ffda9d"/><circle cx="184" cy="204" r="1" fill="#ffda9d"/><circle cx="1022" cy="200" r="1.2999999999999998" fill="#ffda9d"/><circle cx="1021" cy="204" r="0.6" fill="#ffda9d"/><circle cx="432" cy="199" r="1.1" fill="#ffda9d"/><circle cx="616" cy="200" r="1.1" fill="#ffda9d"/><circle cx="129" cy="201" r="1.4" fill="#ffda9d"/><circle cx="541" cy="199" r="1.2999999999999998" fill="#ffda9d"/><circle cx="970" cy="202" r="1" fill="#ffda9d"/><circle cx="1066" cy="201" r="0.6" fill="#ffda9d"/><circle cx="394" cy="201" r="1" fill="#ffda9d"/><circle cx="1082" cy="199" r="1.2999999999999998" fill="#ffda9d"/><circle cx="1106" cy="199" r="0.8999999999999999" fill="#ffda9d"/><circle cx="173" cy="201" r="0.8" fill="#ffda9d"/><circle cx="743" cy="204" r="1.4" fill="#ffda9d"/><circle cx="1152" cy="203" r="0.8" fill="#ffda9d"/><circle cx="29" cy="201" r="1.1" fill="#ffda9d"/><circle cx="325" cy="201" r="0.6" fill="#ffda9d"/><circle cx="439" cy="200" r="1.4" fill="#ffda9d"/><circle cx="594" cy="199" r="1.2999999999999998" fill="#ffda9d"/><circle cx="802" cy="201" r="1" fill="#ffda9d"/><circle cx="404" cy="199" r="0.6" fill="#ffda9d"/><circle cx="276" cy="200" r="1.2999999999999998" fill="#ffda9d"/><circle cx="79" cy="204" r="1.4" fill="#ffda9d"/><circle cx="261" cy="202" r="1" fill="#ffda9d"/><circle cx="1181" cy="200" r="1.4" fill="#ffda9d"/><circle cx="1153" cy="199" r="1" fill="#ffda9d"/><circle cx="934" cy="201" r="1.2999999999999998" fill="#ffda9d"/><circle cx="964" cy="199" r="1" fill="#ffda9d"/><circle cx="893" cy="202" r="1.2" fill="#ffda9d"/><circle cx="759" cy="204" r="1.2" fill="#ffda9d"/><circle cx="390" cy="203" r="0.7" fill="#ffda9d"/><circle cx="278" cy="201" r="0.7" fill="#ffda9d"/><circle cx="12" cy="200" r="1.4" fill="#ffda9d"/><circle cx="309" cy="202" r="1" fill="#ffda9d"/><circle cx="1100" cy="199" r="1" fill="#ffda9d"/><circle cx="818" cy="200" r="0.8" fill="#ffda9d"/><circle cx="798" cy="204" r="1" fill="#ffda9d"/><circle cx="241" cy="202" r="0.7" fill="#ffda9d"/><circle cx="599" cy="204" r="1.1" fill="#ffda9d"/><circle cx="1029" cy="201" r="1.2999999999999998" fill="#ffda9d"/><circle cx="631" cy="200" r="0.8" fill="#ffda9d"/><circle cx="842" cy="199" r="1.2999999999999998" fill="#ffda9d"/><circle cx="904" cy="199" r="1.4" fill="#ffda9d"/><circle cx="653" cy="204" r="1.4" fill="#ffda9d"/><circle cx="356" cy="200" r="1.2999999999999998" fill="#ffda9d"/><circle cx="128" cy="200" r="1.2999999999999998" fill="#ffda9d"/><circle cx="530" cy="201" r="1" fill="#ffda9d"/><circle cx="1127" cy="202" r="0.7" fill="#ffda9d"/><circle cx="1155" cy="203" r="0.8999999999999999" fill="#ffda9d"/><circle cx="1108" cy="203" r="0.8999999999999999" fill="#ffda9d"/><circle cx="465" cy="204" r="1.2999999999999998" fill="#ffda9d"/><circle cx="863" cy="202" r="0.8999999999999999" fill="#ffda9d"/><circle cx="601" cy="200" r="0.8" fill="#ffda9d"/><circle cx="496" cy="201" r="1" fill="#ffda9d"/><circle cx="726" cy="203" r="1.1" fill="#ffda9d"/><circle cx="67" cy="199" r="1" fill="#ffda9d"/><circle cx="938" cy="202" r="1.4" fill="#ffda9d"/><circle cx="6" cy="203" r="0.8999999999999999" fill="#ffda9d"/><circle cx="122" cy="199" r="0.6" fill="#ffda9d"/><circle cx="734" cy="203" r="0.7" fill="#ffda9d"/><circle cx="917" cy="199" r="0.7" fill="#ffda9d"/><circle cx="536" cy="204" r="0.8999999999999999" fill="#ffda9d"/><circle cx="555" cy="202" r="0.8" fill="#ffda9d"/><circle cx="1008" cy="201" r="0.8" fill="#ffda9d"/><circle cx="240" cy="204" r="1.1" fill="#ffda9d"/><circle cx="550" cy="202" r="0.8" fill="#ffda9d"/><circle cx="609" cy="199" r="1" fill="#ffda9d"/><circle cx="757" cy="199" r="1.4" fill="#ffda9d"/><circle cx="440" cy="200" r="0.7" fill="#ffda9d"/><circle cx="689" cy="204" r="1.1" fill="#ffda9d"/><circle cx="1075" cy="204" r="0.8" fill="#ffda9d"/><circle cx="509" cy="199" r="1.2999999999999998" fill="#ffda9d"/><path fill="url(#sea)" d="M0 206h1200v204H0Z"/><path fill="#739adc" opacity="0.22999999999999998" d="M857 229h22l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M556 256h8l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M1057 280h53l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M631 328h27l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M203 260h55l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M947 318h48l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M52 306h23l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M760 336h45l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M995 280h39l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M74 248h8l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M720 333h37l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M376 346h8l-8 1.6Z"/><path fill="#739adc" opacity="0.21" d="M463 260h6l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M962 291h56l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M707 352h7l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M391 239h35l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M48 232h24l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M399 283h6l-8 1.6Z"/><path fill="#739adc" opacity="0.21" d="M199 337h38l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M950 295h38l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M435 222h14l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M949 295h35l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M664 337h38l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M167 269h40l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M406 269h52l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M619 261h35l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M620 270h59l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M280 253h39l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M439 254h25l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M329 233h49l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M601 214h46l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M930 229h47l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M349 221h9l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M891 226h55l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M518 297h9l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M495 270h11l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M873 240h13l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M884 331h36l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M965 315h54l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M671 340h22l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M221 232h56l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M1154 223h46l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M374 318h42l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M304 280h56l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M45 207h56l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M785 282h57l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M120 224h26l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M900 215h26l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M965 270h22l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M633 295h31l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M877 271h38l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M1115 315h39l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M999 315h50l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M455 313h36l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M1046 322h20l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M400 280h17l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M878 329h39l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M112 218h7l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M1088 342h24l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M168 323h49l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M665 273h52l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M608 309h38l-8 1.6Z"/><path fill="#739adc" opacity="0.32999999999999996" d="M554 243h56l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M577 347h8l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M351 321h32l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M132 245h43l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M80 264h55l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M300 351h37l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M813 316h8l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M432 303h23l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M732 271h16l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M589 341h31l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M640 211h53l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M1014 331h43l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M788 327h15l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M547 343h23l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M452 275h56l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M927 250h15l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M1190 263h28l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M1108 212h16l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M825 280h47l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M1032 336h17l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M539 336h10l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M654 212h8l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M1065 327h44l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M872 223h45l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M147 231h17l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M405 294h47l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M997 238h6l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M1035 283h58l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M1070 309h45l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M94 241h44l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M575 307h58l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M8 337h31l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M870 265h9l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M270 284h27l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M243 310h53l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M617 323h46l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M789 215h18l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M580 246h35l-8 1.6Z"/><path fill="#739adc" opacity="0.22999999999999998" d="M1164 288h5l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M269 317h25l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M380 247h45l-8 1.6Z"/><path fill="#739adc" opacity="0.22999999999999998" d="M508 209h48l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M485 233h51l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M638 222h40l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M924 290h57l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M1150 341h35l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M1171 259h10l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M216 240h28l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M201 262h26l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M347 298h28l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M663 244h29l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M1126 275h56l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M389 231h41l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M541 332h24l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M1037 248h39l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M957 230h22l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M419 277h45l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M982 240h6l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M301 302h36l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M511 344h7l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M644 231h41l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M38 258h53l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M1078 332h16l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M952 291h13l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M633 214h35l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M423 347h5l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M942 249h41l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M183 339h52l-8 1.6Z"/><path fill="#739adc" opacity="0.22999999999999998" d="M726 276h51l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M688 221h39l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M1079 265h50l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M1001 218h48l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M335 261h41l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M729 324h11l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M448 255h40l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M143 290h10l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M464 349h6l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M1044 331h30l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M1166 324h11l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M706 321h47l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M262 240h46l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M559 259h26l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M842 207h20l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M201 274h16l-8 1.6Z"/><path fill="#739adc" opacity="0.21" d="M167 352h47l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M27 235h42l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M429 283h10l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M908 257h49l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M519 344h31l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M1064 343h31l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M337 209h50l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M679 345h25l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M247 342h45l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M1196 211h26l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M1016 263h43l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M752 330h11l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M515 312h21l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M647 312h22l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M832 331h36l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M145 249h5l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M533 333h15l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M942 240h39l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M750 243h54l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M545 301h25l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M985 320h12l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M424 217h33l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M443 349h49l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M364 346h28l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M402 217h10l-8 1.6Z"/><path fill="#739adc" opacity="0.16" d="M260 336h39l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M236 270h25l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M598 209h10l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M897 227h21l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M71 291h44l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M897 223h58l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M530 316h16l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M1155 246h59l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M1109 295h56l-8 1.6Z"/><path fill="#739adc" opacity="0.32999999999999996" d="M445 260h32l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M47 232h54l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M322 288h29l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M1019 207h59l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M790 211h14l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M633 214h52l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M446 265h13l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M197 214h52l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M259 352h31l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M41 299h42l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M213 328h46l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M1199 301h50l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M889 281h27l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M692 318h55l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M367 229h24l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M86 221h21l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M643 220h22l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M465 351h5l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M74 220h38l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M1092 314h16l-8 1.6Z"/><path fill="#739adc" opacity="0.29000000000000004" d="M590 294h31l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M957 302h21l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M1043 218h49l-8 1.6Z"/><path fill="#739adc" opacity="0.32999999999999996" d="M212 347h36l-8 1.6Z"/><path fill="#739adc" opacity="0.26" d="M649 311h43l-8 1.6Z"/><path fill="#739adc" opacity="0.22999999999999998" d="M284 320h51l-8 1.6Z"/><path fill="#739adc" opacity="0.37" d="M103 301h39l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M588 244h8l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M806 288h29l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M990 231h43l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M1184 209h23l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M792 238h50l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M1035 317h42l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M571 266h12l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M80 241h30l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M197 228h23l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M174 283h51l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M719 336h33l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M1191 315h45l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M268 262h58l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M500 334h11l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M1193 217h54l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M962 330h21l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M1052 258h10l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M852 214h21l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M726 262h48l-8 1.6Z"/><path fill="#739adc" opacity="0.24" d="M302 216h40l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M219 207h47l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M58 344h26l-8 1.6Z"/><path fill="#739adc" opacity="0.4" d="M2 248h28l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M1106 300h14l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M962 332h22l-8 1.6Z"/><path fill="#739adc" opacity="0.25" d="M757 212h45l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M519 291h41l-8 1.6Z"/><path fill="#739adc" opacity="0.35" d="M125 345h27l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M947 211h35l-8 1.6Z"/><path fill="#739adc" opacity="0.42000000000000004" d="M696 318h51l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M808 257h57l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M68 248h15l-8 1.6Z"/><path fill="#739adc" opacity="0.28" d="M791 262h26l-8 1.6Z"/><path fill="#739adc" opacity="0.22" d="M311 232h48l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M809 246h10l-8 1.6Z"/><path fill="#739adc" opacity="0.38" d="M670 321h47l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M1004 223h22l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M536 275h27l-8 1.6Z"/><path fill="#739adc" opacity="0.16999999999999998" d="M239 341h31l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M671 274h34l-8 1.6Z"/><path fill="#739adc" opacity="0.31" d="M527 226h54l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M341 207h25l-8 1.6Z"/><path fill="#739adc" opacity="0.36" d="M314 297h9l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M182 297h41l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M964 262h53l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M865 338h51l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M123 320h39l-8 1.6Z"/><path fill="#739adc" opacity="0.27" d="M385 306h15l-8 1.6Z"/><path fill="#739adc" opacity="0.32" d="M1 243h22l-8 1.6Z"/><path fill="#739adc" opacity="0.41000000000000003" d="M278 294h42l-8 1.6Z"/><path fill="#739adc" opacity="0.19" d="M70 242h30l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M137 247h16l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M433 214h57l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M28 312h34l-8 1.6Z"/><path fill="#739adc" opacity="0.33999999999999997" d="M112 348h30l-8 1.6Z"/><path fill="#739adc" opacity="0.43999999999999995" d="M380 272h11l-8 1.6Z"/><path fill="#739adc" opacity="0.15" d="M430 213h37l-8 1.6Z"/><path fill="#739adc" opacity="0.3" d="M857 323h8l-8 1.6Z"/><path fill="#739adc" opacity="0.43000000000000005" d="M650 233h50l-8 1.6Z"/><path fill="#739adc" opacity="0.2" d="M832 322h33l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M925 319h27l-8 1.6Z"/><path fill="#739adc" opacity="0.39" d="M240 316h10l-8 1.6Z"/><path fill="#739adc" opacity="0.18" d="M182 289h6l-8 1.6Z"/>
+  <g opacity="0" stroke="#262448" stroke-width="2.8" fill="none" stroke-linecap="round">
+    <path d="M382 119q10-2 17 7 3-10 15-12M428 100q6-1 11 5 4-8 12-8M459 130q7-2 13 4 3-7 11-8"/>
+  </g>
+<path fill="#020827" opacity="0.13" d="M0 0h1200v206H0Z"/>
+<path fill="#141b36" d="M0 257l61-13 65 6 54-3 40 14 12 23 22 17-11 20 24 30-30 11 25 48H0Z"/>
+  <path fill="#474171" d="M0 284l54-20 65 14-50 13-22 40-47 21ZM137 276l68-7-10 33-24 8-28 37-28-14ZM212 285l42 16-27 12 10 29-34-34Z"/>
+  <path fill="#28274e" d="M0 298l69-7-22 40 66-29-12 44-67 23L0 356ZM166 275l-29 45 10-48ZM171 310l24-8-7 54-55 54H93Z"/>
+  <path fill="#78608c" d="M0 287l54-23-15 17ZM119 278l47-3-52 17-45-1ZM204 269l16-8 12 23-22-9-15 27Z"/>
+  <path fill="#23736e" d="M0 248l64-10 82 1 74 22-38 15-70 2-38-10-74 13Z"/>
+  <path fill="#61aa83" d="M0 248l64-10 82 1 74 22-105 1-41-6-74 13Z"/>
+  <path fill="#f3bf83" d="M0 255l63-9 85 5-6 5-78-7-64 12Z"/>
+  <path fill="#443858" d="M102 242l67 9 36-12v15l-36 12-67-11Z"/>
+  <path fill="#e28c66" d="M102 242l67 9v15l-67-11Z"/>
+  <path fill="#ffda94" d="M102 242l38-10 65 7-36 12Z"/>
+  <path fill="url(#stone)" d="M120 129l46 5v115l-47-6Z"/>
+  <path fill="#333456" d="M166 134l25-8 1 115-26 8Z"/>
+  <path fill="#512e53" opacity="0.19" d="M120 133l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M125 135h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 139l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M142 141h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 145l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M127 147h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 151l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M144 153h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 157l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M129 159h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 163l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M146 165h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 169l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M131 171h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 175l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M148 177h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 181l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M133 183h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 187l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M150 189h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 193l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M135 195h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 199l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M152 201h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 205l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M137 207h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 211l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M154 213h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 217l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M139 219h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 223l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M156 225h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 229l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M141 231h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 235l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M126 237h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 241l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M143 243h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 247l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M128 249h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 253l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M145 255h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 259l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M130 261h7v4h-7Z"/><path fill="#512e53" opacity="0.19" d="M120 265l46 5 25-8v1l-25 8-46-5Z"/><path fill="#fff8cd" opacity="0.16" d="M147 267h7v4h-7Z"/><g transform="translate(0 0)">
+    <path d="M139 149l9 1v15l-9-1Z" fill="#ffefb3"/>
+    <path d="M139 149l8 1v12l-8-1Z" fill="#432c49"/>
+    <path d="M142 152h5v10l-5-1Z" fill="#ffbb57"/>
+    <path d="M175 149l6-2v13l-6 2Z" fill="#191d3e"/>
+    <path d="M119 178l47-18 25-30v5l-25 30-47 18Z" fill="#623952" opacity=".8"/>
+    <path d="M119 183l47-18v2l-47 18Z" fill="#fff3ba"/>
+  </g><g transform="translate(0 41)">
+    <path d="M139 149l9 1v15l-9-1Z" fill="#ffefb3"/>
+    <path d="M139 149l8 1v12l-8-1Z" fill="#432c49"/>
+    <path d="M142 152h5v10l-5-1Z" fill="#ffbb57"/>
+    <path d="M175 149l6-2v13l-6 2Z" fill="#191d3e"/>
+    <path d="M119 178l47-18 25-30v5l-25 30-47 18Z" fill="#623952" opacity=".8"/>
+    <path d="M119 183l47-18v2l-47 18Z" fill="#fff3ba"/>
+  </g><g transform="translate(0 82)">
+    <path d="M139 149l9 1v15l-9-1Z" fill="#ffefb3"/>
+    <path d="M139 149l8 1v12l-8-1Z" fill="#432c49"/>
+    <path d="M142 152h5v10l-5-1Z" fill="#ffbb57"/>
+    <path d="M175 149l6-2v13l-6 2Z" fill="#191d3e"/>
+    
+  </g>
+  <path fill="#fff1bc" d="M120 130h3l-1 112h-3ZM162 134h4v115l-4-1Z"/>
+  <path fill="#453251" d="M115 121l51 5 30-8v9l-30 10-51-6Z"/>
+  <path fill="#ffe1a3" d="M115 121l51 5v8l-51-6Z"/>
+  <path fill="#d78a65" d="M115 121l30-7 51 4-30 8Z"/>
+  <path fill="#684560" d="M130 94l30 2 20-5v28l-20 5-30-3Z"/>
+  <path fill="#ffc985" d="M130 94l30 2v28l-30-3Z"/>
+  <path fill="#382943" d="M141 117v-11a4 4 0 0 1 8 0v12ZM166 117v-12q3-9 6-2v12Z"/>
+  <path fill="#fead64" d="M143 116v-9q2-6 4 0v10Z"/>
+  <path fill="#241f3f" d="M126 86h58v7l-24 6-34-3Z"/>
+  <path fill="#ffd49c" d="M126 87l34 2v7l-34-3Z"/>
+  <path stroke="#302442" stroke-width="2" fill="none" d="M127 86v-7l32 2 24-4v9M136 80v7m23-6v8m15-10v9M155 51V30"/>
+  <path fill="#ffdf72" d="M142 60h26v26h-26Z"/>
+  <path fill="#2a223d" d="M138 60l5-5q2-8 12-10 10 2 12 10l5 5ZM142 60h3v25h-3ZM165 60h3v25h-3Z"/>
+  <path fill="#ef9869" d="M143 55q2-8 12-10-5 5-5 10Z"/>
+  <path fill="#040d30" opacity="0.62" d="M0 248l64-10 38 1 1 16 66 11 36-12 15 7 12 23 22 17-11 20 24 30-30 11 25 48H0Z"/>
+  <circle cx="155" cy="35" r="3" fill="#fbab68"/>
+<g transform="translate(325 262)"><title>2025-12-21 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.37s"/></g>
+<g transform="translate(341 262)"><title>2025-12-28 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.62s"/></g>
+<g transform="translate(356 262)"><title>2026-01-04 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.83s"/></g>
+<g transform="translate(372 262)"><title>2026-01-11 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.03s"/></g>
+<g transform="translate(387 234)"><title>2026-01-18 · 23 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v31H0Z"/><path fill="#2050a6" d="M13 0l6-11v31l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.65s"/></g>
+<g transform="translate(403 228)"><title>2026-01-25 · 34 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v37H0Z"/><path fill="#2050a6" d="M13 0l6-11v37l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.92s"/></g>
+<g transform="translate(419 262)"><title>2026-02-01 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.55s"/></g>
+<g transform="translate(434 251)"><title>2026-02-08 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.84s"/></g>
+<g transform="translate(450 262)"><title>2026-02-15 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.83s"/></g>
+<g transform="translate(465 262)"><title>2026-02-22 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.95s"/></g>
+<g transform="translate(481 262)"><title>2026-03-01 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.07s"/></g>
+<g transform="translate(497 235)"><title>2026-03-08 · 21 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.53s"/></g>
+<g transform="translate(512 262)"><title>2026-03-15 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.27s"/></g>
+<g transform="translate(528 262)"><title>2026-03-22 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.37s"/></g>
+<g transform="translate(543 250)"><title>2026-03-29 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.60s"/></g>
+<g transform="translate(559 253)"><title>2026-04-05 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.65s"/></g>
+<g transform="translate(575 255)"><title>2026-04-12 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.70s"/></g>
+<g transform="translate(590 250)"><title>2026-04-19 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.83s"/></g>
+<g transform="translate(606 240)"><title>2026-04-26 · 14 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v25H0Z"/><path fill="#2050a6" d="M13 0l6-11v25l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.00s"/></g>
+<g transform="translate(621 235)"><title>2026-05-03 · 21 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.11s"/></g>
+<g transform="translate(637 218)"><title>2026-05-10 · 57 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v47H0Z"/><path fill="#107794" d="M13 0l6-11v47l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.35s"/></g>
+<g transform="translate(653 234)"><title>2026-05-17 · 23 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v31H0Z"/><path fill="#2050a6" d="M13 0l6-11v31l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(668 221)"><title>2026-05-24 · 51 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v44H0Z"/><path fill="#107794" d="M13 0l6-11v44l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.41s"/></g>
+<g transform="translate(684 230)"><title>2026-05-31 · 31 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.37s"/></g>
+<g transform="translate(699 248)"><title>2026-06-07 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(715 233)"><title>2026-06-14 · 25 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v32H0Z"/><path fill="#2050a6" d="M13 0l6-11v32l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.42s"/></g>
+<g transform="translate(731 232)"><title>2026-06-21 · 26 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v33H0Z"/><path fill="#2050a6" d="M13 0l6-11v33l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.47s"/></g>
+<g transform="translate(746 241)"><title>2026-06-28 · 13 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.42s"/></g>
+<g transform="translate(762 208)"><title>2026-07-05 · 87 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v57H0Z"/><path fill="#dd764f" d="M13 0l6-11v57l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-6.75s"/></g>
+<g transform="translate(778 228)"><title>2026-07-12 · 34 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v37H0Z"/><path fill="#2050a6" d="M13 0l6-11v37l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.61s"/></g>
+<g transform="translate(793 253)"><title>2026-07-19 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.43s"/></g>
+<g transform="translate(809 255)"><title>2026-07-26 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.45s"/></g>
+<g transform="translate(824 236)"><title>2026-08-02 · 19 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.63s"/></g>
+<g transform="translate(840 242)"><title>2026-08-09 · 11 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v23H0Z"/><path fill="#2050a6" d="M13 0l6-11v23l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.61s"/></g>
+<g transform="translate(856 251)"><title>2026-08-16 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.57s"/></g>
+<g transform="translate(871 253)"><title>2026-08-23 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.59s"/></g>
+<g transform="translate(887 251)"><title>2026-08-30 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.63s"/></g>
+<g transform="translate(902 251)"><title>2026-09-06 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.66s"/></g>
+<g transform="translate(918 251)"><title>2026-09-13 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.68s"/></g>
+<g transform="translate(934 253)"><title>2026-09-20 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.69s"/></g>
+<g transform="translate(949 253)"><title>2026-09-27 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.72s"/></g>
+<g transform="translate(965 248)"><title>2026-10-04 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.77s"/></g>
+<g transform="translate(980 253)"><title>2026-10-11 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.76s"/></g>
+<g transform="translate(996 245)"><title>2026-10-18 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.83s"/></g>
+<g transform="translate(1012 213)"><title>2026-10-25 · 73 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v52H0Z"/><path fill="#107794" d="M13 0l6-11v52l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-7.06s"/></g>
+<g transform="translate(1027 233)"><title>2026-11-01 · 24 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v32H0Z"/><path fill="#2050a6" d="M13 0l6-11v32l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.95s"/></g>
+<g transform="translate(1043 230)"><title>2026-11-08 · 30 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.98s"/></g>
+<g transform="translate(1058 215)"><title>2026-11-15 · 68 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v50H0Z"/><path fill="#107794" d="M13 0l6-11v50l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-7.09s"/></g>
+<g transform="translate(1074 236)"><title>2026-11-22 · 19 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.98s"/></g>
+<g transform="translate(1090 250)"><title>2026-11-29 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.91s"/></g>
+<g transform="translate(1105 195)"><title>2026-12-06 · 137 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v70H0Z"/><path fill="#dd764f" d="M13 0l6-11v70l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-7.25s"/></g>
+<g transform="translate(1121 232)"><title>2026-12-13 · 26 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v33H0Z"/><path fill="#2050a6" d="M13 0l6-11v33l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-7.05s"/></g>
+<g transform="translate(1136 208)"><title>2026-12-20 · 88 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v57H0Z"/><path fill="#dd764f" d="M13 0l6-11v57l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-7.20s"/></g>
+<g transform="translate(317 276)"><title>2025-12-22 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.03s"/></g>
+<g transform="translate(333 276)"><title>2025-12-29 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.29s"/></g>
+<g transform="translate(348 276)"><title>2026-01-05 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.51s"/></g>
+<g transform="translate(364 276)"><title>2026-01-12 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.72s"/></g>
+<g transform="translate(379 250)"><title>2026-01-19 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.30s"/></g>
+<g transform="translate(395 276)"><title>2026-01-26 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.10s"/></g>
+<g transform="translate(411 276)"><title>2026-02-02 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.27s"/></g>
+<g transform="translate(426 265)"><title>2026-02-09 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.57s"/></g>
+<g transform="translate(442 276)"><title>2026-02-16 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.57s"/></g>
+<g transform="translate(457 276)"><title>2026-02-23 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.70s"/></g>
+<g transform="translate(473 276)"><title>2026-03-02 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.83s"/></g>
+<g transform="translate(489 253)"><title>2026-03-09 · 15 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v26H0Z"/><path fill="#2050a6" d="M13 0l6-11v26l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.24s"/></g>
+<g transform="translate(504 243)"><title>2026-03-16 · 33 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v36H0Z"/><path fill="#2050a6" d="M13 0l6-11v36l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.47s"/></g>
+<g transform="translate(520 276)"><title>2026-03-23 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.15s"/></g>
+<g transform="translate(535 267)"><title>2026-03-30 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.35s"/></g>
+<g transform="translate(551 258)"><title>2026-04-06 · 9 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v21H0Z"/><path fill="#2050a6" d="M13 0l6-11v21l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.55s"/></g>
+<g transform="translate(567 276)"><title>2026-04-13 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.43s"/></g>
+<g transform="translate(582 267)"><title>2026-04-20 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.60s"/></g>
+<g transform="translate(598 276)"><title>2026-04-27 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.58s"/></g>
+<g transform="translate(613 261)"><title>2026-05-04 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.80s"/></g>
+<g transform="translate(629 251)"><title>2026-05-11 · 18 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v28H0Z"/><path fill="#2050a6" d="M13 0l6-11v28l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.97s"/></g>
+<g transform="translate(645 240)"><title>2026-05-18 · 39 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v39H0Z"/><path fill="#107794" d="M13 0l6-11v39l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.14s"/></g>
+<g transform="translate(660 236)"><title>2026-05-25 · 47 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v43H0Z"/><path fill="#107794" d="M13 0l6-11v43l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(676 252)"><title>2026-06-01 · 16 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.13s"/></g>
+<g transform="translate(691 276)"><title>2026-06-08 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.95s"/></g>
+<g transform="translate(707 255)"><title>2026-06-15 · 12 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.19s"/></g>
+<g transform="translate(723 262)"><title>2026-06-22 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.18s"/></g>
+<g transform="translate(738 261)"><title>2026-06-29 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(754 236)"><title>2026-07-06 · 47 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v43H0Z"/><path fill="#107794" d="M13 0l6-11v43l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.49s"/></g>
+<g transform="translate(770 267)"><title>2026-07-13 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.26s"/></g>
+<g transform="translate(785 261)"><title>2026-07-20 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.35s"/></g>
+<g transform="translate(801 269)"><title>2026-07-27 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.32s"/></g>
+<g transform="translate(816 261)"><title>2026-08-03 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.42s"/></g>
+<g transform="translate(832 261)"><title>2026-08-10 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.45s"/></g>
+<g transform="translate(848 265)"><title>2026-08-17 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.45s"/></g>
+<g transform="translate(863 264)"><title>2026-08-24 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.49s"/></g>
+<g transform="translate(879 264)"><title>2026-08-31 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.52s"/></g>
+<g transform="translate(894 264)"><title>2026-09-07 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.55s"/></g>
+<g transform="translate(910 264)"><title>2026-09-14 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.58s"/></g>
+<g transform="translate(926 264)"><title>2026-09-21 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.60s"/></g>
+<g transform="translate(941 265)"><title>2026-09-28 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.62s"/></g>
+<g transform="translate(957 267)"><title>2026-10-05 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.63s"/></g>
+<g transform="translate(972 261)"><title>2026-10-12 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.70s"/></g>
+<g transform="translate(988 276)"><title>2026-10-19 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-6.62s"/></g>
+<g transform="translate(1004 247)"><title>2026-10-26 · 25 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v32H0Z"/><path fill="#2050a6" d="M13 0l6-11v32l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.83s"/></g>
+<g transform="translate(1019 234)"><title>2026-11-02 · 53 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v45H0Z"/><path fill="#107794" d="M13 0l6-11v45l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.93s"/></g>
+<g transform="translate(1035 265)"><title>2026-11-09 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.76s"/></g>
+<g transform="translate(1050 255)"><title>2026-11-16 · 13 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.84s"/></g>
+<g transform="translate(1066 251)"><title>2026-11-23 · 18 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v28H0Z"/><path fill="#2050a6" d="M13 0l6-11v28l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.88s"/></g>
+<g transform="translate(1082 264)"><title>2026-11-30 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.82s"/></g>
+<g transform="translate(1097 249)"><title>2026-12-07 · 22 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.93s"/></g>
+<g transform="translate(1113 248)"><title>2026-12-14 · 23 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v31H0Z"/><path fill="#2050a6" d="M13 0l6-11v31l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.95s"/></g>
+<g transform="translate(1128 243)"><title>2026-12-21 · 33 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v36H0Z"/><path fill="#2050a6" d="M13 0l6-11v36l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.99s"/></g>
+<g transform="translate(309 290)"><title>2025-12-23 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.71s"/></g>
+<g transform="translate(325 290)"><title>2025-12-30 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.97s"/></g>
+<g transform="translate(340 290)"><title>2026-01-06 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.20s"/></g>
+<g transform="translate(356 290)"><title>2026-01-13 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.42s"/></g>
+<g transform="translate(371 290)"><title>2026-01-20 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.62s"/></g>
+<g transform="translate(387 290)"><title>2026-01-27 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.81s"/></g>
+<g transform="translate(403 290)"><title>2026-02-03 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.00s"/></g>
+<g transform="translate(418 290)"><title>2026-02-10 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.15s"/></g>
+<g transform="translate(434 290)"><title>2026-02-17 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.31s"/></g>
+<g transform="translate(449 290)"><title>2026-02-24 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.45s"/></g>
+<g transform="translate(465 290)"><title>2026-03-03 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.59s"/></g>
+<g transform="translate(481 279)"><title>2026-03-10 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.85s"/></g>
+<g transform="translate(496 290)"><title>2026-03-17 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.82s"/></g>
+<g transform="translate(512 290)"><title>2026-03-24 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.94s"/></g>
+<g transform="translate(527 290)"><title>2026-03-31 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.04s"/></g>
+<g transform="translate(543 283)"><title>2026-04-07 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.21s"/></g>
+<g transform="translate(559 290)"><title>2026-04-14 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.23s"/></g>
+<g transform="translate(574 279)"><title>2026-04-21 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.43s"/></g>
+<g transform="translate(590 290)"><title>2026-04-28 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.39s"/></g>
+<g transform="translate(605 264)"><title>2026-05-05 · 19 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.74s"/></g>
+<g transform="translate(621 269)"><title>2026-05-12 · 13 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.75s"/></g>
+<g transform="translate(637 260)"><title>2026-05-19 · 26 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v33H0Z"/><path fill="#2050a6" d="M13 0l6-11v33l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.91s"/></g>
+<g transform="translate(652 258)"><title>2026-05-26 · 30 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.99s"/></g>
+<g transform="translate(668 278)"><title>2026-06-02 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.85s"/></g>
+<g transform="translate(683 290)"><title>2026-06-09 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.79s"/></g>
+<g transform="translate(699 274)"><title>2026-06-16 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.99s"/></g>
+<g transform="translate(715 279)"><title>2026-06-23 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.00s"/></g>
+<g transform="translate(730 283)"><title>2026-06-30 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.01s"/></g>
+<g transform="translate(746 281)"><title>2026-07-07 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.08s"/></g>
+<g transform="translate(762 276)"><title>2026-07-14 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.16s"/></g>
+<g transform="translate(777 279)"><title>2026-07-21 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.18s"/></g>
+<g transform="translate(793 281)"><title>2026-07-28 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.20s"/></g>
+<g transform="translate(808 281)"><title>2026-08-04 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.24s"/></g>
+<g transform="translate(824 276)"><title>2026-08-11 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.32s"/></g>
+<g transform="translate(840 279)"><title>2026-08-18 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.33s"/></g>
+<g transform="translate(855 279)"><title>2026-08-25 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.36s"/></g>
+<g transform="translate(871 279)"><title>2026-09-01 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.40s"/></g>
+<g transform="translate(886 281)"><title>2026-09-08 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.41s"/></g>
+<g transform="translate(902 279)"><title>2026-09-15 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.46s"/></g>
+<g transform="translate(918 281)"><title>2026-09-22 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.47s"/></g>
+<g transform="translate(933 279)"><title>2026-09-29 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.51s"/></g>
+<g transform="translate(949 281)"><title>2026-10-06 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.53s"/></g>
+<g transform="translate(964 279)"><title>2026-10-13 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.56s"/></g>
+<g transform="translate(980 273)"><title>2026-10-20 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.63s"/></g>
+<g transform="translate(996 271)"><title>2026-10-27 · 10 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v22H0Z"/><path fill="#2050a6" d="M13 0l6-11v22l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.67s"/></g>
+<g transform="translate(1011 243)"><title>2026-11-03 · 68 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v50H0Z"/><path fill="#107794" d="M13 0l6-11v50l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.86s"/></g>
+<g transform="translate(1027 260)"><title>2026-11-10 · 26 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v33H0Z"/><path fill="#2050a6" d="M13 0l6-11v33l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.78s"/></g>
+<g transform="translate(1042 275)"><title>2026-11-17 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.71s"/></g>
+<g transform="translate(1058 264)"><title>2026-11-24 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.79s"/></g>
+<g transform="translate(1074 270)"><title>2026-12-01 · 11 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v23H0Z"/><path fill="#2050a6" d="M13 0l6-11v23l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.78s"/></g>
+<g transform="translate(1089 232)"><title>2026-12-08 · 101 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v61H0Z"/><path fill="#dd764f" d="M13 0l6-11v61l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-7.02s"/></g>
+<g transform="translate(1105 243)"><title>2026-12-15 · 67 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v50H0Z"/><path fill="#107794" d="M13 0l6-11v50l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.97s"/></g>
+<g transform="translate(1120 254)"><title>2026-12-22 · 38 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v39H0Z"/><path fill="#107794" d="M13 0l6-11v39l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.92s"/></g>
+<g transform="translate(301 304)"><title>2025-12-24 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.40s"/></g>
+<g transform="translate(317 304)"><title>2025-12-31 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.67s"/></g>
+<g transform="translate(332 304)"><title>2026-01-07 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.90s"/></g>
+<g transform="translate(348 304)"><title>2026-01-14 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.13s"/></g>
+<g transform="translate(363 304)"><title>2026-01-21 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.33s"/></g>
+<g transform="translate(379 297)"><title>2026-01-28 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-3.63s"/></g>
+<g transform="translate(395 304)"><title>2026-02-04 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.73s"/></g>
+<g transform="translate(410 304)"><title>2026-02-11 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.89s"/></g>
+<g transform="translate(426 304)"><title>2026-02-18 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.06s"/></g>
+<g transform="translate(441 304)"><title>2026-02-25 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.20s"/></g>
+<g transform="translate(457 304)"><title>2026-03-04 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.35s"/></g>
+<g transform="translate(473 304)"><title>2026-03-11 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.48s"/></g>
+<g transform="translate(488 289)"><title>2026-03-18 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.78s"/></g>
+<g transform="translate(504 304)"><title>2026-03-25 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.72s"/></g>
+<g transform="translate(519 286)"><title>2026-04-01 · 9 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v21H0Z"/><path fill="#2050a6" d="M13 0l6-11v21l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.03s"/></g>
+<g transform="translate(535 304)"><title>2026-04-08 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.93s"/></g>
+<g transform="translate(551 304)"><title>2026-04-15 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.03s"/></g>
+<g transform="translate(566 304)"><title>2026-04-22 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.12s"/></g>
+<g transform="translate(582 304)"><title>2026-04-29 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.21s"/></g>
+<g transform="translate(597 278)"><title>2026-05-06 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.55s"/></g>
+<g transform="translate(613 282)"><title>2026-05-13 · 14 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v25H0Z"/><path fill="#2050a6" d="M13 0l6-11v25l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.58s"/></g>
+<g transform="translate(629 295)"><title>2026-05-20 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.53s"/></g>
+<g transform="translate(644 277)"><title>2026-05-27 · 21 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.77s"/></g>
+<g transform="translate(660 297)"><title>2026-06-03 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.64s"/></g>
+<g transform="translate(675 304)"><title>2026-06-10 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.63s"/></g>
+<g transform="translate(691 283)"><title>2026-06-17 · 13 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.88s"/></g>
+<g transform="translate(707 276)"><title>2026-06-24 · 23 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v31H0Z"/><path fill="#2050a6" d="M13 0l6-11v31l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.00s"/></g>
+<g transform="translate(722 290)"><title>2026-07-01 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.92s"/></g>
+<g transform="translate(738 285)"><title>2026-07-08 · 10 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v22H0Z"/><path fill="#2050a6" d="M13 0l6-11v22l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.02s"/></g>
+<g transform="translate(754 286)"><title>2026-07-15 · 9 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v21H0Z"/><path fill="#2050a6" d="M13 0l6-11v21l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.06s"/></g>
+<g transform="translate(769 297)"><title>2026-07-22 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.01s"/></g>
+<g transform="translate(785 293)"><title>2026-07-29 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.09s"/></g>
+<g transform="translate(800 290)"><title>2026-08-05 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.15s"/></g>
+<g transform="translate(816 293)"><title>2026-08-12 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.17s"/></g>
+<g transform="translate(832 290)"><title>2026-08-19 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(847 293)"><title>2026-08-26 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.24s"/></g>
+<g transform="translate(863 293)"><title>2026-09-02 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.28s"/></g>
+<g transform="translate(878 293)"><title>2026-09-09 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.31s"/></g>
+<g transform="translate(894 293)"><title>2026-09-16 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.34s"/></g>
+<g transform="translate(910 293)"><title>2026-09-23 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.37s"/></g>
+<g transform="translate(925 293)"><title>2026-09-30 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.40s"/></g>
+<g transform="translate(941 293)"><title>2026-10-07 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.43s"/></g>
+<g transform="translate(956 288)"><title>2026-10-14 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.49s"/></g>
+<g transform="translate(972 293)"><title>2026-10-21 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.49s"/></g>
+<g transform="translate(988 292)"><title>2026-10-28 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.52s"/></g>
+<g transform="translate(1003 250)"><title>2026-11-04 · 89 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v57H0Z"/><path fill="#dd764f" d="M13 0l6-11v57l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-6.81s"/></g>
+<g transform="translate(1019 295)"><title>2026-11-11 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.55s"/></g>
+<g transform="translate(1034 277)"><title>2026-11-18 · 22 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.68s"/></g>
+<g transform="translate(1050 287)"><title>2026-11-25 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.64s"/></g>
+<g transform="translate(1066 285)"><title>2026-12-02 · 10 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v22H0Z"/><path fill="#2050a6" d="M13 0l6-11v22l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.68s"/></g>
+<g transform="translate(1081 275)"><title>2026-12-09 · 25 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v32H0Z"/><path fill="#2050a6" d="M13 0l6-11v32l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.76s"/></g>
+<g transform="translate(1097 278)"><title>2026-12-16 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.76s"/></g>
+<g transform="translate(1112 262)"><title>2026-12-23 · 53 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v45H0Z"/><path fill="#107794" d="M13 0l6-11v45l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.87s"/></g>
+<g transform="translate(293 318)"><title>2025-12-25 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.11s"/></g>
+<g transform="translate(309 318)"><title>2026-01-01 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.37s"/></g>
+<g transform="translate(324 318)"><title>2026-01-08 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.61s"/></g>
+<g transform="translate(340 318)"><title>2026-01-15 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.85s"/></g>
+<g transform="translate(355 302)"><title>2026-01-22 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-3.25s"/></g>
+<g transform="translate(371 318)"><title>2026-01-29 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.27s"/></g>
+<g transform="translate(387 318)"><title>2026-02-05 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.46s"/></g>
+<g transform="translate(402 318)"><title>2026-02-12 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.63s"/></g>
+<g transform="translate(418 318)"><title>2026-02-19 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.81s"/></g>
+<g transform="translate(433 318)"><title>2026-02-26 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.96s"/></g>
+<g transform="translate(449 318)"><title>2026-03-05 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.11s"/></g>
+<g transform="translate(465 318)"><title>2026-03-12 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.25s"/></g>
+<g transform="translate(480 318)"><title>2026-03-19 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.38s"/></g>
+<g transform="translate(496 318)"><title>2026-03-26 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.50s"/></g>
+<g transform="translate(511 309)"><title>2026-04-02 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.71s"/></g>
+<g transform="translate(527 318)"><title>2026-04-09 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.73s"/></g>
+<g transform="translate(543 318)"><title>2026-04-16 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.83s"/></g>
+<g transform="translate(558 318)"><title>2026-04-23 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.92s"/></g>
+<g transform="translate(574 318)"><title>2026-04-30 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.02s"/></g>
+<g transform="translate(589 318)"><title>2026-05-07 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.10s"/></g>
+<g transform="translate(605 302)"><title>2026-05-14 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.34s"/></g>
+<g transform="translate(621 304)"><title>2026-05-21 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.40s"/></g>
+<g transform="translate(636 292)"><title>2026-05-28 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.59s"/></g>
+<g transform="translate(652 307)"><title>2026-06-04 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.51s"/></g>
+<g transform="translate(667 318)"><title>2026-06-11 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-5.47s"/></g>
+<g transform="translate(683 304)"><title>2026-06-18 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.66s"/></g>
+<g transform="translate(699 309)"><title>2026-06-25 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.68s"/></g>
+<g transform="translate(714 294)"><title>2026-07-02 · 16 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.86s"/></g>
+<g transform="translate(730 303)"><title>2026-07-09 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.84s"/></g>
+<g transform="translate(746 311)"><title>2026-07-16 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.82s"/></g>
+<g transform="translate(761 311)"><title>2026-07-23 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.87s"/></g>
+<g transform="translate(777 311)"><title>2026-07-30 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.92s"/></g>
+<g transform="translate(792 306)"><title>2026-08-06 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.00s"/></g>
+<g transform="translate(808 307)"><title>2026-08-13 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.04s"/></g>
+<g transform="translate(824 303)"><title>2026-08-20 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.11s"/></g>
+<g transform="translate(839 307)"><title>2026-08-27 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.12s"/></g>
+<g transform="translate(855 307)"><title>2026-09-03 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.16s"/></g>
+<g transform="translate(870 307)"><title>2026-09-10 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.19s"/></g>
+<g transform="translate(886 307)"><title>2026-09-17 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.23s"/></g>
+<g transform="translate(902 301)"><title>2026-09-24 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.30s"/></g>
+<g transform="translate(917 309)"><title>2026-10-01 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.28s"/></g>
+<g transform="translate(933 309)"><title>2026-10-08 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.31s"/></g>
+<g transform="translate(948 311)"><title>2026-10-15 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.33s"/></g>
+<g transform="translate(964 302)"><title>2026-10-22 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.41s"/></g>
+<g transform="translate(980 306)"><title>2026-10-29 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.42s"/></g>
+<g transform="translate(995 295)"><title>2026-11-05 · 15 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v26H0Z"/><path fill="#2050a6" d="M13 0l6-11v26l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.51s"/></g>
+<g transform="translate(1011 309)"><title>2026-11-12 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.45s"/></g>
+<g transform="translate(1026 309)"><title>2026-11-19 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.47s"/></g>
+<g transform="translate(1042 311)"><title>2026-11-26 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.49s"/></g>
+<g transform="translate(1058 307)"><title>2026-12-03 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.54s"/></g>
+<g transform="translate(1073 306)"><title>2026-12-10 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.56s"/></g>
+<g transform="translate(1089 288)"><title>2026-12-17 · 26 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v33H0Z"/><path fill="#2050a6" d="M13 0l6-11v33l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.69s"/></g>
+<g transform="translate(1104 282)"><title>2026-12-24 · 39 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v39H0Z"/><path fill="#107794" d="M13 0l6-11v39l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.74s"/></g>
+<g transform="translate(285 332)"><title>2025-12-26 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-1.83s"/></g>
+<g transform="translate(301 332)"><title>2026-01-02 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.10s"/></g>
+<g transform="translate(316 332)"><title>2026-01-09 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.33s"/></g>
+<g transform="translate(332 332)"><title>2026-01-16 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.58s"/></g>
+<g transform="translate(347 325)"><title>2026-01-23 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-2.87s"/></g>
+<g transform="translate(363 332)"><title>2026-01-30 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.00s"/></g>
+<g transform="translate(379 332)"><title>2026-02-06 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.20s"/></g>
+<g transform="translate(394 332)"><title>2026-02-13 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.38s"/></g>
+<g transform="translate(410 332)"><title>2026-02-20 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.56s"/></g>
+<g transform="translate(425 332)"><title>2026-02-27 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.72s"/></g>
+<g transform="translate(441 332)"><title>2026-03-06 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.88s"/></g>
+<g transform="translate(457 332)"><title>2026-03-13 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.02s"/></g>
+<g transform="translate(472 332)"><title>2026-03-20 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.16s"/></g>
+<g transform="translate(488 332)"><title>2026-03-27 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.29s"/></g>
+<g transform="translate(503 317)"><title>2026-04-03 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.57s"/></g>
+<g transform="translate(519 332)"><title>2026-04-10 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.52s"/></g>
+<g transform="translate(535 310)"><title>2026-04-17 · 14 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v25H0Z"/><path fill="#2050a6" d="M13 0l6-11v25l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.86s"/></g>
+<g transform="translate(550 325)"><title>2026-04-24 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-4.80s"/></g>
+<g transform="translate(566 332)"><title>2026-05-01 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.83s"/></g>
+<g transform="translate(581 314)"><title>2026-05-08 · 9 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v21H0Z"/><path fill="#2050a6" d="M13 0l6-11v21l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.10s"/></g>
+<g transform="translate(597 318)"><title>2026-05-15 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.14s"/></g>
+<g transform="translate(613 317)"><title>2026-05-22 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.24s"/></g>
+<g transform="translate(628 308)"><title>2026-05-29 · 17 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.39s"/></g>
+<g transform="translate(644 321)"><title>2026-06-05 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.34s"/></g>
+<g transform="translate(659 303)"><title>2026-06-12 · 25 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v32H0Z"/><path fill="#2050a6" d="M13 0l6-11v32l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.58s"/></g>
+<g transform="translate(675 305)"><title>2026-06-19 · 21 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.62s"/></g>
+<g transform="translate(691 317)"><title>2026-06-26 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.58s"/></g>
+<g transform="translate(706 317)"><title>2026-07-03 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.63s"/></g>
+<g transform="translate(722 323)"><title>2026-07-10 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.64s"/></g>
+<g transform="translate(738 320)"><title>2026-07-17 · 4 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v15H0Z"/><path fill="#363481" d="M13 0l6-11v15l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.72s"/></g>
+<g transform="translate(753 325)"><title>2026-07-24 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.73s"/></g>
+<g transform="translate(769 325)"><title>2026-07-31 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.78s"/></g>
+<g transform="translate(784 317)"><title>2026-08-07 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.89s"/></g>
+<g transform="translate(800 321)"><title>2026-08-14 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.91s"/></g>
+<g transform="translate(816 311)"><title>2026-08-21 · 13 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v24H0Z"/><path fill="#2050a6" d="M13 0l6-11v24l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.03s"/></g>
+<g transform="translate(831 321)"><title>2026-08-28 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.99s"/></g>
+<g transform="translate(847 323)"><title>2026-09-04 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.02s"/></g>
+<g transform="translate(862 321)"><title>2026-09-11 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.07s"/></g>
+<g transform="translate(878 323)"><title>2026-09-18 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.09s"/></g>
+<g transform="translate(894 321)"><title>2026-09-25 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.15s"/></g>
+<g transform="translate(909 323)"><title>2026-10-02 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.17s"/></g>
+<g transform="translate(925 321)"><title>2026-10-09 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.21s"/></g>
+<g transform="translate(940 318)"><title>2026-10-16 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.26s"/></g>
+<g transform="translate(956 325)"><title>2026-10-23 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.25s"/></g>
+<g transform="translate(972 323)"><title>2026-10-30 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.29s"/></g>
+<g transform="translate(987 316)"><title>2026-11-06 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.37s"/></g>
+<g transform="translate(1003 325)"><title>2026-11-13 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.34s"/></g>
+<g transform="translate(1018 323)"><title>2026-11-20 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.38s"/></g>
+<g transform="translate(1034 318)"><title>2026-11-27 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.43s"/></g>
+<g transform="translate(1050 325)"><title>2026-12-04 · 1 contribución</title>
+<path fill="url(#wall1)" d="M0 0h13v10H0Z"/><path fill="#363481" d="M13 0l6-11v10l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.42s"/></g>
+<g transform="translate(1065 310)"><title>2026-12-11 · 14 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v25H0Z"/><path fill="#2050a6" d="M13 0l6-11v25l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.53s"/></g>
+<g transform="translate(1081 310)"><title>2026-12-18 · 14 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v25H0Z"/><path fill="#2050a6" d="M13 0l6-11v25l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.55s"/></g>
+<g transform="translate(1096 277)"><title>2026-12-25 · 92 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v58H0Z"/><path fill="#dd764f" d="M13 0l6-11v58l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-6.76s"/></g>
+<g transform="translate(277 346)"><title>2025-12-27 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-1.56s"/></g>
+<g transform="translate(293 346)"><title>2026-01-03 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-1.83s"/></g>
+<g transform="translate(308 328)"><title>2026-01-10 · 9 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v21H0Z"/><path fill="#2050a6" d="M13 0l6-11v21l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-2.25s"/></g>
+<g transform="translate(324 346)"><title>2026-01-17 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.31s"/></g>
+<g transform="translate(339 337)"><title>2026-01-24 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-2.62s"/></g>
+<g transform="translate(355 346)"><title>2026-01-31 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.75s"/></g>
+<g transform="translate(371 346)"><title>2026-02-07 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-2.95s"/></g>
+<g transform="translate(386 346)"><title>2026-02-14 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.14s"/></g>
+<g transform="translate(402 346)"><title>2026-02-21 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.32s"/></g>
+<g transform="translate(417 346)"><title>2026-02-28 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.48s"/></g>
+<g transform="translate(433 346)"><title>2026-03-07 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.65s"/></g>
+<g transform="translate(449 346)"><title>2026-03-14 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.80s"/></g>
+<g transform="translate(464 346)"><title>2026-03-21 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-3.94s"/></g>
+<g transform="translate(480 346)"><title>2026-03-28 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.07s"/></g>
+<g transform="translate(495 346)"><title>2026-04-04 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.20s"/></g>
+<g transform="translate(511 346)"><title>2026-04-11 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.32s"/></g>
+<g transform="translate(527 322)"><title>2026-04-18 · 16 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.68s"/></g>
+<g transform="translate(542 346)"><title>2026-04-25 · 0 contribuciones</title>
+<path fill="url(#wall0)" d="M0 0h13v3H0Z"/><path fill="#172245" d="M13 0l6-11v3l-6 11Z"/>
+<use href="#cap" fill="#465584"/><use href="#cap" class="flash" style="animation-delay:-4.54s"/></g>
+<g transform="translate(558 314)"><title>2026-05-02 · 30 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-4.97s"/></g>
+<g transform="translate(573 302)"><title>2026-05-09 · 59 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v47H0Z"/><path fill="#107794" d="M13 0l6-11v47l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-5.18s"/></g>
+<g transform="translate(589 313)"><title>2026-05-16 · 32 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v36H0Z"/><path fill="#2050a6" d="M13 0l6-11v36l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.15s"/></g>
+<g transform="translate(605 323)"><title>2026-05-23 · 15 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v26H0Z"/><path fill="#2050a6" d="M13 0l6-11v26l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.14s"/></g>
+<g transform="translate(620 319)"><title>2026-05-30 · 22 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.25s"/></g>
+<g transform="translate(636 329)"><title>2026-06-06 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.23s"/></g>
+<g transform="translate(651 315)"><title>2026-06-13 · 28 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v34H0Z"/><path fill="#2050a6" d="M13 0l6-11v34l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.43s"/></g>
+<g transform="translate(667 306)"><title>2026-06-20 · 48 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v43H0Z"/><path fill="#107794" d="M13 0l6-11v43l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-5.58s"/></g>
+<g transform="translate(683 319)"><title>2026-06-27 · 22 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v30H0Z"/><path fill="#2050a6" d="M13 0l6-11v30l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.53s"/></g>
+<g transform="translate(698 293)"><title>2026-07-04 · 84 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v56H0Z"/><path fill="#dd764f" d="M13 0l6-11v56l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-5.82s"/></g>
+<g transform="translate(714 314)"><title>2026-07-11 · 31 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.69s"/></g>
+<g transform="translate(730 322)"><title>2026-07-18 · 16 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.68s"/></g>
+<g transform="translate(745 331)"><title>2026-07-25 · 6 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v18H0Z"/><path fill="#363481" d="M13 0l6-11v18l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.66s"/></g>
+<g transform="translate(761 321)"><title>2026-08-01 · 18 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v28H0Z"/><path fill="#2050a6" d="M13 0l6-11v28l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.79s"/></g>
+<g transform="translate(776 320)"><title>2026-08-08 · 20 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v29H0Z"/><path fill="#2050a6" d="M13 0l6-11v29l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-5.84s"/></g>
+<g transform="translate(792 329)"><title>2026-08-15 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.82s"/></g>
+<g transform="translate(808 337)"><title>2026-08-22 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.81s"/></g>
+<g transform="translate(823 337)"><title>2026-08-29 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.85s"/></g>
+<g transform="translate(839 335)"><title>2026-09-05 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.91s"/></g>
+<g transform="translate(854 335)"><title>2026-09-12 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.95s"/></g>
+<g transform="translate(870 335)"><title>2026-09-19 · 3 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v14H0Z"/><path fill="#363481" d="M13 0l6-11v14l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-5.99s"/></g>
+<g transform="translate(886 337)"><title>2026-09-26 · 2 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v12H0Z"/><path fill="#363481" d="M13 0l6-11v12l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.02s"/></g>
+<g transform="translate(901 332)"><title>2026-10-03 · 5 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v17H0Z"/><path fill="#363481" d="M13 0l6-11v17l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.09s"/></g>
+<g transform="translate(917 329)"><title>2026-10-10 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.14s"/></g>
+<g transform="translate(932 329)"><title>2026-10-17 · 8 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v20H0Z"/><path fill="#363481" d="M13 0l6-11v20l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.17s"/></g>
+<g transform="translate(948 302)"><title>2026-10-24 · 58 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v47H0Z"/><path fill="#107794" d="M13 0l6-11v47l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.38s"/></g>
+<g transform="translate(964 310)"><title>2026-10-31 · 38 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v39H0Z"/><path fill="#107794" d="M13 0l6-11v39l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.36s"/></g>
+<g transform="translate(979 291)"><title>2026-11-07 · 93 contribuciones</title>
+<path fill="url(#wall4)" d="M0 0h13v58H0Z"/><path fill="#dd764f" d="M13 0l6-11v58l-6 11Z"/>
+<use href="#cap" fill="#fff5b4"/><use href="#cap" class="flash" style="animation-delay:-6.51s"/></g>
+<g transform="translate(995 314)"><title>2026-11-14 · 30 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v35H0Z"/><path fill="#2050a6" d="M13 0l6-11v35l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.39s"/></g>
+<g transform="translate(1010 330)"><title>2026-11-21 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.32s"/></g>
+<g transform="translate(1026 330)"><title>2026-11-28 · 7 contribuciones</title>
+<path fill="url(#wall1)" d="M0 0h13v19H0Z"/><path fill="#363481" d="M13 0l6-11v19l-6 11Z"/>
+<use href="#cap" fill="#939bff"/><use href="#cap" class="flash" style="animation-delay:-6.35s"/></g>
+<g transform="translate(1042 312)"><title>2026-12-05 · 35 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v37H0Z"/><path fill="#107794" d="M13 0l6-11v37l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.48s"/></g>
+<g transform="translate(1057 306)"><title>2026-12-12 · 48 contribuciones</title>
+<path fill="url(#wall3)" d="M0 0h13v43H0Z"/><path fill="#107794" d="M13 0l6-11v43l-6 11Z"/>
+<use href="#cap" fill="#62ffeb"/><use href="#cap" class="flash" style="animation-delay:-6.54s"/></g>
+<g transform="translate(1073 322)"><title>2026-12-19 · 17 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v27H0Z"/><path fill="#2050a6" d="M13 0l6-11v27l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.47s"/></g>
+<g transform="translate(1088 312)"><title>2026-12-26 · 34 contribuciones</title>
+<path fill="url(#wall2)" d="M0 0h13v37H0Z"/><path fill="#2050a6" d="M13 0l6-11v37l-6 11Z"/>
+<use href="#cap" fill="#64d5ff"/><use href="#cap" class="flash" style="animation-delay:-6.55s"/></g>
+<g fill="#c6d6f1" font-size="23" text-anchor="middle"><text x="301" y="383">ene</text><text x="379" y="383">feb</text><text x="441" y="383">mar</text><text x="503" y="383">abr</text><text x="566" y="383">may</text><text x="644" y="383">jun</text><text x="706" y="383">jul</text><text x="769" y="383">ago</text><text x="847" y="383">sep</text><text x="909" y="383">oct</text><text x="987" y="383">nov</text><text x="1050" y="383">dic</text></g>
+<g opacity="1"><g mask="url(#water)"><g class="light">
+<path fill="url(#beam)" d="M155 66L1280 -21V165L155 78Z"/>
+<path fill="url(#beam)" opacity=".28" d="M155 66L1280 -68V212L155 78Z"/>
+</g></g>
+<circle cx="155" cy="72" r="60" fill="url(#halo)"/><circle cx="155" cy="72" r="11" fill="#fffde4"/></g>
+<g fill="#fff" text-anchor="end" style="filter:drop-shadow(0 1px 3px #12204c99)">
+<text x="1155" y="71" font-size="34" font-weight="600"><tspan font-size="62" font-weight="700">3.872</tspan> contribuciones</text>
+<text x="1155" y="104" font-size="22" letter-spacing="1">TORRE DE HÉRCULES · A CORUÑA</text>
+</g></g></svg>
