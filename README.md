@@ -52,7 +52,7 @@ Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene 
 - **[imap-email-mcp](https://github.com/agenciaRSE/imap-email-mcp)** · Servidor de correo IMAP y SMTP en un archivo Python.
 - **[nexo-terminal](https://github.com/agenciaRSE/nexo-terminal)** · Terminal para Windows con avisos, comparación de modelos y analíticas locales.
 - **[deskwidgets](https://github.com/agenciaRSE/deskwidgets)** · Widgets nativos de Windows para red, rendimiento y uso de Claude Code.
-- **[linkedin-video-downloader](https://github.com/agenciaRSE/linkedin-video-downloader)** · Extensión de Chrome para descargar vídeos de LinkedIn en MP4.
+- **[social-media-downloader](https://github.com/agenciaRSE/social-media-downloader)** · Extensión de Chrome para descargar vídeos y fotos de LinkedIn, X e Instagram.
 
 <details><summary>Herramientas, plugins y extensiones</summary>
 
@@ -79,7 +79,7 @@ Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene 
 - **[KVM Console Paste](https://agenciarse.com/extensiones-navegador/kvm-console-paste/)**: pega texto en consolas KVM web (noVNC) simulando pulsaciones. Gratis en Chrome Web Store.
 - **[CleanTabs AI](https://agenciarse.com/extensiones-navegador/cleantabs-ai/)**: cierra las pestañas que ya no necesitas con la IA del propio navegador y aprende de tus correcciones. Todo en local. Gratis en Chrome Web Store.
 - **[Tab Audio Recorder](https://agenciarse.com/extensiones-navegador/tab-audio-recorder/)**: graba el audio de una pestaña de Chrome en WebM o MP3, todo en local.
-- **[Video Downloader for LinkedIn](https://agenciarse.com/extensiones-navegador/linkedin-video-downloader/)**: descarga el MP4 original de los vídeos de LinkedIn con un clic, con el audio sincronizado y sin límite diario. [Descargar](https://github.com/agenciaRSE/linkedin-video-downloader/releases/latest) · [Código](https://github.com/agenciaRSE/linkedin-video-downloader).
+- **[Social Media Downloader](https://agenciarse.com/extensiones-navegador/linkedin-video-downloader/)** (antes Video Downloader for LinkedIn): descarga con un clic los vídeos y las fotos de LinkedIn, X e Instagram en la mejor calidad disponible. Audio sincronizado, sin cuenta ni límite diario. [Descargar](https://github.com/agenciaRSE/social-media-downloader/releases/latest) · [Código](https://github.com/agenciaRSE/social-media-downloader).
 
 </details>
 
@@ -91,13 +91,13 @@ Abro las sesiones en el mismo proyecto o las conecto a una sala. Cada una tiene 
 
 **Web y apps**
 
-<p><img src="assets/tech-typescript.svg" width="115" alt="TypeScript"> <img src="assets/tech-javascript.svg" width="113" alt="JavaScript"> <img src="assets/tech-astro.svg" width="81" alt="Astro"> <img src="assets/tech-react.svg" width="82" alt="React"> <img src="assets/tech-solid.svg" width="78" alt="Solid"> <img src="assets/tech-tailwindcss.svg" width="129" alt="Tailwind CSS"> <img src="assets/tech-nodejs.svg" width="95" alt="Node.js"> <img src="assets/tech-python.svg" width="91" alt="Python"> <img src="assets/tech-expo.svg" width="78" alt="Expo"> <img src="assets/tech-tauri.svg" width="79" alt="Tauri"> <img src="assets/tech-chrome-extensions.svg" width="129" alt="Extensiones de Chrome con Manifest V3"></p>
+<p><img src="assets/tech-typescript.svg" width="115" alt="TypeScript"> <img src="assets/tech-javascript.svg" width="113" alt="JavaScript"> <img src="assets/tech-astro.svg" width="81" alt="Astro"> <img src="assets/tech-react.svg" width="82" alt="React"> <img src="assets/tech-nextjs.svg" width="90" alt="Next.js"> <img src="assets/tech-solid.svg" width="78" alt="Solid"> <img src="assets/tech-tailwindcss.svg" width="129" alt="Tailwind CSS"> <img src="assets/tech-shadcn-ui.svg" width="108" alt="shadcn/ui"> <img src="assets/tech-vite.svg" width="72" alt="Vite"> <img src="assets/tech-nodejs.svg" width="95" alt="Node.js"> <img src="assets/tech-hono.svg" width="80" alt="Hono"> <img src="assets/tech-python.svg" width="91" alt="Python"> <img src="assets/tech-rust.svg" width="75" alt="Rust"> <img src="assets/tech-dotnet.svg" width="107" alt="C# / .NET"> <img src="assets/tech-kotlin.svg" width="83" alt="Kotlin"> <img src="assets/tech-expo.svg" width="78" alt="Expo"> <img src="assets/tech-tauri.svg" width="79" alt="Tauri"> <img src="assets/tech-chrome-extensions.svg" width="129" alt="Extensiones de Chrome con Manifest V3"></p>
 
 <details><summary>Infraestructura, IA y automatización</summary>
 
 **Infraestructura**
 
-<p><img src="assets/tech-cloudflare-workers.svg" width="168" alt="Cloudflare Workers"> <img src="assets/tech-plesk.svg" width="81" alt="Plesk"> <img src="assets/tech-docker.svg" width="92" alt="Docker"> <img src="assets/tech-caddy.svg" width="87" alt="Caddy"> <img src="assets/tech-github.svg" width="90" alt="GitHub"></p>
+<p><img src="assets/tech-cloudflare-workers.svg" width="168" alt="Cloudflare Workers"> <img src="assets/tech-aws.svg" width="78" alt="AWS"> <img src="assets/tech-hetzner.svg" width="96" alt="Hetzner"> <img src="assets/tech-plesk.svg" width="81" alt="Plesk"> <img src="assets/tech-docker.svg" width="92" alt="Docker"> <img src="assets/tech-caddy.svg" width="87" alt="Caddy"> <img src="assets/tech-postgresql.svg" width="121" alt="PostgreSQL"> <img src="assets/tech-sqlite.svg" width="88" alt="SQLite"> <img src="assets/tech-github.svg" width="90" alt="GitHub"></p>
 
 **IA y automatización**
 
@@ -196,7 +196,7 @@ Browser extensions:
 - **[KVM Console Paste](https://agenciarse.com/en/browser-extensions/kvm-console-paste/)**: paste text into web KVM consoles (noVNC) by simulating keystrokes. Free on the Chrome Web Store.
 - **[CleanTabs AI](https://agenciarse.com/en/browser-extensions/cleantabs-ai/)**: closes the tabs you no longer need using the browser's built-in AI and learns from your corrections. All local. Free on the Chrome Web Store.
 - **[Tab Audio Recorder](https://agenciarse.com/en/browser-extensions/tab-audio-recorder/)**: record the audio of a Chrome tab as WebM or MP3, all locally.
-- **[Video Downloader for LinkedIn](https://agenciarse.com/en/browser-extensions/linkedin-video-downloader/)**: save the original MP4 of LinkedIn videos in one click, with the audio in sync and no daily limit. [Download](https://github.com/agenciaRSE/linkedin-video-downloader/releases/latest) · [Code](https://github.com/agenciaRSE/linkedin-video-downloader).
+- **[Social Media Downloader](https://agenciarse.com/en/browser-extensions/linkedin-video-downloader/)** (formerly Video Downloader for LinkedIn): save videos and photos from LinkedIn, X and Instagram in one click, in the best quality available. Audio in sync, no account, no daily limit. [Download](https://github.com/agenciaRSE/social-media-downloader/releases/latest) · [Code](https://github.com/agenciaRSE/social-media-downloader).
 
 Charity projects:
 
